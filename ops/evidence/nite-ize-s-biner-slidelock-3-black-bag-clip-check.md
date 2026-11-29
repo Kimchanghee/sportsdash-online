@@ -17,3 +17,6 @@ Official refs: Nite Ize Japan official LSB3-01-R6 black images (BF_0002, B_0001)
 Omitted conflicting values: weight (14g vs 15g across sellers), Garage Grown Gear 3x5x1cm dimension. Official 30x67.5x10mm; 25lb vs JP 11kg consistent. Pack Hacker review is for the aluminum version and is not transferred.
 Primary ACTIK CORE candidate rejected: odd listing (arrival 12/16, return fee 60,000 KRW, unusual seller, flood-prevention category, no buy button observed).
 All six originals individually inspected via read_file; no fake use, reviews, performance, prices or stock claims.
+
+
+SHOP 20261129-1300 native recheck 2026-11-29T04:02:41.457Z: 나이트아이즈 슬라이드락 S 비너 스테인레스 3번 | 2367817 - 10886535; enabled buy observed. Ordinary source https://www.coupang.com/vp/products/2367817?itemId=10886535&vendorItemId=3016317279. Own affiliate never opened. Capture rebuild-202610/_mac/shop/20261129-1300/nite-ize-s-biner-slidelock-3-black-bag-clip-check-native.txt.

@@ -12,3 +12,6 @@ All six originals inspected once via read_file; no first-hand/product performanc
 
 
 SHOP 20261128-1300 native recheck at 2026-11-28T04:05:00.192Z: exact 스노우피크 티타늄 더블 머그 300 | MG-152 | 8209091424 - 23557340402 and enabled buy button observed. Ordinary product https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231; own URI never opened. Snapshot _mac/shop/20261128-1300/snowpeak-mg152-double300-heat-lid-check-main.txt.
+
+
+SHOP 20261129-1300 native recheck 2026-11-29T04:02:34.343Z: 스노우피크 티타늄 더블 머그 300 | MG-152 | 8209091424 - 23557340402; enabled buy observed. Ordinary source https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231. Own affiliate never opened. Capture rebuild-202610/_mac/shop/20261129-1300/snowpeak-mg152-double300-heat-lid-check-main-fresh.txt.

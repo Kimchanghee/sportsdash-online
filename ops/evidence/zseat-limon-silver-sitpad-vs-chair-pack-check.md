@@ -14,3 +14,6 @@ CleverHiker Z Seat 구조와 사용 한계 | https://www.cleverhiker.com/backpac
 Original source captures and Google/Naver research: _mac/shop/20261128-1300. Official refs: channel-ops/ops/content/shop-20261128-1300.
 Official unfolded41x33x2cm, packed30x6x7cm read in Tech Specs. R-value and origin conflicts omitted. Pack image shows unfolded pad, ALT corrected. No measured warmth or chair-support claim.
 All chosen originals individually inspected via read_file; no fake use, reviews, performance, prices or stock claims.
+
+
+SHOP 20261129-1300 native recheck 2026-11-29T04:02:37.722Z: 써머레스트 지시트 발포 매트 레몬/실버 | 8669310935 - 25164842992; enabled buy observed. Ordinary source https://www.coupang.com/vp/products/8669310935?itemId=25164842992&vendorItemId=95499749245. Own affiliate never opened. Capture rebuild-202610/_mac/shop/20261129-1300/zseat-limon-silver-sitpad-vs-chair-pack-check-native.txt.
