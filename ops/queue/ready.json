@@ -1,33 +1,5 @@
 [
   {
-    "slug": "manduka-cork-fullsize-vs-lean-one-block-check",
-    "sourceURL": "https://www.coupang.com/vp/products/8522406073?itemId=27882755419&vendorItemId=95128888478",
-    "issuedURI": "https://link.coupang.com/a/i0MQvT7pGS",
-    "productName": "만두카 코르크 요가 블럭 4*6*9인치 1개",
-    "option": "4×6×9인치 / 풀사이즈 코르크 / 1개",
-    "verifyTokens": [
-      "만두카 코르크 요가 블럭 4*6*9인치 1개",
-      "8522406073 - 27882755419"
-    ],
-    "file": "ops/queue/manduka-cork-fullsize-vs-lean-one-block-check.md",
-    "manuscript": "ops/queue/manduka-cork-fullsize-vs-lean-one-block-check.md",
-    "evidence": "ops/evidence/manduka-cork-fullsize-vs-lean-one-block-check.md",
-    "images": [
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-hero.webp",
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-grip.webp",
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-height.webp",
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-texture.webp",
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-clean.webp",
-      "ops/queue/images/manduka-cork-fullsize-vs-lean-one-block-check/sp-store.webp"
-    ],
-    "preparedAt": "2026-11-27T04:19:46.888Z",
-    "verifiedAt": "2026-11-28T04:04:59.881Z",
-    "creatorSessionId": "Aqecx68OX9WmMbNQ",
-    "slot": "20261127-1300-shop",
-    "dryRunPassedAt": "2026-11-27T04:33:59.055Z",
-    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261127-1300-shop-korean-dryrun4.json"
-  },
-  {
     "slug": "snowpeak-mg152-double300-heat-lid-check",
     "sourceURL": "https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231",
     "issuedURI": "https://link.coupang.com/a/i1eaE5LiDY",
