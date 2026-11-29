@@ -22,7 +22,7 @@
       "ops/queue/images/snowpeak-mg152-double300-heat-lid-check/sp-pack.webp"
     ],
     "preparedAt": "2026-11-27T10:47:55Z",
-    "verifiedAt": "2026-11-28T04:05:00.192Z",
+    "verifiedAt": "2026-11-29T04:02:34.343Z",
     "creatorSessionId": "eKQADbA5pZWqaBGa",
     "slot": "20261127-1920-shop",
     "dryRunPassedAt": "2026-11-27T10:51:36.585Z",
@@ -50,7 +50,7 @@
       "ops/queue/images/zseat-limon-silver-sitpad-vs-chair-pack-check/sp-care.webp"
     ],
     "preparedAt": "2026-11-28T04:30:29.335Z",
-    "verifiedAt": "2026-11-28T04:12:08.597Z",
+    "verifiedAt": "2026-11-29T04:02:37.722Z",
     "creatorSessionId": "VC0Fm7u7WTuVKpVw",
     "slot": "20261128-1300-shop",
     "dryRunPassedAt": "2026-11-28T04:33:55.828Z",
@@ -78,10 +78,38 @@
       "ops/queue/images/nite-ize-s-biner-slidelock-3-black-bag-clip-check/sp-care.webp"
     ],
     "preparedAt": "2026-11-28T10:36:41Z",
-    "verifiedAt": "2026-11-28T10:35:47Z",
+    "verifiedAt": "2026-11-29T04:02:41.457Z",
     "creatorSessionId": "ClaudeTakeover1920S-fork-sp",
     "slot": "20261128-1920-shop",
     "dryRunPassedAt": "2026-11-28T10:42:36.653Z",
     "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/logs/20261128-1920-sp-dryrun8.log"
+  },
+  {
+    "slug": "helinox-plastic-cupholder-frame-fit-not-universal-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8798866634?itemId=25618268282&vendorItemId=95156023231&q=%ED%97%",
+    "issuedURI": "https://link.coupang.com/a/i363PDcoEK",
+    "productName": "헬리녹스 플라스틱 컵홀더",
+    "option": "블랙 / 1단 / 1개 / 플라스틱",
+    "verifyTokens": [
+      "헬리녹스 플라스틱 컵홀더",
+      "8798866634 - 25618268282"
+    ],
+    "file": "ops/queue/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
+    "manuscript": "ops/queue/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
+    "evidence": "ops/evidence/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
+    "images": [
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-hero.webp",
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-rim.webp",
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-hand.webp",
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-cup.webp",
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-pack.webp",
+      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-care.webp"
+    ],
+    "preparedAt": "2026-11-29T04:26:19.355Z",
+    "verifiedAt": "2026-11-29T04:15:20.665Z",
+    "creatorSessionId": "XBJk5zZdPZFf6ShC",
+    "slot": "20261129-1300-shop",
+    "dryRunPassedAt": "2026-11-29T04:31:23.652Z",
+    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/logs/20261129-1300-shop-dryrun-fixed.log"
   }
 ]

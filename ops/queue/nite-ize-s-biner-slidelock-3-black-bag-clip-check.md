@@ -16,7 +16,7 @@ product:
   provider: coupang
   url: https://link.coupang.com/a/i2S5N2rLMa
   landingHost: www.coupang.com
-  verifiedAt: "2026-11-28T10:35:47Z"
+  verifiedAt: "2026-11-29T04:02:41Z"
   evidence: ops/evidence/nite-ize-s-biner-slidelock-3-black-bag-clip-check.md
 images:
   - src: /images/posts/nite-ize-s-biner-slidelock-3-black-bag-clip-check/sp-hero.webp

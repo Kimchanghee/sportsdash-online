@@ -93,3 +93,5 @@
 | zseat-limon-silver-sitpad-vs-chair-pack-check | pick | queued | 지시트 방석, 캠핑 의자 대신 고를 때 볼 것은? | SHOP 2026-11-28 13:00; six inspected photos; publication pending |
 
 | nite-ize-s-biner-slidelock-3-black-bag-clip-check | pick | queued | S비너 슬라이드락 3번, 가방에 달기 전 확인할 것은? | SHOP 2026-11-28 19:20 (Claude takeover); six inspected photos; publication pending |
+
+| helinox-plastic-cupholder-frame-fit-not-universal-check | pick | queued | 헬리녹스 컵홀더, 비슷한 의자에도 맞을까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |

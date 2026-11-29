@@ -16,7 +16,7 @@ product:
   provider: coupang
   url: https://link.coupang.com/a/i2rCP6vYXc
   landingHost: www.coupang.com
-  verifiedAt: "2026-11-28T04:12:08Z"
+  verifiedAt: "2026-11-29T04:02:37Z"
   evidence: ops/evidence/zseat-limon-silver-sitpad-vs-chair-pack-check.md
 images:
   - src: /images/posts/zseat-limon-silver-sitpad-vs-chair-pack-check/sp-hero.webp
