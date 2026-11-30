@@ -26,5 +26,33 @@
     "slot": "20261129-1300-shop",
     "dryRunPassedAt": "2026-11-29T04:31:23.652Z",
     "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/logs/20261129-1300-shop-dryrun-fixed.log"
+  },
+  {
+    "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516",
+    "issuedURI": "https://link.coupang.com/a/i6cCw7kRWu",
+    "productName": "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K",
+    "option": "스톤 / 900ml / 1개",
+    "verifyTokens": [
+      "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K",
+      "8885729971 - 25938742720"
+    ],
+    "file": "ops/queue/thermos-ffx-901k-stone-900ml-pack-weight-check.md",
+    "manuscript": "ops/queue/thermos-ffx-901k-stone-900ml-pack-weight-check.md",
+    "evidence": "ops/evidence/thermos-ffx-901k-stone-900ml-pack-weight-check.md",
+    "images": [
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-hero.webp",
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-cap.webp",
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-hand.webp",
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-cup.webp",
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-base.webp",
+      "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-pack.webp"
+    ],
+    "preparedAt": "2026-11-30T10:42:00.000Z",
+    "verifiedAt": "2026-11-30T10:34:04.000Z",
+    "creatorSessionId": "ClaudeTakeover1920S-1130-sp",
+    "slot": "20261130-1920-shop",
+    "dryRunPassedAt": "2026-11-30T10:36:13.000Z",
+    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/logs/20261130-1920-shop-sp-dryrun2.log"
   }
 ]
