@@ -1,5 +1,34 @@
 [
   {
+    "slug": "triggerpoint-grid10-black-33cm-foam-roller-check",
+    "sourceURL": "https://www.coupang.com/vp/products/37851417?itemId=139701034&vendorItemId=3299574201",
+    "issuedURI": "https://link.coupang.com/a/i7qmzmzRJc",
+    "coupangChannel": "sportsdash",
+    "productTier": "buy-now",
+    "productName": "트리거포인트 그리드 1.0 폼롤러",
+    "option": "블랙 / 33 x 14 cm / 1개",
+    "verifyTokens": [
+      "트리거포인트 그리드 1.0 폼롤러",
+      "37851417 - 139701034"
+    ],
+    "file": "ops/queue/triggerpoint-grid10-black-33cm-foam-roller-check.md",
+    "manuscript": "ops/queue/triggerpoint-grid10-black-33cm-foam-roller-check.md",
+    "evidence": "ops/evidence/triggerpoint-grid10-black-33cm-foam-roller-check.md",
+    "images": [
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-hero.webp",
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-grid.webp",
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-core.webp",
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-hand.webp",
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-floor.webp",
+      "ops/queue/images/triggerpoint-grid10-black-33cm-foam-roller-check/sp-pack.webp"
+    ],
+    "preparedAt": "2026-12-01T04:26:00Z",
+    "verifiedAt": "2026-12-01T04:06:32Z",
+    "creatorSessionId": "agy:20261201-1300",
+    "owner": "gemini",
+    "slot": "20261201-1300-shop"
+  },
+  {
     "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
     "sourceURL": "https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516",
     "issuedURI": "https://link.coupang.com/a/i6cCw7kRWu",
@@ -21,7 +50,7 @@
       "ops/queue/images/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-pack.webp"
     ],
     "preparedAt": "2026-11-30T10:42:00.000Z",
-    "verifiedAt": "2026-11-30T10:34:04.000Z",
+    "verifiedAt": "2026-12-01T04:04:13Z",
     "creatorSessionId": "ClaudeTakeover1920S-1130-sp",
     "slot": "20261130-1920-shop",
     "dryRunPassedAt": "2026-11-30T10:36:13.000Z",

@@ -18,3 +18,5 @@ Research (Google/Naver search + 3+ originals read, no sentence copying): imparo.
 
 Official numbers used: 900ml, 보온효력 80도 이상(6시간), 보냉효력 9도 이하(6시간), 입구 약 3.6cm, 제품 크기 8x30cm(바닥지름x높이), 제품 중량 약 0.39kg, 소재 금속제(스테인리스)·폴리프로필렌·고무제, 색상 스톤·포레스트·샌드, FFX 보틀커버 별매. 360g(바디링·바닥커버 제거)은 판매처·후기에만 있고 카탈로그에는 없어 본문에서 출처 한정 표기. 제조국은 자료별 표기가 달라 생략. 가격·평점·후기 수·보온 시간 실측 주장 없음.
 Photos: GENEXIS gpt-image bridge, reference = Coupang product gallery image (ref-sp.jpg, shop-20261130-1920-sp), 6 originals individually read_file inspected (shape, charcoal body + grey-green cap/ring/bottom cover, single bottle, no text leakage). First cup render rejected (notch artifact) and regenerated as sp-cup2.
+
+Re-verified 2026-12-01T04:04:13Z (slot 20261201-1300-shop, owner gemini): Ordinary exact Coupang URL opened in Aside browser; title "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K", option "스톤 × 900ml × 1개", Coupang product number "8885729971 - 25938742720" matched both verifyTokens; in stock (장바구니 담기 / 바로구매 active, Rocket Delivery). Affiliate link not clicked.

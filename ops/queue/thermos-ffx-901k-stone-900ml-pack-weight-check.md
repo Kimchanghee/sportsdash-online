@@ -16,7 +16,7 @@ product:
   provider: coupang
   url: https://link.coupang.com/a/i6cCw7kRWu
   landingHost: www.coupang.com
-  verifiedAt: "2026-11-30T10:34:04Z"
+  verifiedAt: "2026-12-01T04:04:13Z"
   evidence: ops/evidence/thermos-ffx-901k-stone-900ml-pack-weight-check.md
 images:
   - src: /images/posts/thermos-ffx-901k-stone-900ml-pack-weight-check/thermos-hero.webp

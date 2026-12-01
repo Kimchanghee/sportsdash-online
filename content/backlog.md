@@ -95,3 +95,5 @@
 | nite-ize-s-biner-slidelock-3-black-bag-clip-check | pick | queued | S비너 슬라이드락 3번, 가방에 달기 전 확인할 것은? | SHOP 2026-11-28 19:20 (Claude takeover); six inspected photos; publication pending |
 
 | helinox-plastic-cupholder-frame-fit-not-universal-check | pick | queued | 헬리녹스 컵홀더, 비슷한 의자에도 맞을까요? | SHOP 2026-11-29 13:00; six inspected photos; publication pending |
+
+| triggerpoint-grid10-black-33cm-foam-roller-check | pick | queued | 트리거포인트 그리드 1.0 33cm, 등에도 충분할까요? | SHOP 2026-12-01 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
