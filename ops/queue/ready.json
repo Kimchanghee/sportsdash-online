@@ -1,33 +1,5 @@
 [
   {
-    "slug": "helinox-plastic-cupholder-frame-fit-not-universal-check",
-    "sourceURL": "https://www.coupang.com/vp/products/8798866634?itemId=25618268282&vendorItemId=95156023231&q=%ED%97%",
-    "issuedURI": "https://link.coupang.com/a/i363PDcoEK",
-    "productName": "헬리녹스 플라스틱 컵홀더",
-    "option": "블랙 / 1단 / 1개 / 플라스틱",
-    "verifyTokens": [
-      "헬리녹스 플라스틱 컵홀더",
-      "8798866634 - 25618268282"
-    ],
-    "file": "ops/queue/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
-    "manuscript": "ops/queue/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
-    "evidence": "ops/evidence/helinox-plastic-cupholder-frame-fit-not-universal-check.md",
-    "images": [
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-hero.webp",
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-rim.webp",
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-hand.webp",
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-cup.webp",
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-pack.webp",
-      "ops/queue/images/helinox-plastic-cupholder-frame-fit-not-universal-check/cup-care.webp"
-    ],
-    "preparedAt": "2026-11-29T04:26:19.355Z",
-    "verifiedAt": "2026-11-29T04:15:20.665Z",
-    "creatorSessionId": "XBJk5zZdPZFf6ShC",
-    "slot": "20261129-1300-shop",
-    "dryRunPassedAt": "2026-11-29T04:31:23.652Z",
-    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/logs/20261129-1300-shop-dryrun-fixed.log"
-  },
-  {
     "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
     "sourceURL": "https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516",
     "issuedURI": "https://link.coupang.com/a/i6cCw7kRWu",
