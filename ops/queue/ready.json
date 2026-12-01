@@ -26,7 +26,9 @@
     "verifiedAt": "2026-12-01T04:06:32Z",
     "creatorSessionId": "agy:20261201-1300",
     "owner": "gemini",
-    "slot": "20261201-1300-shop"
+    "slot": "20261201-1300-shop",
+    "dryRunPassedAt": "2026-12-01T04:27:36.295Z",
+    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/results/20261201-1300-shop-sp-dryrun.json"
   },
   {
     "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
