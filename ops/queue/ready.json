@@ -1,38 +1,5 @@
 [
   {
-    "slug": "camelbak-podium-710ml-black-jetvalve-cleaning-check",
-    "sourceURL": "https://www.coupang.com/vp/products/1684074924?itemId=25086055348&vendorItemId=92089865902",
-    "issuedURI": "https://link.coupang.com/a/i7R51U0snY",
-    "coupangChannel": "sportsdash",
-    "productTier": "buy-now",
-    "productName": "카멜백 포디엄 710ml 물병 등산 자전거 하이킹 물통",
-    "option": "Black / 710ml / 1개",
-    "verifyTokens": [
-      "카멜백 포디엄 710ml 물병 등산 자전거 하이킹 물통",
-      "1684074924 - 25086055348",
-      "Black × 1개"
-    ],
-    "file": "ops/queue/camelbak-podium-710ml-black-jetvalve-cleaning-check.md",
-    "manuscript": "ops/queue/camelbak-podium-710ml-black-jetvalve-cleaning-check.md",
-    "evidence": "ops/evidence/camelbak-podium-710ml-black-jetvalve-cleaning-check.md",
-    "images": [
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-hero.webp",
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-valve.webp",
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-cage.webp",
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-clean.webp",
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-lock.webp",
-      "ops/queue/images/camelbak-podium-710ml-black-jetvalve-cleaning-check/sp-pack.webp"
-    ],
-    "preparedAt": "2026-12-01T11:03:06.665Z",
-    "verifiedAt": "2026-12-01T10:31:27Z",
-    "creatorSessionId": "agy:20261201-1920",
-    "owner": "gemini",
-    "slot": "20261201-1920-shop",
-    "imageProvider": "gemini-web",
-    "dryRunPassedAt": "2026-12-01T11:05:27.081Z",
-    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/results/20261201-1920-shop-sp-dryrun2.json"
-  },
-  {
     "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
     "sourceURL": "https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516",
     "issuedURI": "https://link.coupang.com/a/i6cCw7kRWu",
