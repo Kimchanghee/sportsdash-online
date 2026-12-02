@@ -1,38 +1,5 @@
 [
   {
-    "slug": "zerotohero-lifting-pro-grip-black-l-size-strap-check",
-    "sourceURL": "https://www.coupang.com/vp/products/2270488247?itemId=20055020190&vendorItemId=73245654393",
-    "issuedURI": "https://link.coupang.com/a/i85jaDW8ei",
-    "coupangChannel": "sportsdash",
-    "productTier": "buy-now",
-    "productName": "제로투히어로 리프팅 프로 그립 일체형 헬스 스트랩",
-    "option": "L / BLACK / 1세트(좌우)",
-    "verifyTokens": [
-      "제로투히어로 리프팅 프로 그립 일체형 헬스 스트랩",
-      "2270488247 - 20055020190",
-      "L × BLACK × 1세트"
-    ],
-    "file": "ops/queue/zerotohero-lifting-pro-grip-black-l-size-strap-check.md",
-    "manuscript": "ops/queue/zerotohero-lifting-pro-grip-black-l-size-strap-check.md",
-    "evidence": "ops/evidence/zerotohero-lifting-pro-grip-black-l-size-strap-check.md",
-    "images": [
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-hero.webp",
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-pad.webp",
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-wrist.webp",
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-barbell.webp",
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-measure.webp",
-      "ops/queue/images/zerotohero-lifting-pro-grip-black-l-size-strap-check/sp-compare.webp"
-    ],
-    "preparedAt": "2026-12-02T04:20:00Z",
-    "verifiedAt": "2026-12-02T04:07:05Z",
-    "creatorSessionId": "agy:20261202-1300",
-    "owner": "gemini",
-    "slot": "20261202-1300-shop",
-    "imageProvider": "chatgpt-web",
-    "dryRunPassedAt": "2026-12-02T04:21:30.930Z",
-    "dryRunReceipt": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/bridge/results/20261202-1300-shop-sp-dryrun.json"
-  },
-  {
     "slug": "thermos-ffx-901k-stone-900ml-pack-weight-check",
     "sourceURL": "https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516",
     "issuedURI": "https://link.coupang.com/a/i6cCw7kRWu",
