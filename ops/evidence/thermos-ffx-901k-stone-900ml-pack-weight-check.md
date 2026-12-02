@@ -22,3 +22,5 @@ Photos: GENEXIS gpt-image bridge, reference = Coupang product gallery image (ref
 Re-verified 2026-12-01T04:04:13Z (slot 20261201-1300-shop, owner gemini): Ordinary exact Coupang URL opened in Aside browser; title "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K", option "스톤 × 900ml × 1개", Coupang product number "8885729971 - 25938742720" matched both verifyTokens; in stock (장바구니 담기 / 바로구매 active, Rocket Delivery). Affiliate link not clicked.
 
 Re-verified 2026-12-01T10:23:21Z (slot 20261201-1920-shop, owner gemini): Ordinary exact Coupang URL opened in Aside browser; title "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K", option "스톤 × 900ml × 1개", Coupang product number "8885729971 - 25938742720" matched verifyTokens; in stock (장바구니 담기 / 바로구매 active, Rocket Delivery). Affiliate link not clicked.
+
+Re-verified 2026-12-02T04:03:34Z (slot 20261202-1300-shop, owner gemini): Ordinary exact Coupang URL opened in Aside browser; title "써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K", option "스톤 × 900ml × 1개", Coupang product number "8885729971 - 25938742720" matched verifyTokens; in stock (장바구니 담기 / 바로구매 active, Rocket Delivery). Affiliate link not clicked.

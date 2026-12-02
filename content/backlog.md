@@ -99,3 +99,5 @@
 | triggerpoint-grid10-black-33cm-foam-roller-check | pick | queued | 트리거포인트 그리드 1.0 33cm, 등에도 충분할까요? | SHOP 2026-12-01 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
 
 | camelbak-podium-710ml-black-jetvalve-cleaning-check | pick | queued | 카멜백 포디엄 710ml, 제트밸브 세척과 보냉 여부 확인 | SHOP 2026-12-01 19:20 (owner gemini); six inspected gemini-web photos; buy-now; coupangChannel sportsdash; publication pending |
+
+| zerotohero-lifting-pro-grip-black-l-size-strap-check | pick | queued | 제로투히어로 프로 그립 L 사이즈, 손목 둘레와 줄 스트랩 차이 | SHOP 2026-12-02 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
