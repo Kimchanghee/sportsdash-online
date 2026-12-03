@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "slug": "stanley-classic-legendary-1-4l-hammertone-silver-check",
+    "sourceURL": "https://www.coupang.com/vp/products/9750310824?itemId=21311891784",
+    "issuedURI": "https://link.coupang.com/a/jaKicIOriS",
+    "coupangChannel": "sportsdash",
+    "productTier": "buy-now",
+    "productName": "스탠리 클래식 레전더리 진공 보온병",
+    "option": "해머톤실버 × 1.4L × 1개",
+    "verifyTokens": [
+      "스탠리 클래식 레전더리 진공 보온병",
+      "9750310824 - 21311891784",
+      "해머톤실버 × 1.4L × 1개"
+    ],
+    "buyNowConditions": [
+      "리뷰 1,000개 이상",
+      "1만~5만 원대",
+      "12월 방한·보온 계절 필수",
+      "판매자로켓·무료배송"
+    ],
+    "file": "ops/queue/stanley-classic-legendary-1-4l-hammertone-silver-check.md",
+    "manuscript": "ops/queue/stanley-classic-legendary-1-4l-hammertone-silver-check.md",
+    "evidence": "ops/evidence/stanley-classic-legendary-1-4l-hammertone-silver-check.md",
+    "images": [
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-hero.webp",
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-cup.webp",
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-stopper.webp",
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-handle.webp",
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-size.webp",
+      "ops/queue/images/stanley-classic-legendary-1-4l-hammertone-silver-check/sp-clean.webp"
+    ],
+    "preparedAt": "2026-12-03T04:26:32Z",
+    "verifiedAt": "2026-12-03T04:08:55Z",
+    "creatorSessionId": "claude:20261203-1300",
+    "owner": "claude",
+    "slot": "20261203-1300-shop",
+    "imageProvider": "chatgpt-web"
+  }
+]
