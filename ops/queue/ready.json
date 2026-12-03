@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "slug": "stanley-quencher-h2o-ash-1-18l-cupholder-lid-check",
+    "sourceURL": "https://www.coupang.com/vp/products/6792297030?itemId=25743675858",
+    "issuedURI": "https://link.coupang.com/a/jbbm4ClHoW",
+    "coupangChannel": "sportsdash",
+    "productTier": "buy-now",
+    "productName": "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
+    "option": "애쉬 × 1.18L × 1개",
+    "verifyTokens": [
+      "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
+      "6792297030 - 25743675858",
+      "1.18L"
+    ],
+    "file": "ops/queue/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md",
+    "manuscript": "ops/queue/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md",
+    "evidence": "ops/evidence/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md",
+    "images": [
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-hero.webp",
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-cupholder.webp",
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-desk.webp",
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-lid.webp",
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-wash.webp",
+      "ops/queue/images/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/sp-bag.webp"
+    ],
+    "preparedAt": "2026-12-03T11:40:27Z",
+    "verifiedAt": "2026-12-03T11:34:08Z",
+    "creatorSessionId": "claude-cli:20261203-1920",
+    "owner": "claude",
+    "slot": "20261203-1920-shop-makeup",
+    "imageProvider": "chatgpt-web",
+    "dryRunPassedAt": "2026-12-03T11:40:35Z"
+  }
+]

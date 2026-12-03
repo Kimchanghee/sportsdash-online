@@ -1,0 +1,47 @@
+{
+  "slug": "stanley-quencher-h2o-ash-1-18l-cupholder-lid-check",
+  "manuscript": "ops/queue/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md",
+  "imageProvider": "chatgpt-web",
+  "jobs": [
+    {
+      "name": "sp-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-hero2.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "sp-cupholder.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-cupholder.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "sp-desk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-desk.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "sp-lid.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-lid.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "sp-wash.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-wash2.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "sp-bag.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261203-1920/sp/sp-bag.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    }
+  ],
+  "rejected": [
+    "sp-hero (cream, not ash)",
+    "sp-wash (invented extra lid parts and brush)"
+  ]
+}

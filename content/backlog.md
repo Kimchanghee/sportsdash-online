@@ -103,3 +103,4 @@
 | zerotohero-lifting-pro-grip-black-l-size-strap-check | pick | queued | 제로투히어로 프로 그립 L 사이즈, 손목 둘레와 줄 스트랩 차이 | SHOP 2026-12-02 13:00 (owner gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
 
 | stanley-classic-legendary-1-4l-hammertone-silver-check | pick | queued | 스탠리 클래식 레전더리 1.4L, 캠핑 보온병 크기 괜찮을까? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
+| stanley-quencher-h2o-ash-1-18l-cupholder-lid-check | pick | queued | 스탠리 퀜처 1.18L 애쉬, 차 컵홀더에 맞을까? | SHOP 2026-12-03 19:20 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel sportsdash |
