@@ -1,0 +1,43 @@
+{
+  "slug": "claymore-ultra-mini-clc-401bk-tent-light-check",
+  "manuscript": "ops/queue/claymore-ultra-mini-clc-401bk-tent-light-check.md",
+  "imageProvider": "chatgpt-web",
+  "jobs": [
+    {
+      "name": "cl-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l1.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "cl-tent.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l2.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "cl-hand.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l3.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "cl-tripod.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l4.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "cl-pack.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l5.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    },
+    {
+      "name": "cl-map.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261204-1300-makeup/l6.png",
+      "width": 1280,
+      "verdict": "accepted_read_file"
+    }
+  ]
+}
