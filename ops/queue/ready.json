@@ -28,6 +28,8 @@
       "5002509278 - 6688398056",
       "CLC-401BK"
     ],
-    "verifiedAt": "2026-12-04T15:59:00Z"
+    "verifiedAt": "2026-12-04T15:59:00Z",
+    "dryRunPassedAt": "2026-12-04T16:11:45Z",
+    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261204-1300mk-dry-ws2.json"
   }
 ]
