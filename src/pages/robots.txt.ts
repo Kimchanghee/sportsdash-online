@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { site } from '../site.config';
 
 // Explicitly allow search engines (Google, Bing, Naver Yeti, Daum) and AI answer/search crawlers.
-const agents = ['Googlebot', 'Bingbot', 'Yeti', 'Daumoa', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended'];
+const agents = ['Googlebot', 'Bingbot', 'Yeti', 'Daumoa', 'YandexBot', 'facebookexternalhit', 'meta-externalagent', 'DuckDuckBot', 'Applebot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Amazonbot'];
 const body = [
   ...agents.flatMap((a) => [`User-agent: ${a}`, 'Allow: /', '']),
   'User-agent: *',
