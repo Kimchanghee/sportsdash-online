@@ -24,6 +24,12 @@
     "preparedAt": "2026-12-05T04:14:26.775Z",
     "verifiedAt": "2026-12-05T04:12:00Z",
     "creatorSessionId": "ClaudeTakeover1300-20261205-fork-sportsdash",
-    "slot": "20261205-1300-shop"
+    "slot": "20261205-1300-shop",
+    "owner": "claude",
+    "imageProvider": "chatgpt-web",
+    "coupangChannel": "sportsdash",
+    "productTier": "buy-now",
+    "dryRunPassedAt": "2026-12-05T04:15:27Z",
+    "dryRunReceipt": "rebuild-202610/_mac/bridge/results/20261205-1300-spd-dryrun2.json"
   }
 ]
