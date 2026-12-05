@@ -114,7 +114,8 @@ export function gateSource(file, { kind, logEntries = [], now = new Date(), know
   if (!Array.isArray(fm.sources) || fm.sources.length === 0) e('sources[] empty');
   else for (const s of fm.sources) {
     if (!/^https:\/\//.test(String(s?.url ?? '')) || !s?.title) e(`bad source ${JSON.stringify(s)}`);
-    if (DIRECT_PROVIDER_HOSTS.has(hostOf(s?.url))) e(`direct provider link in sources (use the affiliate link): ${s.url}`);
+    // 출처의 직링크는 템플릿이 앵커 대신 텍스트로 그리므로 라이브 누수는 없다. 수수료를 받으려면 제휴 링크로 바꾸라고 알린다.
+    if (DIRECT_PROVIDER_HOSTS.has(hostOf(s?.url))) warnings.push(`source uses the direct product page (plain text; use product.url for commission): ${s.url}`);
   }
   if (fm.faq && !Array.isArray(fm.faq)) e('faq must be a list');
 

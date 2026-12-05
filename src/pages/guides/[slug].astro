@@ -5,7 +5,7 @@ import Checklist from '../../components/Checklist.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { metaDescription, allGuides, guidePath, articleLd, faqLd, ymd, koDate, type Guide } from '../../lib/content';
 import { categoryBySlug, site } from '../../site.config';
-import { sourceLinkAttrs } from '../../lib/source-link';
+import { sourceLinkAttrs, isDirectProviderUrl, sourceProductId } from '../../lib/source-link';
 
 export async function getStaticPaths() {
   const guides = await allGuides();
@@ -52,7 +52,7 @@ const crumbs = [ { name: '홈', href: '/' }, { name: cat.name, href: `/category/
         )}
         <section class="sources" data-gate="sources">
           <h2>출처 · 기준일 {koDate(d.data_asof)}</h2>
-          <ul>{d.sources.map((s) => <li><a href={s.url} {...sourceLinkAttrs(s.url)}>{s.title}</a></li>)}</ul>
+          <ul>{d.sources.map((s) => <li>{isDirectProviderUrl(s.url) ? <>{s.title} (상품번호 {sourceProductId(s.url)})</> : <a href={s.url} {...sourceLinkAttrs(s.url)}>{s.title}</a>}</li>)}</ul>
         </section>
         <nav class="related" aria-labelledby="rel-h">
           <h2 id="rel-h">이어서 볼 체크리스트</h2>
