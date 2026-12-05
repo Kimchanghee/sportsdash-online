@@ -107,3 +107,5 @@
 | claymore-ultra-mini-clc-401bk-tent-light-check | pick | queued | 크레모아 울트라 미니 랜턴, 텐트 조명으로 충분할까? | SHOP 2026-12-04 13:00 makeup (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash |
 
 | hydroflask-32oz-travel-tumbler-black-cupholder-lid-check | pick | queued | 하이드로플라스크 32온즈 텀블러, 차 컵홀더에 들어갈까? | SHOP 2026-12-05 13:00 (owner claude, takeover none); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
+
+| onyji-sd51-2l-hydration-bladder-pack-sleeve-check | pick | queued | 오니지 SD51 워터백 2L, 배낭 칸에 넣고 쓰기 괜찮을까? | SHOP 2026-12-05 19:20 (owner claude, takeover none); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
