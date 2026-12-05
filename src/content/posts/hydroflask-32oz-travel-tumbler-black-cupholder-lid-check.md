@@ -69,7 +69,7 @@ sources:
   - title: "Water Bottle Advisor, Hydro Flask Travel Tumbler 리뷰"
     url: "https://waterbottleadvisor.com/hydro-flask-travel-tumbler-review"
   - title: "쿠팡 하이드로플라스크 올어라운드 트래블텀블러 블랙 옵션 화면"
-    url: "https://www.coupang.com/vp/products/8202664535?itemId=28084851683&vendorItemId=95041275566"
+    url: "https://link.coupang.com/a/jd3Zhr7FK0"
 faq:
   - q: "뜨거운 커피를 담아도 되나요?"
     a: "제조사 공식 페이지는 빨대 뚜껑이 뜨거운 음료용이 아니라고 안내합니다. 쿠팡 옵션 화면에는 보온/보냉이라고 적혀 있지만, 이 글은 공식 안내를 기준으로 차가운 음료 용도로 설명합니다."

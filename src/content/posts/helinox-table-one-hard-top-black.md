@@ -33,7 +33,7 @@ images:
 sources:
   - { title: "Helinox Table One Hard Top 공식 제품 페이지 (Specifications)", url: "https://helinox.com/products/table-one-hard-top" }
   - { title: "헬리녹스 코리아 테이블원 하드탑 제품 페이지", url: "https://www.helinox.co.kr/shop/shopdetail.html?branduid=3552725" }
-  - { title: "쿠팡 상품 상세 (옵션·상세 표기)", url: "https://www.coupang.com/vp/products/7786090852?itemId=21053791063&vendorItemId=88116253660" }
+  - { title: "쿠팡 상품 상세 (옵션·상세 표기)", url: "https://link.coupang.com/a/h1oPReJII0" }
 faq:
   - { q: "테이블원 하드탑 높이와 무게는 얼마인가요?", a: "헬리녹스 해외 공식 사양표와 이 쿠팡 판매 페이지의 높이·무게 표기가 서로 달라 이 글에는 숫자를 적지 않았습니다. 의자와의 높이 조합이나 배낭 무게가 중요하다면 주문 전에 판매자 표기를 확인하세요." }
   - { q: "라지(L)와는 어떻게 다른가요?", a: "같은 이름 뒤에 라지(L)가 붙은 제품은 상판이 더 넓은 별도 모델입니다. 이 글의 링크는 일반형 하드탑블랙 옵션이며, 쿠팡에는 일반형과 라지가 한 페이지에 섞인 판매 글도 있어 옵션명을 꼭 확인해야 합니다." }

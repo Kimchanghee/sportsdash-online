@@ -68,7 +68,7 @@ sources:
   - title: TriggerPoint 일본 MB1 공식 비교
     url: https://triggerpoint.jp/products/mb1
   - title: 현재 정확 MB1 단품 옵션
-    url: https://www.coupang.com/vp/products/9574748303?itemId=25849889055
+    url: https://link.coupang.com/a/iNvuEMvsUC
 faq:
   - q: 폼롤러와 같은 도구인가요?
     a: 아닙니다. 작은 구형 볼과 긴 원통형 롤러는 형태와 접촉 면적이 다릅니다.

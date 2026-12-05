@@ -34,7 +34,7 @@ sources:
   - { title: "스노우피크코리아 티탄싱글머그220 상품 상세 (MG-141 사양)", url: "https://www.snowpeak.co.kr/products/detail?godCd=MG-141" }
   - { title: "Snow Peak 공식 온라인스토어 チタンシングルマグ 220 (MG-141)", url: "https://ec.snowpeak.co.jp/item/SNP0117A0183" }
   - { title: "Snow Peak UK Titanium Single Wall Mugs (직화·포개기·세척 안내)", url: "https://www.snowpeak.co.uk/products/mg-142" }
-  - { title: "쿠팡 상품 상세 (옵션·판매자·속성 표기)", url: "https://www.coupang.com/vp/products/8508013368?itemId=23557340490&vendorItemId=90583389421" }
+  - { title: "쿠팡 상품 상세 (옵션·판매자·속성 표기)", url: "https://link.coupang.com/a/ieD8YJarbo" }
 faq:
   - { q: "220ml면 커피 한 잔이 들어가나요?", a: "제조사 표기 용량은 220ml이고, 이는 가득 채웠을 때 기준으로 보는 편이 안전합니다. 넘치지 않게 마시려면 그보다 조금 적게 담게 되니, 큰 머그로 넉넉히 마시는 편이라면 300이나 450을 함께 비교해 보세요." }
   - { q: "버너 위에 바로 올려도 되나요?", a: "Snow Peak는 싱글월 머그를 열원 위에 바로 올려 데우거나 조리할 수 있다고 안내합니다. 다만 금속이 한 겹이라 불에서 내릴 때 몸체가 뜨거울 수 있으니 손잡이를 펼쳐 잡고, 빈 컵을 불에 올려 두지 마세요." }

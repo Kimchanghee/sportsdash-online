@@ -33,7 +33,7 @@ images:
 sources:
   - { title: "Black Diamond Moji R+ Rechargeable Lantern 공식 제품 페이지 (Spec)", url: "https://blackdiamondequipment.com/products/moji-r-rechargeable-lantern" }
   - { title: "블랙다이아몬드 코리아 모지 R+ 랜턴 (ITEM #BD620685)", url: "https://blackdiamondequipment.co.kr/goods/view?no=7470" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://www.coupang.com/vp/products/7571671847?itemId=22393462909&vendorItemId=89438399165" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6dQ85sS04" }
 faq:
   - { q: "C타입 케이블로 충전할 수 있나요?", a: "제조사는 마이크로 USB 충전 포트라고 밝히고 있습니다. C타입 케이블은 그대로 꽂히지 않으니 마이크로 USB 케이블이나 변환 젠더를 챙기세요." }
   - { q: "건전지를 넣어 쓸 수 있나요?", a: "모지 R+는 내장 리튬이온 배터리를 충전해 쓰는 모델입니다. AAA 건전지를 쓰려면 같은 판매 페이지의 건전지형 모지 옵션을 따로 확인해야 합니다." }

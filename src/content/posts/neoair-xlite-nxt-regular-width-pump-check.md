@@ -67,7 +67,7 @@ sources:
   - title: Therm-a-Rest 공식 공기 주입 안내
     url: https://cascadedesigns.com/blogs/thermarest-gear/how-to-inflate-thermarest-sleeping-pad
   - title: 쿠팡 NXT R 옐로우 선택 옵션
-    url: https://www.coupang.com/vp/products/8522165318?itemId=22002486803&vendorItemId=89733156358
+    url: https://link.coupang.com/a/iPBCRm05p6
 faq:
   - q: R과 RW는 길이도 다른가요?
     a: 한국 공식 안내에서 두 모델의 길이는 183cm이며 폭은 각각 51cm와 64cm로 구분됩니다.

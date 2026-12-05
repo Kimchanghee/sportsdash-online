@@ -54,7 +54,7 @@ sources:
   - title: "AS ONE PR-323ROR 전원 설명"
     url: "https://axel.as-1.co.jp/asone/d/67-9227-47/"
   - title: "쿠팡 정확 옵션"
-    url: "https://www.coupang.com/vp/products/9788621933?itemId=29307400119&vendorItemId=96222689322"
+    url: "https://link.coupang.com/a/irV3eTgPuK"
 faq:
   - q: "건전지가 포함되나요?"
     a: "제조사 공식 구성에는 건전지가 포함되지 않습니다. AA 알칼라인 건전지 네 개를 사용하며 판매자 구성도 다시 확인하세요."

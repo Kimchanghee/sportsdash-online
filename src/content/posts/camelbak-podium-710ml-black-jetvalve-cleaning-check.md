@@ -67,7 +67,7 @@ sources:
   - title: "바이크매거진 카멜백 포디엄 기능·세척 안내"
     url: "https://www.bikem.co.kr/"
   - title: "쿠팡 카멜백 포디엄 710ml Black 1개 옵션"
-    url: "https://www.coupang.com/vp/products/1684074924?itemId=25086055348&vendorItemId=92089865902"
+    url: "https://link.coupang.com/a/i7R51U0snY"
 faq:
   - q: "이 710ml 기본 포디엄 모델에도 이중벽 보냉 기능이 들어 있나요?"
     a: "아니요. 이중벽 보냉 구조는 포디엄 칠(Chill)이나 포디엄 아이스(Ice) 라인의 특징입니다. 기본 포디엄은 단일벽 경량 스퀴즈 물병으로 가볍고 쥐어짜기 쉬운 쪽에 초점이 맞춰져 있습니다."

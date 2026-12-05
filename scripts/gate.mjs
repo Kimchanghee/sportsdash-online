@@ -55,6 +55,10 @@ const QUESTION_H2 = /(\?|？)\s*$|무엇|어떻게|어떤|왜|언제|얼마|몇|
 
 const providerHosts = Object.fromEntries(Object.entries(providers).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [k, v.hosts]));
 const allAffHosts = new Set(Object.values(providerHosts).flat());
+// 제휴가 아니라 일반 상품 페이지로 가는 호스트. 이런 링크로 독자가 사면 수수료가 0이므로 발행을 막는다.
+// (2026-12-05: 출처 목록의 www.coupang.com 직링크 26쪽이 게이트를 통과해 라이브에 남아 있었다.)
+export const DIRECT_PROVIDER_HOSTS = new Set(['www.coupang.com', 'm.coupang.com', 'coupang.com']);
+const hostOf = (u) => { try { return new URL(String(u)).host; } catch { return ''; } };
 
 // ---------- helpers ----------
 function splitFrontmatter(text) {
@@ -108,7 +112,10 @@ export function gateSource(file, { kind, logEntries = [], now = new Date(), know
   for (const k of ['published', 'updated']) if (fm[k] && !iso.test(String(fm[k]))) e(`${k} must be ISO datetime with explicit zone`);
   if (fm.updated && fm.published && String(fm.updated) < String(fm.published)) e('updated earlier than published');
   if (!Array.isArray(fm.sources) || fm.sources.length === 0) e('sources[] empty');
-  else for (const s of fm.sources) if (!/^https:\/\//.test(String(s?.url ?? '')) || !s?.title) e(`bad source ${JSON.stringify(s)}`);
+  else for (const s of fm.sources) {
+    if (!/^https:\/\//.test(String(s?.url ?? '')) || !s?.title) e(`bad source ${JSON.stringify(s)}`);
+    if (DIRECT_PROVIDER_HOSTS.has(hostOf(s?.url))) e(`direct provider link in sources (use the affiliate link): ${s.url}`);
+  }
   if (fm.faq && !Array.isArray(fm.faq)) e('faq must be a list');
 
   // body checks
@@ -131,6 +138,7 @@ export function gateSource(file, { kind, logEntries = [], now = new Date(), know
   if (internal.length < RULES.minInternalLinksSource) e(`internal links in body ${internal.length} < ${RULES.minInternalLinksSource}`);
   if (knownPaths) for (const l of internal) { const p = l.href.split('#')[0]; if (!knownPaths.has(p.endsWith('/') ? p : p + '/')) e(`internal link to unknown page ${l.href}`); }
   for (const l of links) if (/^https?:/.test(l.href)) { try { new URL(l.href); } catch { e(`bad url ${l.href}`); } }
+  for (const l of links) if (DIRECT_PROVIDER_HOSTS.has(hostOf(l.href))) e(`direct provider link in body (use the affiliate link): ${l.href}`);
 
   // commerce checks
   if (kind === 'post') {
@@ -143,6 +151,8 @@ export function gateSource(file, { kind, logEntries = [], now = new Date(), know
     if (hosts && host && !hosts.includes(host)) e(`product.url host ${host} not on ${p.provider} allowlist [${hosts.join(', ')}]`);
     if (/search|query=|q=/.test(String(p.url)) && !/link\.coupang\.com\/a\//.test(String(p.url))) warnings.push('product.url looks like a search URL; must land on the exact product');
     if (p.verifiedAt && !iso.test(String(p.verifiedAt))) e('product.verifiedAt must be ISO with zone');
+    // sourceURL 은 "일반 상품 페이지"다. 제휴 링크로 바꾸면 게시기의 상품 확인이 무의미해진다.
+    if (p.sourceURL !== undefined && p.provider === 'coupang' && !/^https:\/\/www\.coupang\.com\/vp\/products\//.test(String(p.sourceURL))) e('product.sourceURL must be the ordinary www.coupang.com/vp/products/ page');
     if (p.verifiedAt && fm.published && (new Date(fm.published) - new Date(p.verifiedAt)) / 864e5 > 5) e('product link verified more than 5 days before publish; re-verify');
     const affLinks = links.filter((l) => { try { return allAffHosts.has(new URL(l.href).host); } catch { return false; } });
     if (affLinks.length > 1) e(`${affLinks.length} in-text affiliate links (max 1)`);
@@ -269,6 +279,9 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
     if (ans !== String(entry.fm.answer).trim()) e('visible direct answer does not match frontmatter.answer');
     if (h1 !== String(entry.fm.title)) e('h1 != frontmatter.title');
     if (!/data-gate="sources"/.test(main)) e('sources block missing');
+    for (const m of main.matchAll(/<a\s[^>]*href="(https?:\/\/[^"]+)"[^>]*>/g)) {
+      if (DIRECT_PROVIDER_HOSTS.has(hostOf(decode(m[1])))) e(`untagged direct provider link ${m[1]}`);
+    }
     for (const s of entry.fm.sources ?? []) if (!main.includes(`href="${s.url.replace(/&/g, '&amp;')}"`) && !main.includes(`href="${s.url}"`)) e(`source link not rendered: ${s.url}`);
     if ((entry.fm.faq ?? []).length && !/data-gate="faq"/.test(main)) e('faq in frontmatter but not visible');
     for (const re of BANNED_FIRST_HAND) if (re.test(visible)) e(`first-hand/review phrase on page ${re}`);

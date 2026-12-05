@@ -67,7 +67,7 @@ sources:
   - title: "잇템랩 제로투히어로 프로 그립 사이즈·구성 정리"
     url: "https://ittemlab.com/"
   - title: "쿠팡 제로투히어로 리프팅 프로 그립 L BLACK 1세트 옵션"
-    url: "https://www.coupang.com/vp/products/2270488247?itemId=20055020190&vendorItemId=73245654393"
+    url: "https://link.coupang.com/a/i85jaDW8ei"
 faq:
   - q: "손목 둘레가 17.5cm 경계선에 걸리면 M과 L 중 무엇을 고르나요?"
     a: "제로투히어로 공식 사이즈 표 기준 M은 16~18cm, L은 17.5~19.5cm입니다. 손목 둘레가 겹치는 구간이라면 손바닥 길이가 긴 편일 때 L로 올려야 패드가 바벨을 충분히 감쌉니다."

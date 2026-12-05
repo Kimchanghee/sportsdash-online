@@ -71,7 +71,7 @@ sources:
   - title: Pack Hacker S-Biner SlideLock 리뷰(알루미늄 버전)
     url: https://www.packhacker.com/travel-gear/nite-ize/s-biner-slidelock-aluminum
   - title: 쿠팡 정확한 스테인레스 3번 블랙 선택 상품
-    url: https://www.coupang.com/vp/products/2367817?itemId=10886535&vendorItemId=3016317279
+    url: https://link.coupang.com/a/i2S5N2rLMa
 faq:
   - q: 등반이나 몸을 지탱하는 용도로 써도 되나요?
     a: 아닙니다. 제조사 경고는 등반용이 아니며 분리 시 부상이나 재산 피해가 생길 수 있는 곳에 쓰지 말라고 안내합니다.

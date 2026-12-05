@@ -32,7 +32,7 @@ images:
 sources:
   - { title: "Black Diamond Distance Carbon FLZ Poles 공식 제품 페이지 (Spec)", url: "https://blackdiamondequipment.com/products/distance-carbon-flz-poles" }
   - { title: "블랙다이아몬드 코리아 디스턴스 카본 FLZ 폴 (ITEM #BD112555)", url: "https://blackdiamondequipment.co.kr/goods/view?no=9543" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://www.coupang.com/vp/products/8640194243?itemId=25073378663&vendorItemId=92077407569" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h234y5bGNg" }
 faq:
   - { q: "판매 페이지의 154g은 한 짝 무게인가요?", a: "판매 페이지에는 기준이 적혀 있지 않습니다. 제조사는 95~110cm 사이즈의 한 쌍 무게를 308g으로 밝히고 있어, 154g은 그 절반과 같은 값입니다. 무게 비교는 제조사 한 쌍 기준으로 하세요." }
   - { q: "키가 사이즈 경계에 걸리면 어느 쪽을 고르나요?", a: "평지에서 팔꿈치 90도가 되는 높이를 재고, 그 값이 범위 끝에 가깝다면 내리막을 많이 걷는지 오르막이 많은지로 정하는 방법이 흔히 쓰입니다. 내리막에서는 스틱을 조금 길게 쓰는 경우가 많습니다." }

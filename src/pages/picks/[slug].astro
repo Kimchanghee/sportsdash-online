@@ -6,6 +6,7 @@ import ProductCard from '../../components/ProductCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, faqLd, ymd, koDate, isPhoto, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
+import { sourceLinkAttrs } from '../../lib/source-link';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -65,7 +66,7 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
         <AdSlot id="pick-end" />
         <section class="sources" data-gate="sources">
           <h2>출처</h2>
-          <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul>
+          <ul>{d.sources.map((s) => <li><a href={s.url} {...sourceLinkAttrs(s.url)}>{s.title}</a></li>)}</ul>
           <p>링크 확인 {koDate(d.product.verifiedAt)} · 마지막 수정 <time datetime={d.updated}>{koDate(d.updated)}</time></p>
         </section>
         <nav class="related" aria-labelledby="rel-h">

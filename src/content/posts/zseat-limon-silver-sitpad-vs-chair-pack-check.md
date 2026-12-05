@@ -67,7 +67,7 @@ sources:
   - title: CleverHiker Z Seat 구조와 사용 한계
     url: https://www.cleverhiker.com/backpacking/therm-a-rest-z-seat-pad-review/
   - title: 쿠팡 정확한 레몬·실버 선택 상품
-    url: https://www.coupang.com/vp/products/8669310935?itemId=25164842992&vendorItemId=95499749245
+    url: https://link.coupang.com/a/i2rCP6vYXc
 faq:
   - q: 공기를 넣어서 쓰는 방석인가요?
     a: 아닙니다. 공식 설명은 아코디언으로 접는 폐쇄기포 발포 구조입니다.

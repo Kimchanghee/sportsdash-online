@@ -1,6 +1,8 @@
 {
   "name": "sportsdash-online-v2",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" }
+  "assets": { "directory": "./dist", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" },
+  // 공개 주소는 커스텀 도메인(sportsdash.online)뿐이다. workers.dev·미리보기 주소는 켜지 않는다.
+  "workers_dev": false,
+  "preview_urls": false
 }
-

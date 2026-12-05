@@ -32,7 +32,7 @@ images:
   - { src: "/images/posts/kovea-escape-cookset-1-2p/escape-two-mugs.webp", alt: "해 질 녘 두 사람이 작은 포트와 팬을 그릇처럼 들고 먹는 손과 버너 위 큰 포트", role: context, credit: "스포츠대시 제작 (KOVEA 공식 제품 사진 참고)", rights: generated }
 sources:
   - { title: "KOVEA 공식 쿡웨어 소개 (ESCAPE VKK-ES01)", url: "https://www.kovea.com/%EB%B3%B5%EC%A0%9C-alpine-master" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://www.coupang.com/vp/products/351146?itemId=862166&vendorItemId=3000727018" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6d9Z4PQ0O" }
 faq:
   - { q: "뚜껑을 프라이팬으로 써도 되나요?", a: "뚜껑에 접이식 손잡이가 있어 팬이나 접시처럼 쓰는 경우가 많습니다. 다만 제조사와 판매 페이지 어디에도 눌어붙지 않는 코팅 팬이라는 표기는 없어, 기름을 두르고 약한 불로 쓰는 편이 안전합니다." }
   - { q: "가스와 버너가 안에 들어가나요?", a: "판매 페이지에는 포트 크기만 있고 가스 용량별 수납 여부는 적혀 있지 않습니다. 쓰는 가스와 버너의 지름·높이를 재서 1L 포트 안쪽에 들어가는지 확인하세요." }

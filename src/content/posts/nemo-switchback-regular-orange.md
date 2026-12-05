@@ -30,7 +30,7 @@ images:
   - { src: "/images/posts/nemo-switchback-regular-orange/nemo-packing-scale.webp", alt: "나무 데크 위에 접어 둔 스위치백 매트 블록 옆에 등산화와 물병을 놓은 모습", role: detail, credit: "스포츠대시 제작 (NEMO 공식 제품 사진 참고)", rights: generated }
 sources:
   - { title: "NEMO Switchback 공식 제품 페이지 (Product Specs, Regular)", url: "https://www.nemoequipment.com/products/switchback-ultralight-sleeping-pad" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://www.coupang.com/vp/products/8680568427?itemId=25199686161&vendorItemId=92196293763" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h0f8FYJRts" }
   - { title: "월간산: 백패킹 에어매트·발포매트 14종", url: "https://san.chosun.com/news/articleView.html?idxno=25427" }
 faq:
   - { q: "스위치백 레귤러 무게는 얼마인가요?", a: "제조사 사양표와 이 쿠팡 판매 페이지의 필수 표기 무게가 서로 달라 이 글에는 숫자를 적지 않았습니다. 무게가 중요하다면 주문 전에 판매자에게 실제 표기 기준을 확인하세요." }

@@ -32,7 +32,7 @@ images:
   - { src: "/images/posts/ganesha-ultra-comfort-6mm-yoga-mat/ganesha-practice-towel.webp", alt: "앞쪽 끝에 흰 수건을 접어 둔 요가매트 위에서 낮은 런지 자세를 한 사람", role: use, credit: "스포츠대시 제작 (가네샤요가프랍스 Milk Sand 상품 사진 참고)", rights: generated }
 sources:
   - { title: "가네샤요가프랍스 울트라컴포트 6mm 제조사 상품 페이지", url: "https://ganeshayogaprops.com/47?idx=157" }
-  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://www.coupang.com/vp/products/8522471997?itemId=24650131748&vendorItemId=91660750475" }
+  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/hYpB0V6t9o" }
 faq:
   - { q: "울트라컴포트 6mm는 들고 다니기 좋은 매트인가요?", a: "제조사 표기 무게가 3.8kg이라 매번 들고 이동하기보다 집이나 요가원에 깔아 두고 쓰는 쪽에 가깝습니다. 휴대가 우선이라면 더 가벼운 매트를 함께 비교해 보세요." }
   - { q: "매트 소재는 무엇인가요?", a: "제조사 상품정보에 따르면 손과 발이 닿는 윗면은 PU(인조가죽), 바닥과 닿는 아랫면은 천연고무입니다." }
