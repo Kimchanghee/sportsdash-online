@@ -1,0 +1,36 @@
+{
+  "slug": "hydroflask-32oz-travel-tumbler-black-cupholder-lid-check",
+  "manuscript": "ops/queue/hydroflask-32oz-travel-tumbler-black-cupholder-lid-check.md",
+  "jobs": [
+    {
+      "name": "01-hf-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-hero.png",
+      "width": 1280
+    },
+    {
+      "name": "02-hf-cup.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-cup.png",
+      "width": 1280
+    },
+    {
+      "name": "03-hf-lid.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-lid.png",
+      "width": 1280
+    },
+    {
+      "name": "04-hf-wash.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-wash.png",
+      "width": 1280
+    },
+    {
+      "name": "05-hf-bag.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-bag.png",
+      "width": 1280
+    },
+    {
+      "name": "06-hf-walk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261205-1300-spd/hf-walk.png",
+      "width": 1280
+    }
+  ]
+}

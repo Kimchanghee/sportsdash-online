@@ -105,3 +105,5 @@
 | stanley-classic-legendary-1-4l-hammertone-silver-check | pick | queued | 스탠리 클래식 레전더리 1.4L, 캠핑 보온병 크기 괜찮을까? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
 | stanley-quencher-h2o-ash-1-18l-cupholder-lid-check | pick | queued | 스탠리 퀜처 1.18L 애쉬, 차 컵홀더에 맞을까? | SHOP 2026-12-03 19:20 makeup (owner claude, takeover claude_from_gemini); inspected chatgpt-web photos; buy-now; coupangChannel sportsdash |
 | claymore-ultra-mini-clc-401bk-tent-light-check | pick | queued | 크레모아 울트라 미니 랜턴, 텐트 조명으로 충분할까? | SHOP 2026-12-04 13:00 makeup (owner claude, takeover claude_from_gemini); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash |
+
+| hydroflask-32oz-travel-tumbler-black-cupholder-lid-check | pick | queued | 하이드로플라스크 32온즈 텀블러, 차 컵홀더에 들어갈까? | SHOP 2026-12-05 13:00 (owner claude, takeover none); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
