@@ -69,7 +69,7 @@ sources:
   - title: "GL Extra, AONIJIE Water Bladder SD51 사양"
     url: "https://glextra.com/products/aonijie-sd51-3l-water-bladder"
   - title: "쿠팡 오니지 소프트 리저버 스포츠 워터백 SD51 2L 옵션 화면"
-    url: "https://www.coupang.com/vp/products/6959355253?itemId=20912023769"
+    url: "https://link.coupang.com/a/jeu7XZmFTU"
 faq:
   - q: "뜨거운 물이나 따뜻한 차를 담아도 되나요?"
     a: "판매처 설명의 권장 수온은 -20~50℃이고, 공식 제품 사진에도 +50°와 -20°가 인쇄돼 있습니다. 끓인 물이나 뜨거운 차는 이 범위를 넘으므로 담지 않는 쪽이 맞습니다."
