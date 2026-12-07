@@ -1,7 +1,7 @@
 # snowpeak-mini-hozuki-mori-aaa-mount-check verified source and link
 
 - ordinary product URL: https://www.coupang.com/vp/products/7610605307?itemId=25826117576&vendorItemId=92812929931
-- exact own Partners URI (not visited): https://link.coupang.com/a/iGRXYElwR2
+- exact own Partners URI (not visited): https://link.coupang.com/a/iGRXYElwR2?subid=sportsdash
 - option: 미니호즈키 모리 · 1개 · 건전지식 · item25826117576
 - verifiedAt: 2026-11-15T04:25:23Z
 - native evidence: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261115-1300

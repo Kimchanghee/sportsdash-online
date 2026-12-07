@@ -2,7 +2,7 @@
 
 Question: 만두카 코르크 요가 블럭 4×6×9인치 1개는 Lean Cork와 같은 크기인가요?
 Direct answer: 아니요. 이 판매 상품은 4×6×9인치 풀사이즈 블록 1개이고, Lean Cork는 더 얇은 별도 크기예요. 손에 잡히는 두께와 매트 옆에 둘 자리를 먼저 보고, 양손에 같은 받침이 필요하면 구성 수량도 따로 확인하세요.
-Observed: 2026-11-27T04:19:46.888Z; source https://www.coupang.com/vp/products/8522406073?itemId=27882755419&vendorItemId=95128888478; exact own URI https://link.coupang.com/a/i0MQvT7pGS never opened. Native verification and issued link snapshots: _mac/shop/20261127-1300/sp-*.txt.
+Observed: 2026-11-27T04:19:46.888Z; source https://www.coupang.com/vp/products/8522406073?itemId=27882755419&vendorItemId=95128888478; exact own URI https://link.coupang.com/a/i0MQvT7pGS?subid=sportsdash never opened. Native verification and issued link snapshots: _mac/shop/20261127-1300/sp-*.txt.
 
 Sources read this run:
 Manduka Cork Yoga Block 공식 상품 정보 | https://www.manduka.com/products/cork-yoga-block

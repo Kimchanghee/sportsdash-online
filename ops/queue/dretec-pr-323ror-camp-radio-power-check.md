@@ -12,7 +12,7 @@ product:
   name: "dretec 드리텍 10년 보관 방재 라디오 라이트 스마트폰 충전 가능"
   optionDetail: "오렌지 / PR-323ROR / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/irV3eTgPuK"
+  url: "https://link.coupang.com/a/irV3eTgPuK?subid=sportsdash"
   sourceURL: "https://www.coupang.com/vp/products/9788621933?itemId=29307400119&vendorItemId=96222689322"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-07T04:02:03Z"
@@ -109,4 +109,4 @@ format: "trail"
 
 ![오렌지 본체의 스피커와 다이얼을 가까이 본 모습](/images/posts/dretec-pr-323ror-camp-radio-power-check/detail.webp)
 
-확인한 판매 페이지는 해외배송 상품입니다. 개인 블로그에서 한국어 설명서를 봤다고 해서 이번 판매자도 같은 설명서를 제공한다고 추정하지 마세요. 구성품과 지원 언어가 중요하면 판매자에게 확인한 뒤 결정하세요. 구매 전 [쿠팡 상품 옵션](https://link.coupang.com/a/irV3eTgPuK)을 다시 대조할 수 있습니다.
+확인한 판매 페이지는 해외배송 상품입니다. 개인 블로그에서 한국어 설명서를 봤다고 해서 이번 판매자도 같은 설명서를 제공한다고 추정하지 마세요. 구성품과 지원 언어가 중요하면 판매자에게 확인한 뒤 결정하세요. 구매 전 [쿠팡 상품 옵션](https://link.coupang.com/a/irV3eTgPuK?subid=sportsdash)을 다시 대조할 수 있습니다.

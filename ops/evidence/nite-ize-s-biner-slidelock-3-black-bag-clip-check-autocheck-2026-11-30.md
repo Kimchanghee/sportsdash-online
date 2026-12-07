@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-29T04:02:41Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/i2S5N2rLMa
+- product.url (own Partners link, not opened): https://link.coupang.com/a/i2S5N2rLMa?subid=sportsdash
 - original evidence: ops/evidence/nite-ize-s-biner-slidelock-3-black-bag-clip-check.md

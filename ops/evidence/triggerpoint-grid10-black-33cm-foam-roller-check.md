@@ -7,7 +7,7 @@
 - Specs observed on Coupang: 지름 14cm, 길이 33cm, 형태 원형, 지압 가능, 돌기 유무 돌기, 쿠팡상품번호 37851417 - 139701034.
 - VerifyTokens: 트리거포인트 그리드 1.0 폼롤러 | 37851417 - 139701034
 - Stock: 장바구니 담기 / 바로구매 active, 로켓배송(새벽도착).
-- Own affiliate link (never visited): https://link.coupang.com/a/i7qmzmzRJc (coupangChannel: sportsdash, issued 2026-12-01T13:07 KST).
+- Own affiliate link (never visited): https://link.coupang.com/a/i7qmzmzRJc?subid=sportsdash (coupangChannel: sportsdash, issued 2026-12-01T13:07 KST).
 - ProductTier: buy-now (로켓배송, 1만~5만 원 홈트레이닝 기본템).
 - Sources inspected:
   - TriggerPoint GRID 1.0 official spec references (13-inch / 33cm length, approx. 14cm / 5.5-inch diameter, EVA foam over rigid hollow core, static weight limit 500 lbs / approx. 226kg; note: exact weight differs across retailers 650g–810g so omitted)

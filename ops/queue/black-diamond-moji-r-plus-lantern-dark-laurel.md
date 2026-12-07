@@ -12,7 +12,7 @@ product:
   name: "블랙다이아몬드 모지 R 플러스 랜턴 ONE SIZE, Dark Laurel, 1개"
   optionDetail: "Dark Laurel / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h6dQ85sS04"
+  url: "https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-25T04:03:03Z"
   evidence: "ops/evidence/black-diamond-moji-r-plus-lantern-dark-laurel-link.md"
@@ -110,4 +110,4 @@ faq:
 3. **쓰는 자리를 정했나** 텐트 안, 테이블, 차량 중 어디서 쓸지 정하고 고리와 자석이 맞는지 생각해 봅니다.
 4. **판매 조건을 봤나** 재고가 적게 표시될 때가 있고, 가격과 배송 조건도 수시로 바뀝니다.
 
-링크된 Dark Laurel 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6dQ85sS04)에서 확인할 수 있습니다.
+링크된 Dark Laurel 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash)에서 확인할 수 있습니다.

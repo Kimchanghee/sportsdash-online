@@ -12,7 +12,7 @@ product:
   name: "블랙다이아몬드 디스턴스 카본 FLZ 폴 세트 BD112555"
   optionDetail: "Desert Sky / 110 / 1세트"
   provider: coupang
-  url: "https://link.coupang.com/a/h234y5bGNg"
+  url: "https://link.coupang.com/a/h234y5bGNg?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-24T13:02:36+09:00"
   evidence: "ops/evidence/black-diamond-distance-carbon-flz-desert-sky-110-link.md"
@@ -32,7 +32,7 @@ images:
 sources:
   - { title: "Black Diamond Distance Carbon FLZ Poles 공식 제품 페이지 (Spec)", url: "https://blackdiamondequipment.com/products/distance-carbon-flz-poles" }
   - { title: "블랙다이아몬드 코리아 디스턴스 카본 FLZ 폴 (ITEM #BD112555)", url: "https://blackdiamondequipment.co.kr/goods/view?no=9543" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h234y5bGNg" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h234y5bGNg?subid=sportsdash" }
 faq:
   - { q: "판매 페이지의 154g은 한 짝 무게인가요?", a: "판매 페이지에는 기준이 적혀 있지 않습니다. 제조사는 95~110cm 사이즈의 한 쌍 무게를 308g으로 밝히고 있어, 154g은 그 절반과 같은 값입니다. 무게 비교는 제조사 한 쌍 기준으로 하세요." }
   - { q: "키가 사이즈 경계에 걸리면 어느 쪽을 고르나요?", a: "평지에서 팔꿈치 90도가 되는 높이를 재고, 그 값이 범위 끝에 가깝다면 내리막을 많이 걷는지 오르막이 많은지로 정하는 방법이 흔히 쓰입니다. 내리막에서는 스틱을 조금 길게 쓰는 경우가 많습니다." }
@@ -113,4 +113,4 @@ faq:
 3. **접은 길이가 수납 자리에 맞나** 34cm가 배낭 주머니나 가방에 들어가는지 미리 재 봅니다.
 4. **판매자와 구성을 봤나** 같은 상품을 여러 판매자가 팔고 있어 배송·교환 조건과 구성 표기가 다를 수 있습니다. 가격과 재고도 수시로 바뀝니다.
 
-등산화를 함께 바꿀 계획이라면 [등산화 고르는 기준](/guides/hiking-shoes-type-fit/)을 먼저 보세요. 링크된 110 Desert Sky 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h234y5bGNg)에서 확인할 수 있습니다.
+등산화를 함께 바꿀 계획이라면 [등산화 고르는 기준](/guides/hiking-shoes-type-fit/)을 먼저 보세요. 링크된 110 Desert Sky 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h234y5bGNg?subid=sportsdash)에서 확인할 수 있습니다.

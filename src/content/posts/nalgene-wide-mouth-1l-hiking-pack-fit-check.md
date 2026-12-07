@@ -15,7 +15,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9629427235?itemId=28760867901"
   optionDetail: "1L / 에그플란트 / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iNWmhj5gC4"
+  url: "https://link.coupang.com/a/iNWmhj5gC4?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-19T10:30:50Z"
   evidence: "ops/evidence/nalgene-wide-mouth-1l-hiking-pack-fit-check.md"
@@ -79,7 +79,7 @@ faq:
 ---
 등산 물통을 고를 때 용량이 같아 보여도 입구 모양과 배낭에 들어가는 방식은 다릅니다. 넓은 입구가 편해 보인다는 이유만으로 내가 걷는 동안 꺼내고 마시는 방식까지 맞는 것은 아닙니다.
 
-여기서는 [날진 와이드마우스 서스테인 1L 에그플란트 한 개 옵션](https://link.coupang.com/a/iNWmhj5gC4)과 제조사 자료를 대조했습니다. 직접 산행에 사용한 평가는 아니며, 물병의 형태와 구매 전 확인할 조건을 정리합니다.
+여기서는 [날진 와이드마우스 서스테인 1L 에그플란트 한 개 옵션](https://link.coupang.com/a/iNWmhj5gC4?subid=sportsdash)과 제조사 자료를 대조했습니다. 직접 산행에 사용한 평가는 아니며, 물병의 형태와 구매 전 확인할 조건을 정리합니다.
 
 ## 와이드 입구는 내로우와 무엇이 다른가요?
 와이드마우스는 넓은 입구, 내로우마우스는 상대적으로 좁은 입구 형태입니다. 날진 공식 페이지도 두 제품군을 별도로 구분하므로 이름 뒤의 마우스 종류를 먼저 보세요.

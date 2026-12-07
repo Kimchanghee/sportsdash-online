@@ -15,7 +15,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/5575975898?vendorItemId=92812667984"
   optionDetail: "1세트 / SCT-002 / 포크·스푼·케이스"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iHiQJvQYX6"
+  url: "https://link.coupang.com/a/iHiQJvQYX6?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-15T19:24:57+09:00"
   evidence: "ops/evidence/snowpeak-sct002-fork-spoon-packing-check-link.md"

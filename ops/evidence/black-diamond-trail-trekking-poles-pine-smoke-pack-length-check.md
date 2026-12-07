@@ -5,7 +5,7 @@
   "sourceURL": "https://www.coupang.com/vp/products/8791898843?itemId=25590424059",
   "option": "파인 스모크 / 100~140cm / 수량 1세트",
   "buyEnabled": true,
-  "issuedURI": "https://link.coupang.com/a/iXsYAgRJL2",
+  "issuedURI": "https://link.coupang.com/a/iXsYAgRJL2?subid=sportsdash",
   "affiliateVisited": false,
   "question": "블랙다이아몬드 트레일 트레킹 폴은 접은 길이가 배낭에 맞는지 어떻게 확인하나요?",
   "sources": [

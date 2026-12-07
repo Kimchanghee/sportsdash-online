@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9249229306?itemId=28067134719"
   optionDetail: "색상 아웃백 / 제목 표기 LG / 쿠팡 9249229306 - 28067134719"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iY7RncKFhY"
+  url: "https://link.coupang.com/a/iY7RncKFhY?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-27T10:23:18Z"
   evidence: "ops/evidence/sea-to-summit-airlite-towel-large-outback-size-weight-check.md"

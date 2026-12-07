@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6959355253?itemId=20912023769"
   optionDetail: "2L / 본품 1개 / 쿠팡상품번호 6959355253 - 20912023769"
   provider: "coupang"
-  url: "https://link.coupang.com/a/jeu7XZmFTU"
+  url: "https://link.coupang.com/a/jeu7XZmFTU?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-12-05T10:41:01Z"
   evidence: "ops/evidence/onyji-sd51-2l-hydration-bladder-pack-sleeve-check.md"

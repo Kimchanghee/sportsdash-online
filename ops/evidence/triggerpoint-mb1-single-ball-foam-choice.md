@@ -2,7 +2,7 @@
 Observed at 2026-11-19T04:24:28Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/9574748303?itemId=25849889055
-Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iNvuEMvsUC
+Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iNvuEMvsUC?subid=sportsdash
 Option: White + Green + Black / 1개
 Native exact title/option and enabled buy button inspected in Aside. Current snapshot and link receipts: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261119-1300
 Fresh native check JSON: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261119-1300/fresh-native-checks.json

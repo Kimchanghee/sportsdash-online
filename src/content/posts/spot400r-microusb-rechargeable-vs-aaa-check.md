@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6938010580?itemId=16813722014&vendorItemId=96270640239"
   optionDetail: "흑연(Graphite) / FREE / BD6206760004ALL1 / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iSt3EiHDxc"
+  url: "https://link.coupang.com/a/iSt3EiHDxc?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-22T04:16:18Z"
   evidence: "ops/evidence/spot400r-microusb-rechargeable-vs-aaa-check.md"

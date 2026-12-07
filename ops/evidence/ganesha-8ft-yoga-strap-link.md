@@ -5,7 +5,7 @@
 - Parent-confirmed option: 네이비 × 250 x 4.4 cm × 1개
 - Parent-confirmed status: enabled 바로구매
 - Verified at: 2026-10-25T04:04:46.692Z
-- Issued affiliate URL (never opened): https://link.coupang.com/a/h70B5FCebc
+- Issued affiliate URL (never opened): https://link.coupang.com/a/h70B5FCebc?subid=sportsdash
 - Native verification evidence: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/research/shop-20261025-1300-sports/source-verification.txt and source-verification.webp; partner-link.txt and partner-link.webp
 - Product facts used: exact heading, option and availability only from parent browser evidence. The manufacturer page calls it 8ft and describes a square buckle; this is kept distinct from the selected Coupang option dimension.
 

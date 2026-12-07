@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8508788760?itemId=220749870"
   optionDetail: "레드 / 125 x 2000mm / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iXUOVEJVQW"
+  url: "https://link.coupang.com/a/iXUOVEJVQW?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-25T10:45:00Z"
   evidence: "ops/evidence/theraband-red-level2-2m-band-resistance-length-check.md"

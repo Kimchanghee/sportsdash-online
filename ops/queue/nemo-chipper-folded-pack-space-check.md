@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/7324895105?vendorItemId=90933810163"
   optionDetail: "혼합색상 / ONE SIZE / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iQPk4L0cYS"
+  url: "https://link.coupang.com/a/iQPk4L0cYS?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-21T10:37:34Z"
   evidence: "ops/evidence/nemo-chipper-folded-pack-space-check.md"

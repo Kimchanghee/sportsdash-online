@@ -2,7 +2,7 @@
 
 - verifiedAt: 2026-11-07T04:02:03Z
 - exact ordinary source: https://www.coupang.com/vp/products/9788621933?itemId=29307400119&vendorItemId=96222689322
-- own affiliate URI (not visited): https://link.coupang.com/a/irV3eTgPuK
+- own affiliate URI (not visited): https://link.coupang.com/a/irV3eTgPuK?subid=sportsdash
 - native text: 오렌지 / PR-323ROR / FUKUFUKU SHOUTEN / 9788621933 - 29307400119
 - native Buy button enabled; no cart/order actions
 - raw evidence: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261107-1300/dretec-full-main.txt

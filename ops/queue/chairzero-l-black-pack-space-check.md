@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8521892610?itemId=23288673109"
   optionDetail: "블랙L / 52cm × FREE / 수량 1"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iT8ZSklTtQ"
+  url: "https://link.coupang.com/a/iT8ZSklTtQ?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-23T04:09:11Z"
   evidence: "ops/evidence/chairzero-l-black-pack-space-check.md"

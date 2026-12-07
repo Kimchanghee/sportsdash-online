@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9388157239?itemId=27877059028"
   optionDetail: "색상 블랙 / 1개 / 모델 12776R1 / 쿠팡 9388157239 - 27877059028"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iY7RMsLDTU"
+  url: "https://link.coupang.com/a/iY7RMsLDTU?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-28T04:04:59Z"
   evidence: "ops/evidence/helinox-air-headrest-black-compatible-chairs-attach-check.md"

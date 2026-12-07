@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/2270488247?itemId=20055020190&vendorItemId=73245654393"
   optionDetail: "L / BLACK / 1세트(좌우)"
   provider: coupang
-  url: "https://link.coupang.com/a/i85jaDW8ei"
+  url: "https://link.coupang.com/a/i85jaDW8ei?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-02T04:07:05Z"
   evidence: ops/evidence/zerotohero-lifting-pro-grip-black-l-size-strap-check.md

@@ -15,7 +15,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6588288640?itemId=14855821635&vendorItemId=95331998218"
   optionDetail: "실버블루 / 레귤러 / 1개 / 30118 일본 판매 표기"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iLQOr4Nc9k"
+  url: "https://link.coupang.com/a/iLQOr4Nc9k?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-18T04:27:56Z"
   evidence: "ops/evidence/thermarest-zlite-sol-regular-rvalue-pack-check-link.md"
@@ -72,7 +72,7 @@ faq:
 
 발포매트를 고를 때는 얇게 접힌다는 점보다 어느 계절에 어떤 매트와 함께 쓸지를 먼저 정해야 합니다. 지라이트 솔 레귤러는 접이식 발포매트이며 공기를 넣어 두께를 조절하는 에어매트와 구조가 다릅니다.
 
-제조사 현재 사양과 국내 R값 안내, REI의 규격을 대조했습니다. 이 글의 [블루·실버 레귤러 판매 옵션](https://link.coupang.com/a/iLQOr4Nc9k)은 한 개이며, 판매 제목에 붙은 일본 판매 표기를 국내 정식 수입 보증과 같은 의미로 확장하지 않습니다.
+제조사 현재 사양과 국내 R값 안내, REI의 규격을 대조했습니다. 이 글의 [블루·실버 레귤러 판매 옵션](https://link.coupang.com/a/iLQOr4Nc9k?subid=sportsdash)은 한 개이며, 판매 제목에 붙은 일본 판매 표기를 국내 정식 수입 보증과 같은 의미로 확장하지 않습니다.
 
 ## R값 2.0이면 겨울에도 한 장으로 충분할까요?
 

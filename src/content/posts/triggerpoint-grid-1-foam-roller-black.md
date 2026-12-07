@@ -12,7 +12,7 @@ product:
   name: "트리거포인트 그리드 1.0 폼롤러"
   optionDetail: "블랙 / 33 x 14 cm / 1개 (판매 페이지 옵션명: 블랙 × 33 x 14 cm × 1개)"
   provider: coupang
-  url: "https://link.coupang.com/a/h0gf10zU6K"
+  url: "https://link.coupang.com/a/h0gf10zU6K?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-22T13:06:24+09:00"
   evidence: "ops/evidence/triggerpoint-grid-1-foam-roller-black-link.md"
@@ -31,7 +31,7 @@ images:
   - { src: "/images/posts/triggerpoint-grid-1-foam-roller-black/grid-wipe-clean.webp", alt: "물기 있는 극세사 천으로 검은 폼롤러 표면을 닦는 두 손", role: detail, credit: "스포츠대시 제작 (TriggerPoint 공식 제품 사진 참고)", rights: generated }
 sources:
   - { title: "TriggerPoint GRID 1.0 Foam Roller 제조사 상품 페이지", url: "https://www.tptherapy.com/products/grid-1-0-foam-roller" }
-  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/h0gf10zU6K" }
+  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/h0gf10zU6K?subid=sportsdash" }
   - { title: "스포플 매거진: 폼롤러 GRID 1.0 vs GRID X 1.0 선택 가이드", url: "https://mall.spofl.co.kr/brand/triggerpoint/magazine/45" }
 faq:
   - { q: "그리드 1.0과 그리드 X는 같은 제품인가요?", a: "아닙니다. 국내 판매처는 그리드 X를 그리드 1.0보다 단단한 별도 모델로 소개합니다. 상품명에 1.0이 붙어 있는지, X나 2.0이 아닌지 주문 화면에서 확인하세요." }

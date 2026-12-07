@@ -12,7 +12,7 @@ product:
   name: "가네샤요가프랍스 가네샤 요가 블럭"
   optionDetail: "Cork / 14 x 22.8 cm / 2개"
   provider: coupang
-  url: "https://link.coupang.com/a/h25DU1hxgy"
+  url: "https://link.coupang.com/a/h25DU1hxgy?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-25T04:02:43Z"
   evidence: "ops/evidence/ganesha-cork-yoga-block-2pack-link.md"
@@ -33,7 +33,7 @@ images:
 sources:
   - { title: "가네샤요가프랍스 더 가네샤 코르크 요가블럭 3.5인치 (제조사 상품정보 제공고시)", url: "https://ganeshayogaprops.com/153?idx=149" }
   - { title: "가네샤요가프랍스 더 가네샤 코르크 요가블럭 4인치", url: "https://ganeshayogaprops.com/153/?idx=205" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h25DU1hxgy" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h25DU1hxgy?subid=sportsdash" }
 faq:
   - { q: "3.5인치는 정확히 몇 cm인가요?", a: "제조사 상품정보 제공고시와 제품 사진 모두 두께를 8.5cm로 표시합니다. 가로 14cm, 세로 22.8cm이며, 판매 페이지 옵션의 14 x 22.8 cm와 같습니다." }
   - { q: "한 개만 사도 되나요?", a: "앉을 때 엉덩이 아래 받치는 용도라면 한 개로도 쓸 수 있습니다. 양손을 같은 높이로 짚는 동작이 많다면 두 개가 편해, 이 글의 링크는 2개 옵션입니다." }
@@ -109,4 +109,4 @@ faq:
 4. **들고 다닐 일이 있나** 두 개를 합치면 약 1.5kg입니다. 요가원에 매번 가져갈 계획이라면 가방 무게를 함께 생각합니다.
 5. **배송·반품 조건을 봤나** 가격과 재고, 쿠폰 조건은 수시로 바뀝니다.
 
-홈트 도구를 더 갖추려면 [홈트 덤벨 고르는 기준](/guides/home-dumbbell-buying-checklist/)도 함께 보세요. 링크된 2개 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h25DU1hxgy)에서 확인할 수 있습니다.
+홈트 도구를 더 갖추려면 [홈트 덤벨 고르는 기준](/guides/home-dumbbell-buying-checklist/)도 함께 보세요. 링크된 2개 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h25DU1hxgy?subid=sportsdash)에서 확인할 수 있습니다.

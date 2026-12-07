@@ -12,7 +12,7 @@ product:
   optionDetail: "블랙 × one / 수량 1"
   provider: "coupang"
   sourceURL: "https://www.coupang.com/vp/products/9600361942?vendorItemId=94781974762&sourceType=SDP_ALSO_VIEWED"
-  url: "https://link.coupang.com/a/iqhlNL7V7I"
+  url: "https://link.coupang.com/a/iqhlNL7V7I?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-06T10:03:47+09:00"
   evidence: "ops/evidence/petzl-tikkina-black-camp-headlamp-battery-check-autocheck-2026-11-06.md"
@@ -20,7 +20,7 @@ sources:
   - title: "Petzl TIKKINA 공식 제품 정보"
     url: "https://www.petzl.com/US/en/Sport/Headlamps/TIKKINA"
   - title: "쿠팡 일반상품 상세·블랙 옵션 확인"
-    url: "https://link.coupang.com/a/iqhlNL7V7I"
+    url: "https://link.coupang.com/a/iqhlNL7V7I?subid=sportsdash"
 faq:
   - q: "CORE 충전지가 기본으로 들어 있나요?"
     a: "제조사는 AAA 건전지 3개가 포함되며 CORE는 별매라고 안내합니다. 주문할 구성품도 확인하세요."

@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/5002509278?itemId=6688398056&vendorItemId=73982077539"
   optionDetail: "블랙 CLC-401BK × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jdd1cCi816"
+  url: "https://link.coupang.com/a/jdd1cCi816?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-04T15:59:00Z"
   evidence: ops/evidence/claymore-ultra-mini-clc-401bk-tent-light-check.md
@@ -67,7 +67,7 @@ sources:
   - title: "CLAYMORE ULTRA MINI 사용 설명서(PDF)"
     url: "https://cdn.shopify.com/s/files/1/0669/9230/8457/files/ULTRA_MINI.pdf"
   - title: "쿠팡 크레모아 울트라 미니 블랙 CLC-401BK 옵션 화면"
-    url: "https://link.coupang.com/a/jdd1cCi816"
+    url: "https://link.coupang.com/a/jdd1cCi816?subid=sportsdash"
 faq:
   - q: "비가 와도 밖에 둘 수 있나요?"
     a: "표기는 IP64입니다. 먼지와 튀는 물에 대한 등급이지 물에 담그는 용도의 등급이 아니므로, 충전 단자 덮개를 닫고 고인 물을 피해 두세요."

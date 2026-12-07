@@ -8,7 +8,7 @@
 - Verify tokens: 제로투히어로 리프팅 프로 그립 일체형 헬스 스트랩 | 2270488247 - 20055020190 | L × BLACK × 1세트
 - Availability: In stock (장바구니 담기 / 바로구매 활성, 로켓배송 새벽도착)
 - Buy-now criteria (internal only): 로켓배송 새벽도착, 리뷰 1,000개 이상(17,233), 1만~5만 원대(21,290~22,900원), 재구매·핵심 헬스 장비
-- Coupang Partners link: https://link.coupang.com/a/i85jaDW8ei (channel: sportsdash; never visited)
+- Coupang Partners link: https://link.coupang.com/a/i85jaDW8ei?subid=sportsdash (channel: sportsdash; never visited)
 - Reference image: channel-ops/ops/content/shop-20261202-1300/refs/ref-sp-zerotohero.jpg
 
 ## Sources inspected

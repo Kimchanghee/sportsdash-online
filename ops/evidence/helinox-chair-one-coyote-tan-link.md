@@ -1,6 +1,6 @@
 # Link evidence: helinox-chair-one-coyote-tan
 
-- product.url: https://link.coupang.com/a/hZOnFrzo6u
+- product.url: https://link.coupang.com/a/hZOnFrzo6u?subid=sportsdash
 - Issued: 2026-10-20T05:31:32.817Z via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved.
 - Exact source: https://www.coupang.com/vp/products/111239577?itemId=140376749&vendorItemId=95951747933
 - Native page observed 2026-10-20T05:31:55.332Z (logged-in browser). Excerpt:

@@ -8,7 +8,7 @@
 - Verify tokens: 스탠리 클래식 레전더리 진공 보온병 | 9750310824 - 21311891784 | 해머톤실버 × 1.4L × 1개
 - Availability: In stock (장바구니 담기 / 바로구매 활성, 판매자로켓 배지·무료배송, 내일 도착 표시)
 - Buy-now criteria (internal only): 리뷰 1,000개 이상(2,406), 1만~5만 원대(37,660~65,000원 표기 범위), 12월 방한·보온 계절 필수, 판매자로켓·무료배송
-- Coupang Partners link: https://link.coupang.com/a/jaKicIOriS (channel: sportsdash; never visited)
+- Coupang Partners link: https://link.coupang.com/a/jaKicIOriS?subid=sportsdash (channel: sportsdash; never visited)
 - Reference images: channel-ops/ops/content/shop-20261203-1300/sp/refs/ref-stanley-hammertone-silver-front.png, ref-stanley-hammertone-silver-exploded.png (ca.stanley1913.com 제품 이미지)
 
 ## Sources inspected

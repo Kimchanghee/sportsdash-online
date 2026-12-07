@@ -2,7 +2,7 @@
 
 Native observedUTC: 2026-11-22T04:16:18.762Z
 Ordinary exact listing: https://www.coupang.com/vp/products/6938010580?itemId=16813722014&vendorItemId=96270640239
-Own URI: https://link.coupang.com/a/iSt3EiHDxc
+Own URI: https://link.coupang.com/a/iSt3EiHDxc?subid=sportsdash
 Option: 흑연(Graphite) / FREE / BD6206760004ALL1 / 1개
 Buy button enabled; quantity1; source: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261122-1300/sportsdash.online-native-final.txt
 Normal Partners issuance once for this exact product; self affiliate visit0.

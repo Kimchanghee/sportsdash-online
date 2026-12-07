@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-12-02T04:03:34Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/i6cCw7kRWu
+- product.url (own Partners link, not opened): https://link.coupang.com/a/i6cCw7kRWu?subid=sportsdash
 - original evidence: ops/evidence/thermos-ffx-901k-stone-900ml-pack-weight-check.md

@@ -15,7 +15,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/9574748303?itemId=25849889055
   optionDetail: White + Green + Black / 1개
   provider: coupang
-  url: https://link.coupang.com/a/iNvuEMvsUC
+  url: https://link.coupang.com/a/iNvuEMvsUC?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-19T04:24:28Z"
   evidence: ops/evidence/triggerpoint-mb1-single-ball-foam-choice.md

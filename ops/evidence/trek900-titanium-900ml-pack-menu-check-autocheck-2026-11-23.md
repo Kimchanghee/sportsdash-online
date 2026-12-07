@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-22T10:29:20Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/iSU8PMo92O
+- product.url (own Partners link, not opened): https://link.coupang.com/a/iSU8PMo92O?subid=sportsdash
 - original evidence: ops/evidence/trek900-titanium-900ml-pack-menu-check.md

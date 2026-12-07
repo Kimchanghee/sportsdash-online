@@ -6,7 +6,7 @@
   "option": "ST-310 / 실버 / 1개 / 판매 옵션 EVA 케이스 증정 / 수량 1",
   "buyEnabled": true,
   "quantity": "1",
-  "issuedURI": "https://link.coupang.com/a/iUAnV6M5My",
+  "issuedURI": "https://link.coupang.com/a/iUAnV6M5My?subid=sportsdash",
   "affiliateVisited": false,
   "question": "소토 ST-310 버너는 수납 크기 외에 무엇을 확인하고 고르나요?",
   "sources": [

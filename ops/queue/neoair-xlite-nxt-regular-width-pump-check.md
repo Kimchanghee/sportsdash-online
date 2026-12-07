@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8522165318?itemId=22002486803&vendorItemId=89733156358
   optionDetail: 네오에어 엑스라이트 NXT/R / 옐로우 / 1개
   provider: coupang
-  url: https://link.coupang.com/a/iPBCRm05p6
+  url: https://link.coupang.com/a/iPBCRm05p6?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-20T10:35:38Z"
   evidence: ops/evidence/neoair-xlite-nxt-regular-width-pump-check.md

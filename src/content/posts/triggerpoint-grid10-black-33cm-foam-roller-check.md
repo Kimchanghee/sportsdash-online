@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/37851417?itemId=139701034&vendorItemId=3299574201"
   optionDetail: "블랙 / 33 x 14 cm / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/i7qmzmzRJc"
+  url: "https://link.coupang.com/a/i7qmzmzRJc?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-01T04:06:32Z"
   evidence: ops/evidence/triggerpoint-grid10-black-33cm-foam-roller-check.md
@@ -65,7 +65,7 @@ sources:
   - title: "TriggerPoint GRID 1.0 공식 제품 사양(Implus)"
     url: "https://triggerpoint.implus.com/products/foam-rollers/grid-foam-roller"
   - title: "쿠팡 트리거포인트 그리드 1.0 폼롤러 블랙 33x14cm 옵션"
-    url: "https://link.coupang.com/a/i7qmzmzRJc"
+    url: "https://link.coupang.com/a/i7qmzmzRJc?subid=sportsdash"
 faq:
   - q: "그리드 1.0과 그리드 2.0, 그리드 X는 무엇이 다른가요?"
     a: "그리드 1.0은 길이 33cm 표준 경도, 그리드 2.0은 길이를 두 배로 늘린 66cm 표준 경도입니다. 그리드 X는 1.0과 길이는 같지만 더 단단한 고강도(최대 하중 550파운드) 모델이라 자극 강도가 다릅니다."

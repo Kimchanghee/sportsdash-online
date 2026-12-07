@@ -2,7 +2,7 @@
 
 ObservedUTC: 2026-11-21T10:37:34.638Z
 Ordinary exact listing: https://www.coupang.com/vp/products/7324895105?vendorItemId=90933810163
-Own URI: https://link.coupang.com/a/iQPk4L0cYS
+Own URI: https://link.coupang.com/a/iQPk4L0cYS?subid=sportsdash
 Option: 혼합색상 / ONE SIZE / 1개
 Buy button enabled in native Aside UI; source snapshot: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261121-1920/sportsdash.online-native-final.txt
 Own affiliate URL not visited. Previously issued own URI reused; issuance0.

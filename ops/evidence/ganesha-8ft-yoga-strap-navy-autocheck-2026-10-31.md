@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-10-30T04:04:23Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/h70B5FCebc
+- product.url (own Partners link, not opened): https://link.coupang.com/a/h70B5FCebc?subid=sportsdash
 - original evidence: ops/evidence/ganesha-8ft-yoga-strap-link.md

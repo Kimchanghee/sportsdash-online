@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-18T04:27:56Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/iLQOr4Nc9k
+- product.url (own Partners link, not opened): https://link.coupang.com/a/iLQOr4Nc9k?subid=sportsdash
 - original evidence: ops/evidence/thermarest-zlite-sol-regular-rvalue-pack-check-link.md

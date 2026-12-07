@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-12-05T10:41:01Z",
   "sourceURL": "https://www.coupang.com/vp/products/6959355253?itemId=20912023769",
-  "issuedURI": "https://link.coupang.com/a/jeu7XZmFTU",
+  "issuedURI": "https://link.coupang.com/a/jeu7XZmFTU?subid=sportsdash",
   "affiliateVisited": false,
   "question": "오니지 SD51 2L 워터백은 배낭 하이드레이션 칸에 넣어 쓸 만하고, 사기 전에 무엇을 확인해야 하나요?",
   "sources": [

@@ -15,7 +15,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8521892302?itemId=28038665508&vendorItemId=95376067831"
   optionDetail: "레귤러 / 메디테라니아 / 1개"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iMhG34jGg0"
+  url: "https://link.coupang.com/a/iMhG34jGg0?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-18T10:37:56Z"
   evidence: "ops/evidence/aeros-premium-regular-pillow-size-air-check-link.md"
@@ -78,7 +78,7 @@ faq:
 
 캠핑 베개는 접었을 때 작다는 이유만으로 고르기 어렵습니다. 잠잘 때 머리가 놓이는 면적과 침낭 후드 안쪽 공간, 공기를 얼마나 넣어 높이를 조절할지를 함께 봐야 같은 레귤러라는 이름도 구체적인 선택 기준이 됩니다.
 
-이 글의 [메디테라니아 레귤러 판매 옵션](https://link.coupang.com/a/iMhG34jGg0)은 베개 한 개입니다. 공식 수입사의 현재 제품 그림과 제조사 안내를 기준으로 고르는 순서를 정리했으며, 숙면이나 목 통증 개선을 시험한 글은 아닙니다.
+이 글의 [메디테라니아 레귤러 판매 옵션](https://link.coupang.com/a/iMhG34jGg0?subid=sportsdash)은 베개 한 개입니다. 공식 수입사의 현재 제품 그림과 제조사 안내를 기준으로 고르는 순서를 정리했으며, 숙면이나 목 통증 개선을 시험한 글은 아닙니다.
 
 ## 레귤러와 라지는 폭이 얼마나 다를까요?
 

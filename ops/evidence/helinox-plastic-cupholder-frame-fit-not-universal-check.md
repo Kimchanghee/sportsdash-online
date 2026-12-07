@@ -7,7 +7,7 @@ Ordinary exact source: https://www.coupang.com/vp/products/8798866634?itemId=256
 Option: 블랙 / 1단 / 1개 / 플라스틱
 Native capture: rebuild-202610/_mac/shop/20261129-1300/candidate-sp-cup-final.txt
 Tokens: 헬리녹스 플라스틱 컵홀더 | 8798866634 - 25618268282
-Enabled buy accepted in fresh normal browser capture. Own URI issued 2026-11-29T04:14:54.166Z: https://link.coupang.com/a/i363PDcoEK; never visited.
+Enabled buy accepted in fresh normal browser capture. Own URI issued 2026-11-29T04:14:54.166Z: https://link.coupang.com/a/i363PDcoEK?subid=sportsdash; never visited.
 
 Sources inspected this run:
 헬리녹스 한국 공식 플라스틱 컵홀더 | https://www.helinox.co.kr/shop/shopdetail.html?GfDT=a2t3VA%3D%3D&branduid=3552774&current_category=034004&mcode=004&scode=&search=&sort=manual&type=X&xcode=034

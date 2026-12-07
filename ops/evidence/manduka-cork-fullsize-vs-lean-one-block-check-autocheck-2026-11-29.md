@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-28T04:04:59Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/i0MQvT7pGS
+- product.url (own Partners link, not opened): https://link.coupang.com/a/i0MQvT7pGS?subid=sportsdash
 - original evidence: ops/evidence/manduka-cork-fullsize-vs-lean-one-block-check.md

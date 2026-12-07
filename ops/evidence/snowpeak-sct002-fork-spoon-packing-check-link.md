@@ -6,7 +6,7 @@ Native ordinary source URL: https://www.coupang.com/vp/products/5575975898?vendo
 Exact option: 1세트 / SCT-002 / 포크·스푼·케이스
 Verified at: 2026-11-15T19:24:57+09:00 (native snapshot file write time)
 Verify tokens: SCT-002 | 포크 포함 | 8897094805
-Issued own Partners URI (read in own dashboard, never visited): https://link.coupang.com/a/iHiQJvQYX6
+Issued own Partners URI (read in own dashboard, never visited): https://link.coupang.com/a/iHiQJvQYX6?subid=sportsdash
 Native product evidence: sports-product-snapshot.txt, captured in /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261115-1920
 Native own-link evidence: sports-own-link-snapshot.txt in /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261115-1920
 

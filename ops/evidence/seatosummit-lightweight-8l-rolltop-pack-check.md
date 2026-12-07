@@ -2,7 +2,7 @@
 Observed at 2026-11-20T04:03:58Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/8715703030?itemId=25313930566&vendorItemId=92308986750
-Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iO983cg6Nw
+Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iO983cg6Nw?subid=sportsdash
 Option: 8L / 벨루가 / 1개
 Native exact title/option and enabled buy button inspected in Aside. Current snapshot and link receipts: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261120-1300
 Fresh native check JSON: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261120-1300/fresh-native-checks.json

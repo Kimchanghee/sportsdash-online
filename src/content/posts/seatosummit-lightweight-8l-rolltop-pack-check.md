@@ -15,7 +15,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8715703030?itemId=25313930566&vendorItemId=92308986750
   optionDetail: 8L / 벨루가 / 1개
   provider: coupang
-  url: https://link.coupang.com/a/iO983cg6Nw
+  url: https://link.coupang.com/a/iO983cg6Nw?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-20T04:03:58Z"
   evidence: ops/evidence/seatosummit-lightweight-8l-rolltop-pack-check.md

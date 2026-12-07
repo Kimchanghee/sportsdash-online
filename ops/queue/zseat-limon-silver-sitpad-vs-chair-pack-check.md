@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8669310935?itemId=25164842992&vendorItemId=95499749245
   optionDetail: 리몬 / 실버 / 1개 / Z Seat 발포 방석
   provider: coupang
-  url: https://link.coupang.com/a/i2rCP6vYXc
+  url: https://link.coupang.com/a/i2rCP6vYXc?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-29T04:02:37Z"
   evidence: ops/evidence/zseat-limon-silver-sitpad-vs-chair-pack-check.md

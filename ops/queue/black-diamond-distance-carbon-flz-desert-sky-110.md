@@ -12,7 +12,7 @@ product:
   name: "블랙다이아몬드 디스턴스 카본 FLZ 폴 세트 BD112555"
   optionDetail: "Desert Sky / 110 / 1세트"
   provider: coupang
-  url: "https://link.coupang.com/a/h234y5bGNg"
+  url: "https://link.coupang.com/a/h234y5bGNg?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-24T13:02:36+09:00"
   evidence: "ops/evidence/black-diamond-distance-carbon-flz-desert-sky-110-link.md"
@@ -113,4 +113,4 @@ faq:
 3. **접은 길이가 수납 자리에 맞나** 34cm가 배낭 주머니나 가방에 들어가는지 미리 재 봅니다.
 4. **판매자와 구성을 봤나** 같은 상품을 여러 판매자가 팔고 있어 배송·교환 조건과 구성 표기가 다를 수 있습니다. 가격과 재고도 수시로 바뀝니다.
 
-등산화를 함께 바꿀 계획이라면 [등산화 고르는 기준](/guides/hiking-shoes-type-fit/)을 먼저 보세요. 링크된 110 Desert Sky 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h234y5bGNg)에서 확인할 수 있습니다.
+등산화를 함께 바꿀 계획이라면 [등산화 고르는 기준](/guides/hiking-shoes-type-fit/)을 먼저 보세요. 링크된 110 Desert Sky 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h234y5bGNg?subid=sportsdash)에서 확인할 수 있습니다.

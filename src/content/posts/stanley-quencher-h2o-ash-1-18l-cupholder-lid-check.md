@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6792297030?itemId=25743675858"
   optionDetail: "애쉬 × 1.18L × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jbbm4ClHoW"
+  url: "https://link.coupang.com/a/jbbm4ClHoW?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-03T11:34:08Z"
   evidence: ops/evidence/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md
@@ -65,7 +65,7 @@ sources:
   - title: "Stanley 1913 The Quencher H2.0 FlowState Tumbler 40oz 제품 안내(미국)"
     url: "https://www.stanley1913.com/products/adventure-quencher-travel-tumbler-40-oz"
   - title: "쿠팡 스탠리 퀜처 H2.0 애쉬 1.18L 옵션과 필수 표기 정보"
-    url: "https://link.coupang.com/a/jbbm4ClHoW"
+    url: "https://link.coupang.com/a/jbbm4ClHoW?subid=sportsdash"
 faq:
   - q: "가방에 눕혀 넣어도 새지 않나요?"
     a: "눕혀 넣는 용도로는 권하지 않습니다. 제조사 안내는 회전 덮개가 튐을 줄여 준다고 설명할 뿐, 이 모델을 누수 방지 병으로 소개하지 않습니다."

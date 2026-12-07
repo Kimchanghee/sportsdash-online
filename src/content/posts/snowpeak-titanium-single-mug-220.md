@@ -12,7 +12,7 @@ product:
   name: "스노우피크 캠핑용 접이식 티타늄 머그컵 MG-141 220ml, 실버, 1개"
   optionDetail: "실버 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/ieD8YJarbo"
+  url: "https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-29T04:03:06Z"
   evidence: "ops/evidence/snowpeak-titanium-single-mug-220-link.md"
@@ -34,7 +34,7 @@ sources:
   - { title: "스노우피크코리아 티탄싱글머그220 상품 상세 (MG-141 사양)", url: "https://www.snowpeak.co.kr/products/detail?godCd=MG-141" }
   - { title: "Snow Peak 공식 온라인스토어 チタンシングルマグ 220 (MG-141)", url: "https://ec.snowpeak.co.jp/item/SNP0117A0183" }
   - { title: "Snow Peak UK Titanium Single Wall Mugs (직화·포개기·세척 안내)", url: "https://www.snowpeak.co.uk/products/mg-142" }
-  - { title: "쿠팡 상품 상세 (옵션·판매자·속성 표기)", url: "https://link.coupang.com/a/ieD8YJarbo" }
+  - { title: "쿠팡 상품 상세 (옵션·판매자·속성 표기)", url: "https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash" }
 faq:
   - { q: "220ml면 커피 한 잔이 들어가나요?", a: "제조사 표기 용량은 220ml이고, 이는 가득 채웠을 때 기준으로 보는 편이 안전합니다. 넘치지 않게 마시려면 그보다 조금 적게 담게 되니, 큰 머그로 넉넉히 마시는 편이라면 300이나 450을 함께 비교해 보세요." }
   - { q: "버너 위에 바로 올려도 되나요?", a: "Snow Peak는 싱글월 머그를 열원 위에 바로 올려 데우거나 조리할 수 있다고 안내합니다. 다만 금속이 한 겹이라 불에서 내릴 때 몸체가 뜨거울 수 있으니 손잡이를 펼쳐 잡고, 빈 컵을 불에 올려 두지 마세요." }
@@ -111,4 +111,4 @@ Snow Peak UK는 인쇄된 로고를 지키려면 손으로 씻기를 권하고, 
 3. **구성품을 확인했나** 제조사 사양에는 뚜껑이 없으니, 뚜껑이 필요하면 따로 준비합니다.
 4. **용량이 충분한가** 한 번에 마시는 양이 많다면 300이나 450을 함께 비교합니다. 가격과 재고는 수시로 바뀝니다.
 
-링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/ieD8YJarbo)에서 확인할 수 있습니다.
+링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash)에서 확인할 수 있습니다.

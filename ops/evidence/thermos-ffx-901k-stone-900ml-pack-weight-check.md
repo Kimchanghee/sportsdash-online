@@ -7,7 +7,7 @@ Ordinary exact source: https://www.coupang.com/vp/products/8885729971?itemId=259
 Option: 스톤 / 900ml / 1개
 Native capture: rebuild-202610/_mac/shop/20261130-1920/sp/candidate-sp-thermos-final.txt
 Tokens: 써모스 산악전용 등산용 보온 보틀 시즌2 FFX-901K | 8885729971 - 25938742720 | 스톤 × 900ml × 1개
-Enabled buy (바로구매) accepted in fresh normal browser capture (page reloaded, 3s wait). Own URI issued 2026-11-30T10:30Z: https://link.coupang.com/a/i6cCw7kRWu; never visited.
+Enabled buy (바로구매) accepted in fresh normal browser capture (page reloaded, 3s wait). Own URI issued 2026-11-30T10:30Z: https://link.coupang.com/a/i6cCw7kRWu?subid=sportsdash; never visited.
 
 Sources inspected this run:
 써모스 카탈로그(FFX-501K/751K/901K 제원표) | https://www.thermos.kr/upload_file/catalog/2023_Thermos_Catalogue.pdf

@@ -6,7 +6,7 @@
   "option": "블랙L / 52cm × FREE / 수량 1",
   "buyEnabled": true,
   "quantity": "1",
-  "issuedURI": "https://link.coupang.com/a/iT8ZSklTtQ",
+  "issuedURI": "https://link.coupang.com/a/iT8ZSklTtQ?subid=sportsdash",
   "affiliateVisited": false,
   "question": "헬리녹스 체어제로 L을 배낭에 넣기 전에 무엇을 대조해야 하나요?",
   "sources": [

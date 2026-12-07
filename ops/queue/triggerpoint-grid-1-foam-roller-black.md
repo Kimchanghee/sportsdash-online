@@ -12,7 +12,7 @@ product:
   name: "트리거포인트 그리드 1.0 폼롤러"
   optionDetail: "블랙 / 33 x 14 cm / 1개 (판매 페이지 옵션명: 블랙 × 33 x 14 cm × 1개)"
   provider: coupang
-  url: "https://link.coupang.com/a/h0gf10zU6K"
+  url: "https://link.coupang.com/a/h0gf10zU6K?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-22T13:06:24+09:00"
   evidence: "ops/evidence/triggerpoint-grid-1-foam-roller-black-link.md"

@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8522406073?itemId=27882755419&vendorItemId=95128888478
   optionDetail: 4×6×9인치 / 풀사이즈 코르크 / 1개
   provider: coupang
-  url: https://link.coupang.com/a/i0MQvT7pGS
+  url: https://link.coupang.com/a/i0MQvT7pGS?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-28T04:04:59Z"
   evidence: ops/evidence/manduka-cork-fullsize-vs-lean-one-block-check.md

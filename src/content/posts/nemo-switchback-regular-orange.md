@@ -12,7 +12,7 @@ product:
   name: "[니모] NEMO Switchback 스위치백 발포 매트 레귤러"
   optionDetail: "오렌지 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h0f8FYJRts"
+  url: "https://link.coupang.com/a/h0f8FYJRts?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-21T13:12:12+09:00"
   evidence: "ops/evidence/nemo-switchback-regular-orange-link.md"
@@ -30,7 +30,7 @@ images:
   - { src: "/images/posts/nemo-switchback-regular-orange/nemo-packing-scale.webp", alt: "나무 데크 위에 접어 둔 스위치백 매트 블록 옆에 등산화와 물병을 놓은 모습", role: detail, credit: "스포츠대시 제작 (NEMO 공식 제품 사진 참고)", rights: generated }
 sources:
   - { title: "NEMO Switchback 공식 제품 페이지 (Product Specs, Regular)", url: "https://www.nemoequipment.com/products/switchback-ultralight-sleeping-pad" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h0f8FYJRts" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h0f8FYJRts?subid=sportsdash" }
   - { title: "월간산: 백패킹 에어매트·발포매트 14종", url: "https://san.chosun.com/news/articleView.html?idxno=25427" }
 faq:
   - { q: "스위치백 레귤러 무게는 얼마인가요?", a: "제조사 사양표와 이 쿠팡 판매 페이지의 필수 표기 무게가 서로 달라 이 글에는 숫자를 적지 않았습니다. 무게가 중요하다면 주문 전에 판매자에게 실제 표기 기준을 확인하세요." }
@@ -101,4 +101,4 @@ R값은 바닥에서 올라오는 냉기를 얼마나 막는지 나타내는 단
 3. **무게 표기를 따로 확인했나** 그램 단위가 중요하면 판매자에게 표기 기준을 물어보세요.
 4. **판매자 배송 조건을 봤나** 판매자 직접 배송 상품이라 배송비와 교환 조건은 판매자 기준입니다. 가격과 재고도 수시로 바뀝니다.
 
-마지막으로 쓸 계절과 장소를 떠올려 보세요. 봄가을 텐트 바닥에서 바로 펴 쓸지, 추운 날 에어매트와 겹쳐 쓸지에 따라 함께 준비할 장비가 달라집니다. 링크된 레귤러 오렌지 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h0f8FYJRts)에서 확인할 수 있습니다.
+마지막으로 쓸 계절과 장소를 떠올려 보세요. 봄가을 텐트 바닥에서 바로 펴 쓸지, 추운 날 에어매트와 겹쳐 쓸지에 따라 함께 준비할 장비가 달라집니다. 링크된 레귤러 오렌지 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h0f8FYJRts?subid=sportsdash)에서 확인할 수 있습니다.

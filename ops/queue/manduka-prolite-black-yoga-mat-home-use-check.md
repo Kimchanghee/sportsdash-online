@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9574739060?itemId=16737733523"
   optionDetail: "색상 08. 프로 라이트_블랙 / 사이즈 PRO LITE / 1개 / 쿠팡 9574739060 - 16737733523"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iZy8uurFEi"
+  url: "https://link.coupang.com/a/iZy8uurFEi?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-27T04:02:02Z"
   evidence: "ops/evidence/manduka-prolite-black-yoga-mat-home-use-check.md"

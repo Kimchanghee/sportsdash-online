@@ -12,7 +12,7 @@ product:
   name: "코베아 이스케이프 코펠"
   optionDetail: "150 x 150 x 160 mm / 코베아 이스케이프 코펠 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h6d9Z4PQ0O"
+  url: "https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-28T04:01:33Z"
   evidence: "ops/evidence/kovea-escape-cookset-1-2p-link.md"
@@ -32,7 +32,7 @@ images:
   - { src: "/images/posts/kovea-escape-cookset-1-2p/escape-two-mugs.webp", alt: "해 질 녘 두 사람이 작은 포트와 팬을 그릇처럼 들고 먹는 손과 버너 위 큰 포트", role: context, credit: "스포츠대시 제작 (KOVEA 공식 제품 사진 참고)", rights: generated }
 sources:
   - { title: "KOVEA 공식 쿡웨어 소개 (ESCAPE VKK-ES01)", url: "https://www.kovea.com/%EB%B3%B5%EC%A0%9C-alpine-master" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6d9Z4PQ0O" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash" }
 faq:
   - { q: "뚜껑을 프라이팬으로 써도 되나요?", a: "뚜껑에 접이식 손잡이가 있어 팬이나 접시처럼 쓰는 경우가 많습니다. 다만 제조사와 판매 페이지 어디에도 눌어붙지 않는 코팅 팬이라는 표기는 없어, 기름을 두르고 약한 불로 쓰는 편이 안전합니다." }
   - { q: "가스와 버너가 안에 들어가나요?", a: "판매 페이지에는 포트 크기만 있고 가스 용량별 수납 여부는 적혀 있지 않습니다. 쓰는 가스와 버너의 지름·높이를 재서 1L 포트 안쪽에 들어가는지 확인하세요." }
@@ -112,4 +112,4 @@ faq:
 3. **버너와 가스 크기를 쟀나** 함께 넣어 다닐 계획이라면 지름과 높이를 미리 재 봅니다.
 4. **손잡이 대책이 있나** 금속 손잡이가 뜨거워지니 장갑이나 집게를 챙깁니다. 가격과 재고는 수시로 바뀝니다.
 
-링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6d9Z4PQ0O)에서 확인할 수 있습니다.
+링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash)에서 확인할 수 있습니다.

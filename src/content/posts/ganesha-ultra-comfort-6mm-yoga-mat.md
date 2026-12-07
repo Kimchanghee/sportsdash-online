@@ -13,7 +13,7 @@ product:
   name: "가네샤요가프랍스 가네샤 요가매트 울트라컴포트 6mm"
   optionDetail: "Milk Sand / 183cm x 68cm / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/hYpB0V6t9o"
+  url: "https://link.coupang.com/a/hYpB0V6t9o?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-19T18:18:22+09:00"
   evidence: "ops/evidence/ganesha-ultra-comfort-6mm-yoga-mat-link.md"
@@ -32,7 +32,7 @@ images:
   - { src: "/images/posts/ganesha-ultra-comfort-6mm-yoga-mat/ganesha-practice-towel.webp", alt: "앞쪽 끝에 흰 수건을 접어 둔 요가매트 위에서 낮은 런지 자세를 한 사람", role: use, credit: "스포츠대시 제작 (가네샤요가프랍스 Milk Sand 상품 사진 참고)", rights: generated }
 sources:
   - { title: "가네샤요가프랍스 울트라컴포트 6mm 제조사 상품 페이지", url: "https://ganeshayogaprops.com/47?idx=157" }
-  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/hYpB0V6t9o" }
+  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/hYpB0V6t9o?subid=sportsdash" }
 faq:
   - { q: "울트라컴포트 6mm는 들고 다니기 좋은 매트인가요?", a: "제조사 표기 무게가 3.8kg이라 매번 들고 이동하기보다 집이나 요가원에 깔아 두고 쓰는 쪽에 가깝습니다. 휴대가 우선이라면 더 가벼운 매트를 함께 비교해 보세요." }
   - { q: "매트 소재는 무엇인가요?", a: "제조사 상품정보에 따르면 손과 발이 닿는 윗면은 PU(인조가죽), 바닥과 닿는 아랫면은 천연고무입니다." }
@@ -103,4 +103,4 @@ faq:
 4. **천연고무 소재가 괜찮은가** 고무에 민감하다면 다른 소재 매트를 먼저 봅니다.
 5. **가격, 배송, 보증 접수는 판매 페이지에서** 제조사 상품정보의 품질보증 기준은 구매일로부터 1년입니다.
 
-옵션을 확인하려면 [쿠팡의 울트라컴포트 6mm Milk Sand 판매 페이지](https://link.coupang.com/a/hYpB0V6t9o)에서 선택된 옵션명을 보면 됩니다. 매트 위에서 쓸 다른 도구는 [홈트레이닝 체크리스트 모음](/category/home-training/)과 [MB5 마사지볼 정리](/picks/triggerpoint-mb5-massage-ball/)에 있습니다.
+옵션을 확인하려면 [쿠팡의 울트라컴포트 6mm Milk Sand 판매 페이지](https://link.coupang.com/a/hYpB0V6t9o?subid=sportsdash)에서 선택된 옵션명을 보면 됩니다. 매트 위에서 쓸 다른 도구는 [홈트레이닝 체크리스트 모음](/category/home-training/)과 [MB5 마사지볼 정리](/picks/triggerpoint-mb5-massage-ball/)에 있습니다.

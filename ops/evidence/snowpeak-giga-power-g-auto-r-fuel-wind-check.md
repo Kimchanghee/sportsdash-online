@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-11-26T10:42:36Z",
   "sourceURL": "https://www.coupang.com/vp/products/8705688641?itemId=25281817990",
-  "issuedURI": "https://link.coupang.com/a/iZy81cWzBs",
+  "issuedURI": "https://link.coupang.com/a/iZy81cWzBs?subid=sportsdash",
   "affiliateVisited": false,
   "question": "스노우피크 기가파워 스토브 G 오토 R은 어떤 연료를 쓰고 바람과 점화는 어떻게 봐야 하나요?",
   "sources": [

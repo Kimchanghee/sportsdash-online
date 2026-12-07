@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6285909603?itemId=12928411965"
   optionDetail: "SCS-008T / 단일 옵션 / 1개(포트·뚜껑 구성)"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iSU8PMo92O"
+  url: "https://link.coupang.com/a/iSU8PMo92O?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-22T10:29:20Z"
   evidence: "ops/evidence/trek900-titanium-900ml-pack-menu-check.md"

@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8798866634?itemId=25618268282&vendorItemId=95156023231&q=%ED%97%
   optionDetail: 블랙 / 1단 / 1개 / 플라스틱
   provider: coupang
-  url: https://link.coupang.com/a/i363PDcoEK
+  url: https://link.coupang.com/a/i363PDcoEK?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-29T04:15:20Z"
   evidence: ops/evidence/helinox-plastic-cupholder-frame-fit-not-universal-check.md

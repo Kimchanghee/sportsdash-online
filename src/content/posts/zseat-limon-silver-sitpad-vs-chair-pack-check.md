@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8669310935?itemId=25164842992&vendorItemId=95499749245
   optionDetail: 리몬 / 실버 / 1개 / Z Seat 발포 방석
   provider: coupang
-  url: https://link.coupang.com/a/i2rCP6vYXc
+  url: https://link.coupang.com/a/i2rCP6vYXc?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-29T04:02:37Z"
   evidence: ops/evidence/zseat-limon-silver-sitpad-vs-chair-pack-check.md
@@ -67,7 +67,7 @@ sources:
   - title: CleverHiker Z Seat 구조와 사용 한계
     url: https://www.cleverhiker.com/backpacking/therm-a-rest-z-seat-pad-review/
   - title: 쿠팡 정확한 레몬·실버 선택 상품
-    url: https://link.coupang.com/a/i2rCP6vYXc
+    url: https://link.coupang.com/a/i2rCP6vYXc?subid=sportsdash
 faq:
   - q: 공기를 넣어서 쓰는 방석인가요?
     a: 아닙니다. 공식 설명은 아코디언으로 접는 폐쇄기포 발포 구조입니다.

@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9750310824?itemId=21311891784"
   optionDetail: "해머톤실버 × 1.4L × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jaKicIOriS"
+  url: "https://link.coupang.com/a/jaKicIOriS?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-03T04:08:55Z"
   evidence: ops/evidence/stanley-classic-legendary-1-4l-hammertone-silver-check.md

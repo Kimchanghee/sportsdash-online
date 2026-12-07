@@ -5,7 +5,7 @@
   "sourceURL": "https://www.coupang.com/vp/products/8508788760?itemId=220749870",
   "option": "레드 x 125 x 2000 mm x 1개 / 운동밴드 종류 요가밴드 / 재질 고무 / GTIN 8809177040503",
   "buyEnabled": true,
-  "issuedURI": "https://link.coupang.com/a/iXUOVEJVQW",
+  "issuedURI": "https://link.coupang.com/a/iXUOVEJVQW?subid=sportsdash",
   "affiliateVisited": false,
   "question": "세라밴드 탄성저항 밴드 레드 2M는 몇 단계 강도이고 길이와 폭은 어떻게 확인하나요?",
   "sources": [

@@ -1,6 +1,6 @@
 # Link evidence: black-diamond-distance-carbon-flz-desert-sky-110
 
-- product.url: https://link.coupang.com/a/h234y5bGNg
+- product.url: https://link.coupang.com/a/h234y5bGNg?subid=sportsdash
 - Issued: 2026-10-22T04:33:57Z (13:33:57 KST) via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved.
 - Partners restriction check: not restricted (no "제한" message; 파트너스 URL shown immediately).
 - Exact source: https://www.coupang.com/vp/products/8640194243?itemId=25073378663&vendorItemId=92077407569
@@ -30,7 +30,7 @@ Desert Sky × 110 × 1세트
 - verifyTokens (all in product main area): "블랙다이아몬드 디스턴스 카본 FLZ 폴 세트 BD112555" / "Desert Sky × 110 × 1세트" / "8640194243 - 25073378663"
 
 ## Rejected candidate (same session)
-- 블랙다이아몬드 트레일 백 트레킹 폴 2p, Creek Blue — https://www.coupang.com/vp/products/8006182859?itemId=22316804189&vendorItemId=94210806148 : Partners link was issuable (https://link.coupang.com/a/h23rmxly68, 2026-10-22T04:25Z, NOT used), but the ordinary page showed "상품을 찾을 수 없습니다 … 판매 종료 또는 중지" (sold-out/ended) at 2026-10-22T04:27Z -> not used.
+- 블랙다이아몬드 트레일 백 트레킹 폴 2p, Creek Blue — https://www.coupang.com/vp/products/8006182859?itemId=22316804189&vendorItemId=94210806148 : Partners link was issuable (https://link.coupang.com/a/h23rmxly68?subid=sportsdash, 2026-10-22T04:25Z, NOT used), but the ordinary page showed "상품을 찾을 수 없습니다 … 판매 종료 또는 중지" (sold-out/ended) at 2026-10-22T04:27Z -> not used.
 
 ## Facts used
 Official source read 2026-10-22: https://blackdiamondequipment.com/products/distance-carbon-flz-poles (product JSON + page; Desert Sky / 95-110 cm SKU BD11255540071101)

@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-10-25T04:03:03Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/h6dQ85sS04
+- product.url (own Partners link, not opened): https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash
 - original evidence: ops/evidence/black-diamond-moji-r-plus-lantern-dark-laurel-link.md

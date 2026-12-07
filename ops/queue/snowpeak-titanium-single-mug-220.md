@@ -12,7 +12,7 @@ product:
   name: "스노우피크 캠핑용 접이식 티타늄 머그컵 MG-141 220ml, 실버, 1개"
   optionDetail: "실버 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/ieD8YJarbo"
+  url: "https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-29T04:03:06Z"
   evidence: "ops/evidence/snowpeak-titanium-single-mug-220-link.md"
@@ -111,4 +111,4 @@ Snow Peak UK는 인쇄된 로고를 지키려면 손으로 씻기를 권하고, 
 3. **구성품을 확인했나** 제조사 사양에는 뚜껑이 없으니, 뚜껑이 필요하면 따로 준비합니다.
 4. **용량이 충분한가** 한 번에 마시는 양이 많다면 300이나 450을 함께 비교합니다. 가격과 재고는 수시로 바뀝니다.
 
-링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/ieD8YJarbo)에서 확인할 수 있습니다.
+링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash)에서 확인할 수 있습니다.

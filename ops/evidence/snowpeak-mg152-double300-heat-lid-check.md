@@ -1,6 +1,6 @@
 # 티타늄 더블 머그 300, 버너에 올려도 될까?
 
-Native exact product https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231; observed/link issued 2026-11-27T10:31:46.046Z; option MG-152 / 실버 / 300ml / 1개. Buy enabled and normal Partners link issued; owned URI https://link.coupang.com/a/i1eaE5LiDY never visited.
+Native exact product https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231; observed/link issued 2026-11-27T10:31:46.046Z; option MG-152 / 실버 / 300ml / 1개. Buy enabled and normal Partners link issued; owned URI https://link.coupang.com/a/i1eaE5LiDY?subid=sportsdash never visited.
 Sources actually read this run:
 Snow Peak 일본 MG-152 공식 제품 정보 | https://ec.snowpeak.co.jp/item/SNP0123A0402
 Snow Peak 미국 Ti-Double 300 Mug 사용 제한 | https://www.snowpeak.com/products/titanium-double-300-mug

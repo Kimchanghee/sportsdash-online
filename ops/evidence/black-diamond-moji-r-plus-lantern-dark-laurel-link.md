@@ -1,6 +1,6 @@
 # Link evidence: black-diamond-moji-r-plus-lantern-dark-laurel
 
-- product.url: https://link.coupang.com/a/h6dQ85sS04
+- product.url: https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash
 - Issued: 2026-10-24T02:13:42Z (11:13:42 KST) via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved.
 - Partners restriction check: not restricted (no "링크 생성이 제한된 상품" message; 파트너스 URL shown immediately). The partners page was loaded once (acquire.mjs GO 02:13:11Z); link generation for several URLs ran inside that page without further page loads.
 - Exact source: https://www.coupang.com/vp/products/7571671847?itemId=22393462909&vendorItemId=89438399165

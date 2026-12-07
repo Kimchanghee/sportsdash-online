@@ -12,7 +12,7 @@ product:
   name: "블랙다이아몬드 모지 R 플러스 랜턴 ONE SIZE, Dark Laurel, 1개"
   optionDetail: "Dark Laurel / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h6dQ85sS04"
+  url: "https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-25T04:03:03Z"
   evidence: "ops/evidence/black-diamond-moji-r-plus-lantern-dark-laurel-link.md"
@@ -33,7 +33,7 @@ images:
 sources:
   - { title: "Black Diamond Moji R+ Rechargeable Lantern 공식 제품 페이지 (Spec)", url: "https://blackdiamondequipment.com/products/moji-r-rechargeable-lantern" }
   - { title: "블랙다이아몬드 코리아 모지 R+ 랜턴 (ITEM #BD620685)", url: "https://blackdiamondequipment.co.kr/goods/view?no=7470" }
-  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6dQ85sS04" }
+  - { title: "쿠팡 상품 상세 (옵션·필수 표기 정보)", url: "https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash" }
 faq:
   - { q: "C타입 케이블로 충전할 수 있나요?", a: "제조사는 마이크로 USB 충전 포트라고 밝히고 있습니다. C타입 케이블은 그대로 꽂히지 않으니 마이크로 USB 케이블이나 변환 젠더를 챙기세요." }
   - { q: "건전지를 넣어 쓸 수 있나요?", a: "모지 R+는 내장 리튬이온 배터리를 충전해 쓰는 모델입니다. AAA 건전지를 쓰려면 같은 판매 페이지의 건전지형 모지 옵션을 따로 확인해야 합니다." }
@@ -110,4 +110,4 @@ faq:
 3. **쓰는 자리를 정했나** 텐트 안, 테이블, 차량 중 어디서 쓸지 정하고 고리와 자석이 맞는지 생각해 봅니다.
 4. **판매 조건을 봤나** 재고가 적게 표시될 때가 있고, 가격과 배송 조건도 수시로 바뀝니다.
 
-링크된 Dark Laurel 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6dQ85sS04)에서 확인할 수 있습니다.
+링크된 Dark Laurel 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6dQ85sS04?subid=sportsdash)에서 확인할 수 있습니다.

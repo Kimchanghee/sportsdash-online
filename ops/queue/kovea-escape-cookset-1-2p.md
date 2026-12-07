@@ -12,7 +12,7 @@ product:
   name: "코베아 이스케이프 코펠"
   optionDetail: "150 x 150 x 160 mm / 코베아 이스케이프 코펠 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h6d9Z4PQ0O"
+  url: "https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-28T04:01:33Z"
   evidence: "ops/evidence/kovea-escape-cookset-1-2p-link.md"
@@ -112,4 +112,4 @@ faq:
 3. **버너와 가스 크기를 쟀나** 함께 넣어 다닐 계획이라면 지름과 높이를 미리 재 봅니다.
 4. **손잡이 대책이 있나** 금속 손잡이가 뜨거워지니 장갑이나 집게를 챙깁니다. 가격과 재고는 수시로 바뀝니다.
 
-링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6d9Z4PQ0O)에서 확인할 수 있습니다.
+링크된 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash)에서 확인할 수 있습니다.

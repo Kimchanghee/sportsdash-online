@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/1684074924?itemId=25086055348&vendorItemId=92089865902"
   optionDetail: "Black / 710ml / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/i7R51U0snY"
+  url: "https://link.coupang.com/a/i7R51U0snY?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-01T10:31:27Z"
   evidence: ops/evidence/camelbak-podium-710ml-black-jetvalve-cleaning-check.md

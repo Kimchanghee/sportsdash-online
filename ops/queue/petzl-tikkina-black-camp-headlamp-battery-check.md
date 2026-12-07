@@ -12,7 +12,7 @@ product:
   optionDetail: "블랙 × one / 수량 1"
   provider: "coupang"
   sourceURL: "https://www.coupang.com/vp/products/9600361942?vendorItemId=94781974762&sourceType=SDP_ALSO_VIEWED"
-  url: "https://link.coupang.com/a/iqhlNL7V7I"
+  url: "https://link.coupang.com/a/iqhlNL7V7I?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-05T04:05:10Z"
   evidence: "ops/evidence/petzl-tikkina-black-camp-headlamp-battery-check-link.md"

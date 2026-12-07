@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-11-26T10:42:32Z",
   "sourceURL": "https://www.coupang.com/vp/products/9574739060?itemId=16737733523",
-  "issuedURI": "https://link.coupang.com/a/iZy8uurFEi",
+  "issuedURI": "https://link.coupang.com/a/iZy8uurFEi?subid=sportsdash",
   "affiliateVisited": false,
   "question": "만두카 프로 라이트 요가매트 블랙은 어떤 매트이고 집에서 쓰기 전에 무엇을 확인해야 하나요?",
   "sources": [

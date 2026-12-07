@@ -28,7 +28,7 @@
   - link [ref=e73]
   - region:
     - heading "단축 URL" [level=3]
-    - text: "https://link.coupang.com/a/h70B5FCebc"
+    - text: "https://link.coupang.com/a/h70B5FCebc?subid=sportsdash"
     - image [ref=e74]
     - image [ref=e75]
     - button "URL 복사" [ref=e76]

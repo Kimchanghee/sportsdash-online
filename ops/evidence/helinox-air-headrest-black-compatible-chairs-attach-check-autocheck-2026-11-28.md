@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-28T04:04:59Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/iY7RMsLDTU
+- product.url (own Partners link, not opened): https://link.coupang.com/a/iY7RMsLDTU?subid=sportsdash
 - original evidence: ops/evidence/helinox-air-headrest-black-compatible-chairs-attach-check.md

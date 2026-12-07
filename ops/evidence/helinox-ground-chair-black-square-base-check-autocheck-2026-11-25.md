@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-24T10:31:10Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/iVN3CIZQPI
+- product.url (own Partners link, not opened): https://link.coupang.com/a/iVN3CIZQPI?subid=sportsdash
 - original evidence: ops/evidence/helinox-ground-chair-black-square-base-check.md

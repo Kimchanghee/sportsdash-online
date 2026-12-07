@@ -7,7 +7,7 @@
 - Verify tokens: 크레모아 울트라 미니 | 5002509278 - 6688398056 | CLC-401BK
 - Availability: In stock (장바구니 담기 / 바로구매 활성, 오늘도착 무료배송·무료반품)
 - Buy-now criteria (internal only): 무료배송, 상품평 1,000개 이상, 1만~5만 원대, 겨울 캠핑 조명
-- Coupang Partners link: https://link.coupang.com/a/jdd1cCi816 (channel: sportsdash; never visited)
+- Coupang Partners link: https://link.coupang.com/a/jdd1cCi816?subid=sportsdash (channel: sportsdash; never visited)
 - Reference image: channel-ops/ops/content/shop-20261204-1300-makeup/clay-ref.jpg
 
 ## Sources inspected

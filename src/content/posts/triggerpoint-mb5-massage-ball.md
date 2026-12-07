@@ -13,7 +13,7 @@ product:
   name: "트리거포인트 MB5 마사지볼"
   optionDetail: "라임 / 1개 (판매 페이지 옵션명: 라임 × 지름 12.7cm × 1개)"
   provider: coupang
-  url: "https://link.coupang.com/a/hTV2CdMKK5"
+  url: "https://link.coupang.com/a/hTV2CdMKK5?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-19T17:45:50+09:00"
   evidence: "ops/evidence/triggerpoint-mb5-massage-ball-link.md"
@@ -96,7 +96,7 @@ MB5를 거의 눌리지 않는 볼처럼 소개하는 글도 있지만, 제조�
 
 먼저 상품명에 MB5가 들어 있는지 봅니다. 같은 브랜드의 작은 볼과 판매 페이지가 비슷해 헷갈리기 쉽습니다. 이 글에서 확인한 판매 페이지는 라임, 1개 옵션이고 제품 구성은 본품 1개입니다.
 
-옵션명의 cm 표기는 제조사, 국내 판매처, 쿠팡이 서로 달라서 이 글은 공통 표기인 5인치만 썼습니다. 옵션을 확인하려면 [쿠팡의 MB5 라임 1개 판매 페이지](https://link.coupang.com/a/hTV2CdMKK5)에서 선택된 옵션명을 보면 됩니다.
+옵션명의 cm 표기는 제조사, 국내 판매처, 쿠팡이 서로 달라서 이 글은 공통 표기인 5인치만 썼습니다. 옵션을 확인하려면 [쿠팡의 MB5 라임 1개 판매 페이지](https://link.coupang.com/a/hTV2CdMKK5?subid=sportsdash)에서 선택된 옵션명을 보면 됩니다.
 
 ## 주문 전 체크리스트
 

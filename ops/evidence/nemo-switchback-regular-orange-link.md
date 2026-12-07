@@ -1,7 +1,7 @@
 # Link evidence: nemo-switchback-regular-orange
 
-- product.url: https://link.coupang.com/a/h0f8FYJRts
-- Issued: 2026-10-20T11:59:57Z via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved. (An earlier issuance from the bare product URL, https://link.coupang.com/a/h0f4z3gT0u at 11:59:02Z, was only a restriction check and is NOT used.)
+- product.url: https://link.coupang.com/a/h0f8FYJRts?subid=sportsdash
+- Issued: 2026-10-20T11:59:57Z via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved. (An earlier issuance from the bare product URL, https://link.coupang.com/a/h0f4z3gT0u?subid=sportsdash at 11:59:02Z, was only a restriction check and is NOT used.)
 - Partners restriction check: not restricted (no "링크 생성이 제한된 상품" message).
 - Exact source: https://www.coupang.com/vp/products/8680568427?itemId=25199686161&vendorItemId=92196293763
 - Native page observed 2026-10-20T11:59:30Z (20:59:30 KST, logged-in Aside browser). Final host www.coupang.com. Excerpt:

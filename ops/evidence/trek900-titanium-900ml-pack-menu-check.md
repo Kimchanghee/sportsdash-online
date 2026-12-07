@@ -4,7 +4,7 @@ Actual ordinary listing: https://www.coupang.com/vp/products/6285909603?itemId=1
 Observed UTC: 2026-11-22T10:29:20.137Z
 Selected option: SCS-008T / 단일 옵션 / 1개(포트·뚜껑 구성)
 Native identity: MPN SCS-008T 단일옵션1개; ignore unsupported3person
-Quantity1 and buy enabled observed without cart/order. Own URI issued once: https://link.coupang.com/a/iSU8PMo92O. Never visited affiliate link.
+Quantity1 and buy enabled observed without cart/order. Own URI issued once: https://link.coupang.com/a/iSU8PMo92O?subid=sportsdash. Never visited affiliate link.
 
 Google and Naver native results read before authoring: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261122-1920/trek-google-final.txt and corresponding Naver evidence. Original bodies actually read:
 - 스노우피크 일본 공식 SCS-008T 안내 : https://ec.snowpeak.co.jp/item/SNP0104A0214

@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/37851417?itemId=139701034&vendorItemId=3299574201"
   optionDetail: "블랙 / 33 x 14 cm / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/i7qmzmzRJc"
+  url: "https://link.coupang.com/a/i7qmzmzRJc?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-01T04:06:32Z"
   evidence: ops/evidence/triggerpoint-grid10-black-33cm-foam-roller-check.md

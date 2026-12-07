@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8798866634?itemId=25618268282&vendorItemId=95156023231&q=%ED%97%
   optionDetail: 블랙 / 1단 / 1개 / 플라스틱
   provider: coupang
-  url: https://link.coupang.com/a/i363PDcoEK
+  url: https://link.coupang.com/a/i363PDcoEK?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-29T04:15:20Z"
   evidence: ops/evidence/helinox-plastic-cupholder-frame-fit-not-universal-check.md
@@ -67,7 +67,7 @@ sources:
   - title: ALS 컵홀더 구조 안내
     url: https://www.als.com/helinox-cup-holder-10344444/p
   - title: 쿠팡 정확한 블랙 1개 옵션
-    url: https://link.coupang.com/a/i363PDcoEK
+    url: https://link.coupang.com/a/i363PDcoEK?subid=sportsdash
 faq:
   - q: 다른 회사의 경량 의자에도 사용할 수 있나요?
     a: 외관이나 프레임 지름 추정만으로는 확정하지 마세요. 공식 호환 목록에 없는 의자는 체결 가능 여부를 판매처에 먼저 문의해야 합니다.

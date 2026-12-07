@@ -2,7 +2,7 @@
 Observed at 2026-11-19T10:30:50Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/9629427235?itemId=28760867901
-Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iNWmhj5gC4
+Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iNWmhj5gC4?subid=sportsdash
 Option: 1L / 에그플란트 / 1개
 Native exact title/option and enabled buy button inspected in Aside. Current snapshot and link receipts: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261119-1920
 Fresh native check JSON: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261119-1920/fresh-native-checks.json

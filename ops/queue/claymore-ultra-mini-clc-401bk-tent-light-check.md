@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/5002509278?itemId=6688398056&vendorItemId=73982077539"
   optionDetail: "블랙 CLC-401BK × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jdd1cCi816"
+  url: "https://link.coupang.com/a/jdd1cCi816?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-04T15:59:00Z"
   evidence: ops/evidence/claymore-ultra-mini-clc-401bk-tent-light-check.md

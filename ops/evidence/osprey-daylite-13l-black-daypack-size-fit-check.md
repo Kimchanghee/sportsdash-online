@@ -5,7 +5,7 @@
   "sourceURL": "https://www.coupang.com/vp/products/9400507899?itemId=27922519164",
   "option": "BLACK / one(43 x 26 x 20cm) / 13L / 모델명 Daylite / 생활방수",
   "buyEnabled": true,
-  "issuedURI": "https://link.coupang.com/a/iXT5PxiIJU",
+  "issuedURI": "https://link.coupang.com/a/iXT5PxiIJU?subid=sportsdash",
   "affiliateVisited": false,
   "question": "오스프리 데이라이트 13L 블랙은 하루 산행이나 외출 짐을 담기에 충분한 크기인가요?",
   "sources": [

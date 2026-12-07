@@ -12,7 +12,7 @@ product:
   name: "헬리녹스 테이블원 하드탑 블랙, 하드탑블랙, 1개"
   optionDetail: "하드탑블랙 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h1oPReJII0"
+  url: "https://link.coupang.com/a/h1oPReJII0?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-22T13:12:32+09:00"
   evidence: "ops/evidence/helinox-table-one-hard-top-black-link.md"
@@ -106,4 +106,4 @@ faq:
 3. **높이·무게 표기를 따로 봤나** 자료마다 숫자가 달라 의자 조합이나 배낭 무게가 중요하면 판매자에게 기준을 물어보세요.
 4. **판매자 배송 조건을 봤나** 판매자 직접 배송 상품이라 교환·반품 조건은 판매자 기준입니다. 가격과 재고도 수시로 바뀝니다.
 
-캠핑 첫 장비를 맞추는 중이라면 [캠핑 텐트 고르는 기준](/guides/camping-tent-capacity-season/)부터 정한 뒤 테이블 크기를 맞추는 편이 수월합니다. 링크된 하드탑블랙 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h1oPReJII0)에서 확인할 수 있습니다.
+캠핑 첫 장비를 맞추는 중이라면 [캠핑 텐트 고르는 기준](/guides/camping-tent-capacity-season/)부터 정한 뒤 테이블 크기를 맞추는 편이 수월합니다. 링크된 하드탑블랙 옵션은 [쿠팡 상품 페이지](https://link.coupang.com/a/h1oPReJII0?subid=sportsdash)에서 확인할 수 있습니다.

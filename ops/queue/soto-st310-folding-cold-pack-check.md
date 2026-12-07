@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9683541426?itemId=28957570522&vendorItemId=95887879100"
   optionDetail: "ST-310 / 실버 / 1개 / 판매 옵션 EVA 케이스 증정 / 수량 1"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iUAnV6M5My"
+  url: "https://link.coupang.com/a/iUAnV6M5My?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-23T10:39:16Z"
   evidence: "ops/evidence/soto-st310-folding-cold-pack-check.md"

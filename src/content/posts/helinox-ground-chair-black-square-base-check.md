@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/7138402590?itemId=17917162960&vendorItemId=86905661787"
   optionDetail: "블랙 / 1개 / 수량 1"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iVN3CIZQPI"
+  url: "https://link.coupang.com/a/iVN3CIZQPI?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-24T10:31:10Z"
   evidence: "ops/evidence/helinox-ground-chair-black-square-base-check.md"

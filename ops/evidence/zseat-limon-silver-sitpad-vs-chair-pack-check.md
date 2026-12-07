@@ -4,7 +4,7 @@ Question: 써머레스트 지시트 레몬·실버는 캠핑 의자 대신 쓰�
 Answer: 지시트는 짧은 휴식에 펼쳐 쓰는 접이식 발포 방석입니다. 등받이와 다리가 있는 의자가 아니므로, 앉는 높이나 허리 지지가 필요한 사람보다 배낭 부피와 간단한 설치를 우선하는 사람에게 맞습니다.
 Native source: https://www.coupang.com/vp/products/8669310935?itemId=25164842992&vendorItemId=95499749245
 Native exact option: 리몬 / 실버 / 1개 / Z Seat 발포 방석
-Link-issued at 2026-11-28T04:07:27.925Z. Enabled buy button observed on final fresh native snapshot; same exact item. Own Partners URI https://link.coupang.com/a/i2rCP6vYXc not visited. Source notes/evidence-recorded timestamps are observation records, not server click times.
+Link-issued at 2026-11-28T04:07:27.925Z. Enabled buy button observed on final fresh native snapshot; same exact item. Own Partners URI https://link.coupang.com/a/i2rCP6vYXc?subid=sportsdash not visited. Source notes/evidence-recorded timestamps are observation records, not server click times.
 
 Sources actually inspected this run:
 써머레스트 Z Seat 공식 구조·사양 | https://cascadedesigns.com/products/z-seat

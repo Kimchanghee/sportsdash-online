@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516
   optionDetail: 스톤 / 900ml / 1개
   provider: coupang
-  url: https://link.coupang.com/a/i6cCw7kRWu
+  url: https://link.coupang.com/a/i6cCw7kRWu?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-12-02T04:03:34Z"
   evidence: ops/evidence/thermos-ffx-901k-stone-900ml-pack-weight-check.md

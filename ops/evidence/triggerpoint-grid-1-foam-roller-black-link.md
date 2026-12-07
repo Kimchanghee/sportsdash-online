@@ -1,7 +1,7 @@
 # Link evidence: triggerpoint-grid-1-foam-roller-black
 
-- product.url: https://link.coupang.com/a/h0gf10zU6K
-- Issued: 2026-10-20T12:01:37Z via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved. (Bare-URL restriction check at 12:00:21Z produced https://link.coupang.com/a/h0gaq2O4XI, NOT used.)
+- product.url: https://link.coupang.com/a/h0gf10zU6K?subid=sportsdash
+- Issued: 2026-10-20T12:01:37Z via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved. (Bare-URL restriction check at 12:00:21Z produced https://link.coupang.com/a/h0gaq2O4XI?subid=sportsdash, NOT used.)
 - Partners restriction check: not restricted.
 - Exact source: https://www.coupang.com/vp/products/37851417?itemId=139701034&vendorItemId=3299574201
 - Native page observed 2026-10-20T12:01:05Z (21:01:05 KST, logged-in Aside browser). Final host www.coupang.com. Excerpt:

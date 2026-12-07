@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9400507899?itemId=27922519164"
   optionDetail: "BLACK / one (43 x 26 x 20cm) / 13L"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iXT5PxiIJU"
+  url: "https://link.coupang.com/a/iXT5PxiIJU?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-25T10:33:00Z"
   evidence: "ops/evidence/osprey-daylite-13l-black-daypack-size-fit-check.md"

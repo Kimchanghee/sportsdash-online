@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8885729971?itemId=25938742720&vendorItemId=95462348516
   optionDetail: 스톤 / 900ml / 1개
   provider: coupang
-  url: https://link.coupang.com/a/i6cCw7kRWu
+  url: https://link.coupang.com/a/i6cCw7kRWu?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-12-02T04:03:34Z"
   evidence: ops/evidence/thermos-ffx-901k-stone-900ml-pack-weight-check.md
@@ -67,7 +67,7 @@ sources:
   - title: 써모스 온라인 공식몰 등산용 보틀 시즌2 900ml
     url: https://thermosshop.kr/product/%EB%93%B1%EC%82%B0%EC%9A%A9-%EB%B3%B4%ED%8B%80-%EC%8B%9C%EC%A6%8C2-900ml/691
   - title: 쿠팡 정확한 스톤 900ml 1개 옵션
-    url: https://link.coupang.com/a/i6cCw7kRWu
+    url: https://link.coupang.com/a/i6cCw7kRWu?subid=sportsdash
 faq:
   - q: 바디링과 바닥 커버를 빼면 정확히 몇 g인가요?
     a: 카탈로그는 약 390g만 적습니다. 일부 판매처가 360g으로 적지만 제조사 표에 없어 이 글의 기준값으로 쓰지 않았습니다.

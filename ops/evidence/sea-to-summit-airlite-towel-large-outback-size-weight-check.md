@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-11-26T04:20:00Z",
   "sourceURL": "https://www.coupang.com/vp/products/9249229306?itemId=28067134719",
-  "issuedURI": "https://link.coupang.com/a/iY7RncKFhY",
+  "issuedURI": "https://link.coupang.com/a/iY7RncKFhY?subid=sportsdash",
   "affiliateVisited": false,
   "question": "씨투써밋 에어라이트 타월 L은 등산과 캠핑에서 쓰기에 크기와 무게가 맞나요?",
   "sources": [

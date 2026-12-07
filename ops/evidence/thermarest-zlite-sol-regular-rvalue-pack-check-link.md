@@ -2,7 +2,7 @@
 Observed at 2026-11-18T04:27:56Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/6588288640?itemId=14855821635&vendorItemId=95331998218
-Exact own URI issued in normal Partners UI, not visited: https://link.coupang.com/a/iLQOr4Nc9k
+Exact own URI issued in normal Partners UI, not visited: https://link.coupang.com/a/iLQOr4Nc9k?subid=sportsdash
 Option: 실버블루 / 레귤러 / 1개 / 30118 일본 판매 표기
 
 Native title, option and enabled buy button inspected in Aside browser. Source snapshots: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261118-1300

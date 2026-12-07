@@ -6,7 +6,7 @@
   "option": "블랙 / 수량 1",
   "buyEnabled": true,
   "quantity": "1",
-  "issuedURI": "https://link.coupang.com/a/iVN3CIZQPI",
+  "issuedURI": "https://link.coupang.com/a/iVN3CIZQPI?subid=sportsdash",
   "affiliateVisited": false,
   "question": "헬리녹스 그라운드체어는 낮은 좌면 외에 무엇을 확인하고 고르나요?",
   "sources": [

@@ -12,7 +12,7 @@ product:
   name: "가네샤요가프랍스 더 가네샤 8피트 요가 스트랩"
   optionDetail: "네이비 × 250 x 4.4 cm × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/h70B5FCebc"
+  url: "https://link.coupang.com/a/h70B5FCebc?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-30T04:04:23Z"
   evidence: "ops/evidence/ganesha-8ft-yoga-strap-link.md"
@@ -25,7 +25,7 @@ images:
   - { src: "/images/posts/ganesha-8ft-yoga-strap-navy/strap-purchase-check.webp", alt: "네이비 스트랩과 줄자와 메모지를 나란히 두고 구매 전 치수를 확인하는 장면", role: detail, credit: "스포츠대시 제작 (가네샤 공식 상품 사진 참고)", rights: generated }
 sources:
   - { title: "더 가네샤 8피트 요가 스트랩 공식 제품 설명", url: "https://ganeshayogaprops.com/152/?idx=150" }
-  - { title: "쿠팡 상품 상세 (선택 옵션 확인)", url: "https://link.coupang.com/a/h70B5FCebc" }
+  - { title: "쿠팡 상품 상세 (선택 옵션 확인)", url: "https://link.coupang.com/a/h70B5FCebc?subid=sportsdash" }
   - { title: "요가매트스트랩 _ 가네샤 8피트 요가 스트랩 사용법", url: "https://m.blog.naver.com/hnsdr/223626280173" }
   - { title: "가네샤 요가매트,스트랩 개봉 / 스트랩 활용하기", url: "https://m.blog.naver.com/alice_in_wonderlands/222886955401" }
   - { title: "가네샤 요가 스트랩 활용 사례 (독립 작성자)", url: "https://m.blog.naver.com/la_chun/222365165072" }
@@ -90,4 +90,4 @@ HANI의 2024년 글과 다른 독립 작성자의 글에는 스트랩을 요가�
 
 ![네이비 스트랩과 줄자와 메모지를 나란히 두고 구매 전 치수를 확인하는 장면](/images/posts/ganesha-8ft-yoga-strap-navy/strap-purchase-check.webp)
 
-링크된 상품은 [쿠팡 상품 페이지](https://link.coupang.com/a/h70B5FCebc)에서 옵션을 확인할 수 있습니다. 이 글에서 확인한 옵션은 네이비 1개이며 재고와 판매 조건은 달라질 수 있습니다.
+링크된 상품은 [쿠팡 상품 페이지](https://link.coupang.com/a/h70B5FCebc?subid=sportsdash)에서 옵션을 확인할 수 있습니다. 이 글에서 확인한 옵션은 네이비 1개이며 재고와 판매 조건은 달라질 수 있습니다.

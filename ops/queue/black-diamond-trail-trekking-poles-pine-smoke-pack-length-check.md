@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8791898843?itemId=25590424059"
   optionDetail: "파인 스모크 / 100~140cm / 1세트"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iXsYAgRJL2"
+  url: "https://link.coupang.com/a/iXsYAgRJL2?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-25T04:11:00Z"
   evidence: "ops/evidence/black-diamond-trail-trekking-poles-pine-smoke-pack-length-check.md"

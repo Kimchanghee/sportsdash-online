@@ -1,6 +1,6 @@
 # Link evidence: snowpeak-titanium-single-mug-220
 
-- product.url: https://link.coupang.com/a/ieD8YJarbo
+- product.url: https://link.coupang.com/a/ieD8YJarbo?subid=sportsdash
 - Issued: 2026-10-29 ~13:02 KST via own Coupang Partners link generation UI (상품 링크 검색 → 링크 생성, 채널 기본값). URL read from the link generation screen text; not clicked/resolved.
 - Partners restriction check: not restricted (단축 URL shown immediately).
 - Exact source: https://www.coupang.com/vp/products/8508013368?itemId=23557340490&vendorItemId=90583389421 (productId/itemId/vendorItemId from the partners link generation route)

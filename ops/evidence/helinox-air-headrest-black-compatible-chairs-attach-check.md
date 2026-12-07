@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-11-26T04:17:00Z",
   "sourceURL": "https://www.coupang.com/vp/products/9388157239?itemId=27877059028",
-  "issuedURI": "https://link.coupang.com/a/iY7RMsLDTU",
+  "issuedURI": "https://link.coupang.com/a/iY7RMsLDTU?subid=sportsdash",
   "affiliateVisited": false,
   "question": "헬리녹스 에어 헤드레스트 블랙은 어떤 캠핑 의자에 달 수 있고 어떻게 고정하나요?",
   "sources": [

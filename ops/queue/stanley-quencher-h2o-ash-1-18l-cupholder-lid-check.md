@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/6792297030?itemId=25743675858"
   optionDetail: "애쉬 × 1.18L × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jbbm4ClHoW"
+  url: "https://link.coupang.com/a/jbbm4ClHoW?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-03T11:34:08Z"
   evidence: ops/evidence/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md

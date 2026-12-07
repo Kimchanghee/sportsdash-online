@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-12-03T11:34:08Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/jbbm4ClHoW
+- product.url (own Partners link, not opened): https://link.coupang.com/a/jbbm4ClHoW?subid=sportsdash
 - original evidence: ops/evidence/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check.md

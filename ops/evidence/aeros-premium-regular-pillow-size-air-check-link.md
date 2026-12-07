@@ -2,7 +2,7 @@
 Observed at 2026-11-18T10:37:56Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/8521892302?itemId=28038665508&vendorItemId=95376067831
-Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iMhG34jGg0
+Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iMhG34jGg0?subid=sportsdash
 Option: 레귤러 / 메디테라니아 / 1개
 Native exact title/option and enabled buy button inspected in Aside. Current snapshot and link receipts: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261118-1920
 Fresh native check JSON: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261118-1920/fresh-native-checks.json

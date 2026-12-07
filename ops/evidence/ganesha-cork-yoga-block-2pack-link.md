@@ -1,6 +1,6 @@
 # Link evidence: ganesha-cork-yoga-block-2pack
 
-- product.url: https://link.coupang.com/a/h25DU1hxgy
+- product.url: https://link.coupang.com/a/h25DU1hxgy?subid=sportsdash
 - Issued: 2026-10-22T04:55:55Z (13:55:55 KST) via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below. Not clicked/resolved.
 - Partners restriction check: not restricted (no "제한" message; 파트너스 URL shown immediately).
 - Exact source: https://www.coupang.com/vp/products/2299429443?itemId=29197875085&vendorItemId=96118379660

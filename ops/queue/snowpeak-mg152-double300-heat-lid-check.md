@@ -14,7 +14,7 @@ product:
   sourceURL: https://www.coupang.com/vp/products/8209091424?itemId=23557340402&vendorItemId=90583389231
   optionDetail: MG-152 / 실버 / 300ml / 1개
   provider: coupang
-  url: https://link.coupang.com/a/i1eaE5LiDY
+  url: https://link.coupang.com/a/i1eaE5LiDY?subid=sportsdash
   landingHost: www.coupang.com
   verifiedAt: "2026-11-29T04:02:34Z"
   evidence: ops/evidence/snowpeak-mg152-double300-heat-lid-check.md

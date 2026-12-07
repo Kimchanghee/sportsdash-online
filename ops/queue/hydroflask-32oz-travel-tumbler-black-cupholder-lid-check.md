@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8202664535?itemId=28084851683&vendorItemId=95041275566"
   optionDetail: "블랙 NEW / 946ml / 1개 / 쿠팡상품번호 8202664535 - 28084851683"
   provider: "coupang"
-  url: "https://link.coupang.com/a/jd3Zhr7FK0"
+  url: "https://link.coupang.com/a/jd3Zhr7FK0?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-12-05T04:12:00Z"
   evidence: "ops/evidence/hydroflask-32oz-travel-tumbler-black-cupholder-lid-check.md"

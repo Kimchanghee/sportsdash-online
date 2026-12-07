@@ -9,7 +9,7 @@
 - Coupang product number: `1684074924 - 25086055348`
 - verifyTokens: `["카멜백 포디엄 710ml 물병 등산 자전거 하이킹 물통", "1684074924 - 25086055348", "Black × 1개"]`
 - Stock & delivery: 무료배송, 바로구매 / 장바구니 담기 활성.
-- Own Coupang Partners link (channel `sportsdash`, issued 2026-12-01T10:35:58Z, never clicked): `https://link.coupang.com/a/i7R51U0snY`
+- Own Coupang Partners link (channel `sportsdash`, issued 2026-12-01T10:35:58Z, never clicked): `https://link.coupang.com/a/i7R51U0snY?subid=sportsdash`
 - Product tier: `buy-now` (무료배송, 1만~5만 원대 스포츠 물병)
 
 ## Sources Read (2026-12-01 19:25–19:36 KST)

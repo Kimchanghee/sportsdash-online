@@ -12,7 +12,7 @@ product:
   name: "헬리녹스 체어원 캠핑의자"
   optionDetail: "코요테탄 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/hZOnFrzo6u"
+  url: "https://link.coupang.com/a/hZOnFrzo6u?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-21T11:47:32+09:00"
   evidence: "ops/evidence/helinox-chair-one-coyote-tan-autocheck-2026-10-21.md"
@@ -33,7 +33,7 @@ sources:
   - { title: "Helinox Chair One 공식 제품 페이지 (Specifications)", url: "https://helinox.com/products/chair-one" }
   - { title: "Helinox Chair One (re) 공식 제품 페이지", url: "https://helinox.com/products/chair-one-re" }
   - { title: "Helinox Chair One 공식 사용 가이드", url: "https://guides.helinox.com/en/product/chair-one" }
-  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/hZOnFrzo6u" }
+  - { title: "쿠팡 상품 상세 (옵션·사양 표기)", url: "https://link.coupang.com/a/hZOnFrzo6u?subid=sportsdash" }
 faq:
   - { q: "체어원 무게 893g과 965g은 무엇이 다른가요?", a: "제조사 사양표에서 893g은 펼친 의자만의 무게, 965g은 가방에 넣어 수납한 상태의 무게입니다. 다른 의자와 비교할 때는 같은 기준끼리 맞춰 보세요." }
   - { q: "체어원과 체어원(re)은 같은 제품인가요?", a: "아닙니다. 제조사는 두 모델을 따로 소개하며, 체어원(re)은 수납 무게 1,115g, 수납 크기 39×13.5×12cm로 체어원보다 조금 크고 무겁습니다. 주문 화면의 상품명에 (re)가 붙어 있는지 확인하세요." }

@@ -5,5 +5,5 @@
 - result: http-403 (listing not readable by the unattended browser; NOT a fresh verification)
 - liveCheck: inconclusive-403
 - product.verifiedAt kept at last real browser verification: 2026-11-29T04:02:34Z (rule: <= 5 days)
-- product.url (own Partners link, not opened): https://link.coupang.com/a/i1eaE5LiDY
+- product.url (own Partners link, not opened): https://link.coupang.com/a/i1eaE5LiDY?subid=sportsdash
 - original evidence: ops/evidence/snowpeak-mg152-double300-heat-lid-check.md

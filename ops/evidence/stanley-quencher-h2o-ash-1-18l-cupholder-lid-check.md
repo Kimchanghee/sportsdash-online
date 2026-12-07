@@ -7,7 +7,7 @@
 - Verify tokens: 스탠리 퀜처 H2.0 플로우스테이트 텀블러 | 6792297030 - 25743675858 | 1.18L
 - Availability: In stock (장바구니 담기 / 바로구매 활성, 무료배송·무료반품)
 - Buy-now criteria (internal only): 내일 도착·무료배송, 상품평 1,000개 이상, 겨울 홈트·사무실 물병
-- Coupang Partners link: https://link.coupang.com/a/jbbm4ClHoW (channel: sportsdash; never visited)
+- Coupang Partners link: https://link.coupang.com/a/jbbm4ClHoW?subid=sportsdash (channel: sportsdash; never visited)
 - Reference image: https://www.stanley1913.com/cdn/shop/files/B2B_Web_PNG-TheQuencherH2.OFlowStateTumbler40OZ-Cream2.0-Front.png
 
 ## Sources inspected

@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/9750310824?itemId=21311891784"
   optionDetail: "해머톤실버 × 1.4L × 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/jaKicIOriS"
+  url: "https://link.coupang.com/a/jaKicIOriS?subid=sportsdash"
   landingHost: www.coupang.com
   verifiedAt: "2026-12-03T04:08:55Z"
   evidence: ops/evidence/stanley-classic-legendary-1-4l-hammertone-silver-check.md
@@ -67,7 +67,7 @@ sources:
   - title: "Stanley 1913 Classic Legendary Bottle 1.5 QT | 1.4 L 제품 안내(캐나다)"
     url: "https://ca.stanley1913.com/products/classic-legendary-bottle-1-5-qt"
   - title: "쿠팡 스탠리 클래식 레전더리 진공 보온병 해머톤실버 1.4L 옵션"
-    url: "https://link.coupang.com/a/jaKicIOriS"
+    url: "https://link.coupang.com/a/jaKicIOriS?subid=sportsdash"
 faq:
   - q: "뚜껑을 컵으로 쓰고 나면 다시 닫아 보관할 수 있나요?"
     a: "네. 제조사 안내에 컵 겸용 단열 뚜껑과 누수 방지(leakproof) 설계가 함께 표기되어 있습니다. 컵으로 쓴 뒤에는 뚜껑을 다시 돌려 닫고 안쪽 스크류 마개까지 잠겼는지 확인하세요."

@@ -14,7 +14,7 @@ product:
   sourceURL: "https://www.coupang.com/vp/products/8705688641?itemId=25281817990"
   optionDetail: "색상 혼합색상 / 1개 / 모델 기가파워스토브G오토(R) GS-100AR2 / 쿠팡 8705688641 - 25281817990"
   provider: "coupang"
-  url: "https://link.coupang.com/a/iZy81cWzBs"
+  url: "https://link.coupang.com/a/iZy81cWzBs?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-11-26T10:42:36Z"
   evidence: "ops/evidence/snowpeak-giga-power-g-auto-r-fuel-wind-check.md"

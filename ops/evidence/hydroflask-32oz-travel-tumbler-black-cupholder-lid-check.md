@@ -3,7 +3,7 @@
 {
   "observedUTC": "2026-12-05T04:12:00Z",
   "sourceURL": "https://www.coupang.com/vp/products/8202664535?itemId=28084851683&vendorItemId=95041275566",
-  "issuedURI": "https://link.coupang.com/a/jd3Zhr7FK0",
+  "issuedURI": "https://link.coupang.com/a/jd3Zhr7FK0?subid=sportsdash",
   "affiliateVisited": false,
   "question": "하이드로플라스크 32온즈 올어라운드 트래블 텀블러 블랙은 차 컵홀더와 가방에 맞고, 사기 전에 무엇을 확인해야 하나요?",
   "sources": [

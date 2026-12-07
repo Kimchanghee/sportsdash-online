@@ -12,7 +12,7 @@ product:
   name: "헬리녹스 체어원 캠핑의자"
   optionDetail: "코요테탄 / 1개"
   provider: coupang
-  url: "https://link.coupang.com/a/hZOnFrzo6u"
+  url: "https://link.coupang.com/a/hZOnFrzo6u?subid=sportsdash"
   landingHost: "www.coupang.com"
   verifiedAt: "2026-10-20T14:31:32+09:00"
   evidence: "ops/evidence/helinox-chair-one-coyote-tan-link.md"

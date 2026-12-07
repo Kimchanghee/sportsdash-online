@@ -2,7 +2,7 @@
 Observed at 2026-11-20T10:35:38Z
 
 Exact ordinary listing: https://www.coupang.com/vp/products/8522165318?itemId=22002486803&vendorItemId=89733156358
-Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iPBCRm05p6
+Exact own URI issued once in normal Partners UI, not visited: https://link.coupang.com/a/iPBCRm05p6?subid=sportsdash
 Option: 네오에어 엑스라이트 NXT/R / 옐로우 / 1개
 Native exact title/option and enabled buy button inspected in Aside. Current snapshot and link receipts: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261120-1920
 Fresh native check JSON: /Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/rebuild-202610/_mac/shop/20261120-1920/fresh-native-checks.json

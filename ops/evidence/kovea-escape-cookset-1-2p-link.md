@@ -1,6 +1,6 @@
 # Link evidence: kovea-escape-cookset-1-2p
 
-- product.url: https://link.coupang.com/a/h6d9Z4PQ0O
+- product.url: https://link.coupang.com/a/h6d9Z4PQ0O?subid=sportsdash
 - Issued: 2026-10-24T02:17:55Z (11:17:55 KST) via own Coupang Partners quicklink UI (간편 링크 만들기, 채널 기본값) from the exact source URL below, inside the already-open partners page (no extra page load). Not clicked/resolved. A product-level test link for https://www.coupang.com/vp/products/351146 (h6d6PMEc8G, 02:17:15Z) was generated first only to check restriction and is NOT used.
 - Partners restriction check: not restricted (no "제한" message; 파트너스 URL shown immediately).
 - Exact source: https://www.coupang.com/vp/products/351146?itemId=862166&vendorItemId=3000727018 (itemId/vendorItemId read from the page's own product data: itemInfo.itemId 862166, vendorItemId 3000727018, soldOut false)
