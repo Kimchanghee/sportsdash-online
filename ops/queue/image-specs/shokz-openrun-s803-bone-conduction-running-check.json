@@ -1,0 +1,36 @@
+{
+  "slug": "shokz-openrun-s803-bone-conduction-running-check",
+  "manuscript": "ops/queue/shokz-openrun-s803-bone-conduction-running-check.md",
+  "jobs": [
+    {
+      "name": "01-sh-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh1.png",
+      "width": 1280
+    },
+    {
+      "name": "02-sh-ear.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-sh-beanie.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-sh-desk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-sh-water.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-sh-band.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1920-spd/sh6.png",
+      "width": 1280
+    }
+  ]
+}
