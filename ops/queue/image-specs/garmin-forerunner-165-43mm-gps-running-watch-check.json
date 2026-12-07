@@ -1,0 +1,36 @@
+{
+  "slug": "garmin-forerunner-165-43mm-gps-running-watch-check",
+  "manuscript": "ops/queue/garmin-forerunner-165-43mm-gps-running-watch-check.md",
+  "jobs": [
+    {
+      "name": "01-gr-hero.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr1.png",
+      "width": 1280
+    },
+    {
+      "name": "02-gr-wrist.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-gr-charge.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-gr-phone.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-gr-water.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-gr-band.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261207-1300-spd/gr6.png",
+      "width": 1280
+    }
+  ]
+}

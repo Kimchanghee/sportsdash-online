@@ -109,3 +109,5 @@
 | hydroflask-32oz-travel-tumbler-black-cupholder-lid-check | pick | queued | 하이드로플라스크 32온즈 텀블러, 차 컵홀더에 들어갈까? | SHOP 2026-12-05 13:00 (owner claude, takeover none); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
 
 | onyji-sd51-2l-hydration-bladder-pack-sleeve-check | pick | queued | 오니지 SD51 워터백 2L, 배낭 칸에 넣고 쓰기 괜찮을까? | SHOP 2026-12-05 19:20 (owner claude, takeover none); six inspected chatgpt-web photos; buy-now; coupangChannel sportsdash; publication pending |
+
+| garmin-forerunner-165-43mm-gps-running-watch-check | pick | queued | 가민 포러너 165, 입문 러닝워치로 충분할까? 구매 전 확인 | SHOP 2026-12-07 13:00 (owner claude, takeover claude_from_gemini); six photos; considered tier; coupangChannel sportsdash; publication pending |
