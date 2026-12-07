@@ -24,6 +24,8 @@
     "preparedAt": "2026-12-07T10:31:52.548Z",
     "verifiedAt": "2026-12-07T10:31:51Z",
     "creatorSessionId": "claude-cli:20261207-1920-sportsdash",
-    "slot": "20261207-1920-shop"
+    "slot": "20261207-1920-shop",
+    "dryRunPassedAt": "2026-12-07T10:37:46Z",
+    "productTier": "considered"
   }
 ]
