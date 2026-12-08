@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "thermos-jnl504-500ml-black-onetouch-lid-heat-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8658214728?itemId=24527433307",
+    "issuedURI": "https://link.coupang.com/a/jjty9up3Jc?subid=sportsdash",
+    "productName": "써모스 경량 휴대용 보온병 JNL-504",
+    "option": "쿨블랙 / 500ml",
+    "productTier": "core",
+    "verifyTokens": [
+      "JNL-504",
+      "500ml",
+      "8658214728 - 24527433307"
+    ],
+    "file": "ops/queue/thermos-jnl504-500ml-black-onetouch-lid-heat-check.md",
+    "manuscript": "ops/queue/thermos-jnl504-500ml-black-onetouch-lid-heat-check.md",
+    "evidence": "ops/evidence/thermos-jnl504-500ml-black-onetouch-lid-heat-check.md",
+    "images": [
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/01-th-product.webp",
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/02-th-summit.webp",
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/03-th-backpack.webp",
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/04-th-desk.webp",
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/05-th-gym.webp",
+      "ops/queue/images/thermos-jnl504-500ml-black-onetouch-lid-heat-check/06-th-camp.webp"
+    ],
+    "preparedAt": "2026-12-08T10:41:55.760Z",
+    "verifiedAt": "2026-12-08T10:22:00Z",
+    "creatorSessionId": "claude-cli:20261208-1920-sportsdash",
+    "slot": "20261208-1920-shop"
+  }
+]

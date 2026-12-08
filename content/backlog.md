@@ -115,3 +115,5 @@
 | shokz-openrun-s803-bone-conduction-running-check | pick | queued | 샥즈 오픈런, 러닝용 골전도 이어폰 구매 전 확인 | SHOP 2026-12-07 19:20 (owner claude); six photos; considered tier; coupangChannel sportsdash; publication pending |
 
 | camelbak-chute-mag-750ml-cardinal-cap-cleaning-check | pick | queued | 카멜백 슈트 맥 750ml, 마개 방식과 세척 확인 | SHOP 2026-12-08 13:00 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
+
+| thermos-jnl504-500ml-black-onetouch-lid-heat-check | pick | queued | 써모스 JNL-504 500ml, 보온 표기와 마개 확인 | SHOP 2026-12-08 19:20 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
