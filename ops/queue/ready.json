@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "camelbak-chute-mag-750ml-cardinal-cap-cleaning-check",
+    "sourceURL": "https://www.coupang.com/vp/products/102327762?itemId=311639595",
+    "issuedURI": "https://link.coupang.com/a/ji2CDTZkvQ?subid=sportsdash",
+    "productName": "카멜백 슈트 맥 스포츠 물통",
+    "option": "Cardinal / 750ml",
+    "productTier": "core",
+    "verifyTokens": [
+      "슈트 맥",
+      "750ml",
+      "102327762 - 311639595"
+    ],
+    "file": "ops/queue/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check.md",
+    "manuscript": "ops/queue/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check.md",
+    "evidence": "ops/evidence/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check.md",
+    "images": [
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/01-cm-hero.webp",
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/02-cm-backpack.webp",
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/03-cm-gym.webp",
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/04-cm-desk.webp",
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/05-cm-sink.webp",
+      "ops/queue/images/camelbak-chute-mag-750ml-cardinal-cap-cleaning-check/06-cm-handle.webp"
+    ],
+    "preparedAt": "2026-12-08T04:14:03.907Z",
+    "verifiedAt": "2026-12-08T04:04:00Z",
+    "creatorSessionId": "claude-cli:20261208-1300-sportsdash",
+    "slot": "20261208-1300-shop"
+  }
+]

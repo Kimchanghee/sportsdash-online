@@ -113,3 +113,5 @@
 | garmin-forerunner-165-43mm-gps-running-watch-check | pick | queued | 가민 포러너 165, 입문 러닝워치로 충분할까? 구매 전 확인 | SHOP 2026-12-07 13:00 (owner claude, takeover claude_from_gemini); six photos; considered tier; coupangChannel sportsdash; publication pending |
 
 | shokz-openrun-s803-bone-conduction-running-check | pick | queued | 샥즈 오픈런, 러닝용 골전도 이어폰 구매 전 확인 | SHOP 2026-12-07 19:20 (owner claude); six photos; considered tier; coupangChannel sportsdash; publication pending |
+
+| camelbak-chute-mag-750ml-cardinal-cap-cleaning-check | pick | queued | 카멜백 슈트 맥 750ml, 마개 방식과 세척 확인 | SHOP 2026-12-08 13:00 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
