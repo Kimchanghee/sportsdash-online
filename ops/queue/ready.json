@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check",
+    "sourceURL": "https://www.coupang.com/vp/products/2475419?itemId=11408455",
+    "issuedURI": "https://link.coupang.com/a/jk8DYq29F6?subid=sportsdash",
+    "productName": "잠스트 리스트 밴드 손목보호대",
+    "option": "L(17~21cm) / 블랙 / 1개",
+    "productTier": "buy-now",
+    "coupangChannel": "sportsdash",
+    "verifyTokens": [
+      "리스트 밴드",
+      "2475419 - 11408455"
+    ],
+    "file": "ops/queue/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check.md",
+    "manuscript": "ops/queue/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check.md",
+    "evidence": "ops/evidence/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check.md",
+    "images": [
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/01-wrist-box.webp",
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/02-wrist-court.webp",
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/03-wrist-desk.webp",
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/04-wrist-measure.webp",
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/05-wrist-flat.webp",
+      "ops/queue/images/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check/06-wrist-fasten.webp"
+    ],
+    "preparedAt": "2026-12-09T10:36:20.963Z",
+    "verifiedAt": "2026-12-09T10:36:20Z",
+    "creatorSessionId": "claude-cli:20261209-1920",
+    "slot": "20261209-1920-shop"
+  }
+]

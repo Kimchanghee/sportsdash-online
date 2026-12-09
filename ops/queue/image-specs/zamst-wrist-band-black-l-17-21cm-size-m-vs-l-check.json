@@ -1,0 +1,36 @@
+{
+  "slug": "zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check",
+  "manuscript": "ops/queue/zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check.md",
+  "jobs": [
+    {
+      "name": "01-wrist-box.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k1.png",
+      "width": 1280
+    },
+    {
+      "name": "02-wrist-court.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-wrist-desk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-wrist-measure.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-wrist-flat.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-wrist-fasten.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261209-1920-spd/k6.png",
+      "width": 1280
+    }
+  ]
+}
