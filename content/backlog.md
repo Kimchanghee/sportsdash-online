@@ -117,3 +117,5 @@
 | camelbak-chute-mag-750ml-cardinal-cap-cleaning-check | pick | queued | 카멜백 슈트 맥 750ml, 마개 방식과 세척 확인 | SHOP 2026-12-08 13:00 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
 
 | thermos-jnl504-500ml-black-onetouch-lid-heat-check | pick | queued | 써모스 JNL-504 500ml, 보온 표기와 마개 확인 | SHOP 2026-12-08 19:20 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
+
+| zamst-jk-band-black-m-below-knee-size-measure-check | pick | queued | 잠스트 JK밴드, 사이즈는 어디를 재야 할까? | SHOP 2026-12-09 13:00 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
