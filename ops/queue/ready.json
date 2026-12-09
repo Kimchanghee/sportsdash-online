@@ -25,6 +25,7 @@
     "preparedAt": "2026-12-09T04:13:45.451Z",
     "verifiedAt": "2026-12-09T04:13:45Z",
     "creatorSessionId": "claude-cli:20261209-1300",
-    "slot": "20261209-1300-shop"
+    "slot": "20261209-1300-shop",
+    "dryRunPassedAt": "2026-12-09T04:14:27Z"
   }
 ]
