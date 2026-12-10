@@ -121,3 +121,5 @@
 | zamst-jk-band-black-m-below-knee-size-measure-check | pick | queued | 잠스트 JK밴드, 사이즈는 어디를 재야 할까? | SHOP 2026-12-09 13:00 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
 
 | zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check | pick | queued | 잠스트 리스트밴드, M과 L 중 무엇이 맞을까? | SHOP 2026-12-09 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+
+| zamst-fa1-ankle-supporter-black-l-size-shoe-fit-check | pick | queued | 잠스트 FA-1 발목보호대, 신발 안에 신을 수 있을까? | SHOP 2026-12-10 13:00 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
