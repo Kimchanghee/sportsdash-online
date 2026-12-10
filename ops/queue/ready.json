@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "molten-bg3800-size7-synthetic-leather-model-number-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8522196782?itemId=2869601847&vendorItemId=92208697732",
+    "issuedURI": "https://link.coupang.com/a/jmOMWbj2KO?subid=sportsdash",
+    "productName": "몰텐 BG3800 농구공 7호",
+    "option": "BG3800 / 7호 / 1개",
+    "productTier": "core",
+    "coupangChannel": "sportsdash",
+    "verifyTokens": [
+      "BG3800",
+      "8522196782 - 2869601847"
+    ],
+    "file": "ops/queue/molten-bg3800-size7-synthetic-leather-model-number-check.md",
+    "manuscript": "ops/queue/molten-bg3800-size7-synthetic-leather-model-number-check.md",
+    "evidence": "ops/evidence/molten-bg3800-size7-synthetic-leather-model-number-check.md",
+    "images": [
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/01-bg3800-ball.webp",
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/02-bg3800-gym.webp",
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/03-bg3800-outdoor.webp",
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/04-bg3800-measure.webp",
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/05-bg3800-pump.webp",
+      "ops/queue/images/molten-bg3800-size7-synthetic-leather-model-number-check/06-bg3800-care.webp"
+    ],
+    "preparedAt": "2026-12-10T10:48:23.564Z",
+    "verifiedAt": "2026-12-10T10:48:23Z",
+    "creatorSessionId": "claude-cli:20261210-1920",
+    "slot": "20261210-1920-shop"
+  }
+]

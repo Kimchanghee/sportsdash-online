@@ -1,0 +1,36 @@
+{
+  "slug": "molten-bg3800-size7-synthetic-leather-model-number-check",
+  "manuscript": "ops/queue/molten-bg3800-size7-synthetic-leather-model-number-check.md",
+  "jobs": [
+    {
+      "name": "01-bg3800-ball.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k1.jpg",
+      "width": 1280
+    },
+    {
+      "name": "02-bg3800-gym.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-bg3800-outdoor.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-bg3800-measure.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-bg3800-pump.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-bg3800-care.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261210-1920-spd/k6.png",
+      "width": 1280
+    }
+  ]
+}

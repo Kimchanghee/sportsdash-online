@@ -123,3 +123,5 @@
 | zamst-wrist-band-black-l-17-21cm-size-m-vs-l-check | pick | queued | 잠스트 리스트밴드, M과 L 중 무엇이 맞을까? | SHOP 2026-12-09 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
 
 | zamst-fa1-ankle-supporter-black-l-size-shoe-fit-check | pick | queued | 잠스트 FA-1 발목보호대, 신발 안에 신을 수 있을까? | SHOP 2026-12-10 13:00 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+
+| molten-bg3800-size7-synthetic-leather-model-number-check | pick | queued | 몰텐 BG3800 7호 농구공, 천연가죽일까? | SHOP 2026-12-10 19:20 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
