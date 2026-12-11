@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "blenderbottle-classic-v2-600ml-nightshade-size-washing-check",
+    "sourceURL": "https://www.coupang.com/vp/products/5221893516?itemId=22423040119&vendorItemId=89467769360",
+    "issuedURI": "https://link.coupang.com/a/jn1faTUQrA?subid=sportsdash",
+    "productName": "블랜더보틀 클래식 V2 쉐이커 600ml 나이트쉐이드",
+    "option": "나이트쉐이드 / 600ml / 1개",
+    "productTier": "buy-now",
+    "coupangChannel": "sportsdash",
+    "verifyTokens": [
+      "클래식 V2",
+      "5221893516 - 22423040119"
+    ],
+    "file": "ops/queue/blenderbottle-classic-v2-600ml-nightshade-size-washing-check.md",
+    "manuscript": "ops/queue/blenderbottle-classic-v2-600ml-nightshade-size-washing-check.md",
+    "evidence": "ops/evidence/blenderbottle-classic-v2-600ml-nightshade-size-washing-check.md",
+    "images": [
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/01-classic-v2-bottle.webp",
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/02-classic-v2-bench.webp",
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/03-classic-v2-whisk.webp",
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/04-classic-v2-shake.webp",
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/05-classic-v2-dishwasher.webp",
+      "ops/queue/images/blenderbottle-classic-v2-600ml-nightshade-size-washing-check/06-classic-v2-gym-bag.webp"
+    ],
+    "preparedAt": "2026-12-11T04:11:23.069Z",
+    "verifiedAt": "2026-12-11T04:11:22Z",
+    "creatorSessionId": "claude-cli:20261211-1300",
+    "slot": "20261211-1300-shop"
+  }
+]

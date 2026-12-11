@@ -1,0 +1,36 @@
+{
+  "slug": "blenderbottle-classic-v2-600ml-nightshade-size-washing-check",
+  "manuscript": "ops/queue/blenderbottle-classic-v2-600ml-nightshade-size-washing-check.md",
+  "jobs": [
+    {
+      "name": "01-classic-v2-bottle.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/ref/ref.jpg",
+      "width": 1280
+    },
+    {
+      "name": "02-classic-v2-bench.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/k2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-classic-v2-whisk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/k3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-classic-v2-shake.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/k4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-classic-v2-dishwasher.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/k5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-classic-v2-gym-bag.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1300-spd/k6.png",
+      "width": 1280
+    }
+  ]
+}
