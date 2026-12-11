@@ -1,0 +1,36 @@
+{
+  "slug": "nalgene-sustain-wide-mouth-500ml-aubergine-size-check",
+  "manuscript": "ops/queue/nalgene-sustain-wide-mouth-500ml-aubergine-size-check.md",
+  "jobs": [
+    {
+      "name": "01-nalgene-500-bottle.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/ref.jpg",
+      "width": 1280
+    },
+    {
+      "name": "02-nalgene-500-bench.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/k2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-nalgene-500-ice.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/k3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-nalgene-500-backpack.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/k4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-nalgene-500-dishwasher.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/k5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-nalgene-500-loop.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261211-1920-spd/nalgene/k6.png",
+      "width": 1280
+    }
+  ]
+}

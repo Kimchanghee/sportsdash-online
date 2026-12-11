@@ -127,3 +127,7 @@
 | molten-bg3800-size7-synthetic-leather-model-number-check | pick | queued | 몰텐 BG3800 7호 농구공, 천연가죽일까? | SHOP 2026-12-10 19:20 (owner claude); six photos; core tier; coupangChannel sportsdash; publication pending |
 
 | blenderbottle-classic-v2-600ml-nightshade-size-washing-check | pick | queued | 블렌더보틀 600ml, 828ml 말고 이걸 고를까? | SHOP 2026-12-11 13:00 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+
+| yonex-mavis-350-yellow-blue-cap-speed-check | pick | queued | 마비스 350 셔틀콕, 파랑 캡은 언제 쓰나요? | SHOP 2026-12-11 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+
+| nalgene-sustain-wide-mouth-500ml-aubergine-size-check | pick | queued | 날진 500ml 와이드마우스, 1L 대신 괜찮을까? | SHOP 2026-12-11 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
