@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "stanley-classic-legendary-camp-mug-354ml-black-lid-check",
+    "sourceURL": "https://www.coupang.com/vp/products/1825941944?itemId=25249017905",
+    "issuedURI": "https://link.coupang.com/a/jp7tdWJomy?subid=sportsdash",
+    "productName": "스탠리 클래식 진공 캠프 머그 블랙 354ml",
+    "option": "블랙 × 354ml × 1개",
+    "productTier": "buy-now",
+    "coupangChannel": "sportsdash",
+    "verifyTokens": [
+      "캠프 머그",
+      "1825941944 - 25249017905"
+    ],
+    "file": "ops/queue/stanley-classic-legendary-camp-mug-354ml-black-lid-check.md",
+    "manuscript": "ops/queue/stanley-classic-legendary-camp-mug-354ml-black-lid-check.md",
+    "evidence": "ops/evidence/stanley-classic-legendary-camp-mug-354ml-black-lid-check.md",
+    "images": [
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/01-stanley-camp-mug-black.webp",
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/02-stanley-camp-mug-morning.webp",
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/03-stanley-camp-mug-window.webp",
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/04-stanley-camp-mug-dishwasher.webp",
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/05-stanley-camp-mug-car.webp",
+      "ops/queue/images/stanley-classic-legendary-camp-mug-354ml-black-lid-check/06-stanley-camp-mug-dusk.webp"
+    ],
+    "preparedAt": "2026-12-12T10:33:39.551Z",
+    "verifiedAt": "2026-12-12T10:33:39Z",
+    "creatorSessionId": "claude-cli:20261212-1920",
+    "slot": "20261212-1920-shop"
+  }
+]
