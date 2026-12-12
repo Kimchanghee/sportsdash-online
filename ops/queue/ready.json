@@ -1,34 +1,5 @@
 [
   {
-    "slug": "nalgene-sustain-wide-mouth-500ml-aubergine-size-check",
-    "sourceURL": "https://www.coupang.com/vp/products/1326129514?itemId=20554951088",
-    "issuedURI": "https://link.coupang.com/a/josYwR2yGJ?subid=sportsdash",
-    "productName": "날진 서스테인 와이드 마우스 보틀 500ml 어버진",
-    "option": "어버진 × 500ml × 1개",
-    "productTier": "buy-now",
-    "coupangChannel": "sportsdash",
-    "verifyTokens": [
-      "서스테인",
-      "1326129514 - 20554951088"
-    ],
-    "file": "ops/queue/nalgene-sustain-wide-mouth-500ml-aubergine-size-check.md",
-    "manuscript": "ops/queue/nalgene-sustain-wide-mouth-500ml-aubergine-size-check.md",
-    "evidence": "ops/evidence/nalgene-sustain-wide-mouth-500ml-aubergine-size-check.md",
-    "images": [
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/01-nalgene-500-bottle.webp",
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/02-nalgene-500-bench.webp",
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/03-nalgene-500-ice.webp",
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/04-nalgene-500-backpack.webp",
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/05-nalgene-500-dishwasher.webp",
-      "ops/queue/images/nalgene-sustain-wide-mouth-500ml-aubergine-size-check/06-nalgene-500-loop.webp"
-    ],
-    "preparedAt": "2026-12-11T10:40:46.540Z",
-    "verifiedAt": "2026-12-11T10:40:46Z",
-    "creatorSessionId": "claude-cli:20261211-1920",
-    "slot": "20261211-1920-shop",
-    "dryRunPassedAt": "2026-12-11T10:44:16.526Z"
-  },
-  {
     "slug": "yonex-mavis-350-yellow-blue-cap-speed-check",
     "sourceURL": "https://www.coupang.com/vp/products/50455492?itemId=19095567832",
     "issuedURI": "https://link.coupang.com/a/josWUeLQPs?subid=sportsdash",
