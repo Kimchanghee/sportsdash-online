@@ -20,7 +20,7 @@ product:
   evidence: "ops/evidence/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check.md"
 images:
   - src: "/images/posts/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/01-stanley-iceflow-20oz-frost-white.webp"
-    alt: "프로스트화이트 스탠리 아이스플로우 플립 스트로 텀블러 20oz, 흰 뚜껑과 접이식 손잡이"
+    alt: "프로스트화이트 스탠리 아이스플로우 플립 스트로 텀블러 20oz, 흰 뚜껑과 손잡이"
     role: "cover"
     rights: "provider-api"
     credit: "쿠팡 상품 상세 이미지"
@@ -88,6 +88,8 @@ faq:
 
 높이가 약 20cm라 낮은 컵홀더나 가방 옆 주머니에 세워 넣으면 윗부분이 튀어나올 수 있습니다. 쓰려는 자리의 깊이를 먼저 재 보세요.
 
+표의 무게는 빈 텀블러 기준입니다. 물 591ml는 약 0.59kg이라 가득 채우면 합쳐서 1kg을 조금 넘습니다. 한 손으로 오래 들고 다닐 사람이라면 이 무게를 기준으로 생각하세요. 손잡이는 제조사가 휴대용으로 소개하는 부분이라, 가방 고리에 걸거나 손에 쥐는 용도로 쓰기 좋습니다.
+
 ![헬스장 벤치 위 수건과 러닝화 옆에 놓인 흰색 텀블러](/images/posts/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/02-stanley-iceflow-gym-bench.webp)
 
 ## 컵홀더에 들어가나요?
@@ -106,11 +108,13 @@ faq:
 
 스탠리는 내장 빨대를 위로 올려 마시고 눌러 닫으면 새지 않게 들고 다닐 수 있다고 설명합니다. 뚜껑은 몸통에서 떼어 빨대 둘레와 여닫는 부분의 틈을 따로 닦아 주면 음료 찌꺼기가 남는 것을 줄일 수 있습니다. 제품 안내에는 식기세척기 사용 가능으로 표기돼 있습니다.
 
+빨대 구멍과 여닫는 틈은 음료가 마르면서 얼룩이 남기 쉬운 자리입니다. 단 음료를 담았다면 그날 안에 물로 헹구고, 우유나 스무디처럼 끈적한 음료는 더 자주 따로 닦아 주세요. 제품 안내에 청소 도구 종류는 나와 있지 않으니 가는 솔은 따로 준비하는 편이 편합니다.
+
 ![열린 식기세척기 윗칸에 뚜껑을 벗겨 놓은 흰색 텀블러와 뚜껑](/images/posts/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/04-stanley-iceflow-dishwasher.webp)
 
 ## 누구에게 맞고 누구는 다른 걸 봐야 하나요?
 
-운동 가방이나 책상, 차에서 찬 물이나 얼음 음료를 마시는 사람에게 맞습니다. 이 제품 안내에서는 뜨거운 음료 용도를 확인하지 못했으니, 따뜻한 음료를 오래 담으려면 [스탠리 클래식 1.4L 보온병 정리](/picks/stanley-classic-legendary-1-4l-hammertone-silver-check/)나 [써모스 500ml 보온병](/picks/thermos-jnl504-500ml-black-onetouch-lid-heat-check/)처럼 보온 안내가 있는 제품을 보세요. 더 큰 용량의 컵홀더 호환이 궁금하다면 [스탠리 퀜처 1.18L 컵홀더·뚜껑 정리](/picks/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/)도 비교할 만합니다.
+운동 가방이나 책상, 차에서 찬 물이나 얼음 음료를 마시는 사람에게 맞습니다. 하루에 물을 1L 이상 마셔야 하는 사람이라면 한 번 채워서는 모자라니 30oz가 더 맞습니다. 이 제품 안내에서는 뜨거운 음료 용도를 확인하지 못했으니, 따뜻한 음료를 오래 담으려면 [스탠리 클래식 1.4L 보온병 정리](/picks/stanley-classic-legendary-1-4l-hammertone-silver-check/)나 [써모스 500ml 보온병](/picks/thermos-jnl504-500ml-black-onetouch-lid-heat-check/)처럼 보온 안내가 있는 제품을 보세요. 더 큰 용량의 컵홀더 호환이 궁금하다면 [스탠리 퀜처 1.18L 컵홀더·뚜껑 정리](/picks/stanley-quencher-h2o-ash-1-18l-cupholder-lid-check/)도 비교할 만합니다.
 
 ![사무실 책상 노트북 옆에 놓인 빨대를 올린 흰색 텀블러](/images/posts/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/05-stanley-iceflow-office-desk.webp)
 
