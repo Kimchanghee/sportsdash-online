@@ -5,6 +5,7 @@ import { site } from '../site.config';
 export const infoPages = [
   { path: '/about/', lastmod: '2026-10-15' },
   { path: '/methodology/', lastmod: '2026-10-15' },
+  { path: '/how-we-test/', lastmod: '2026-12-13' },
   { path: '/contact/', lastmod: '2026-10-15' },
   { path: '/privacy/', lastmod: '2026-10-15' },
   { path: '/terms/', lastmod: '2026-10-15' },

@@ -3,6 +3,9 @@ import { heroSrcset, HERO_SIZES } from '../../../scripts/lib/thumbs.mjs';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProductCard from '../../components/ProductCard.astro';
+import BudgetTable from '../../components/BudgetTable.astro';
+import ConsumablesTable from '../../components/ConsumablesTable.astro';
+import StickyCta from '../../components/StickyCta.astro';
 import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, productLd, faqLd, ymd, koDate, isPhoto, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
 import { sourceLinkAttrs, isDirectProviderUrl, sourceProductId } from '../../lib/source-link';
@@ -49,8 +52,11 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
         <p class="answer" data-gate="answer">{d.answer}</p>
       </div>
       <ProductCard product={d.product} variant="inline" thumb={thumb} />
+      <BudgetTable category={d.category} compact />
       <div class="after-hero">
         <div class="prose" data-gate="body"><Content /></div>
+        <p class="midcta"><a class="btn" href={d.product.url} rel="sponsored nofollow noopener" target="_blank" data-product-link="mid">가격·재고 확인하기</a></p>
+        <ConsumablesTable category={d.category} />
         {d.faq.length > 0 && (
           <section class="faq" data-gate="faq" aria-labelledby="faq-h">
             <h2 id="faq-h">자주 묻는 질문</h2>
@@ -65,7 +71,7 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
         <section class="sources" data-gate="sources">
           <h2>출처</h2>
           <ul>{d.sources.map((s) => <li>{isDirectProviderUrl(s.url) ? <>{s.title} (상품번호 {sourceProductId(s.url)})</> : <a href={s.url} {...sourceLinkAttrs(s.url)}>{s.title}</a>}</li>)}</ul>
-          <p>링크 확인 {koDate(d.product.verifiedAt)} · 마지막 수정 <time datetime={d.updated}>{koDate(d.updated)}</time></p>
+          <p>링크 확인 {koDate(d.product.verifiedAt)} · 마지막 수정 <time datetime={d.updated}>{koDate(d.updated)}</time> · <a href="/how-we-test/">검증 기준</a></p>
         </section>
         <nav class="related" aria-labelledby="rel-h">
           <h2 id="rel-h">고르기 전에 볼 체크리스트</h2>
@@ -78,4 +84,5 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
       </aside>
     </article>
   </div>
+  <StickyCta product={d.product} />
 </Base>

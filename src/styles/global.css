@@ -282,3 +282,23 @@ h1, h2, h3 { font-weight: 700; }
 .coupang-note{margin:0 0 14px;font-size:.82rem;line-height:1.55;color:#5b6357}
 .coupang-widget{min-height:140px;display:flex;align-items:center;justify-content:center}
 .coupang-widget:empty::after{content:"";display:block;width:100%;height:140px;border-radius:10px;background:linear-gradient(90deg,rgba(0,0,0,.04),rgba(0,0,0,.07),rgba(0,0,0,.04))}
+
+/* 2026-12-13: 예산 3단 표·소모품 표·sticky CTA(모바일 1개) */
+.budget,.consumables{margin:1.6rem 0;border:1px solid var(--line,#e2e6e3);border-radius:14px;padding:1rem}
+.budget h2,.consumables h2{margin:0 0 .4rem;font-size:1.05rem}
+.budget__note{margin:0 0 .8rem;font-size:.82rem;color:var(--muted,#5b6661);line-height:1.5}
+.budget__wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.budget__table{width:100%;border-collapse:collapse;font-size:.9rem}
+.budget__table th,.budget__table td{border:1px solid var(--line,#e2e6e3);padding:.45rem .5rem;text-align:left;vertical-align:top}
+.budget__table thead th{background:#f4f7f5;font-weight:700}
+.budget__table thead th span{display:block;font-weight:400;font-size:.75rem;color:var(--muted,#5b6661);margin-top:.15rem}
+.budget__table .budget__cat th{background:#eef3ef;font-size:.85rem}
+.budget__more{margin:.7rem 0 0;font-size:.85rem}
+.midcta{margin:1.2rem 0 1.6rem}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:#fff;border-top:1px solid var(--line,#e2e6e3);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+.sticky-cta[hidden]{display:none!important}
+.sticky-cta__in{display:flex;align-items:center;gap:.6rem;padding:.55rem .8rem calc(.55rem + env(safe-area-inset-bottom))}
+.sticky-cta__name{flex:1;margin:0;font-size:.8rem;line-height:1.25}
+.sticky-cta__btn{flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 .9rem;border-radius:8px;background:var(--accent,#1f7a4d);color:#fff;font-weight:700;font-size:.88rem;text-decoration:none}
+.sticky-cta__close{width:44px;height:44px;border:1px solid var(--line,#e2e6e3);border-radius:8px;background:transparent;font-size:1.2rem;line-height:1;cursor:pointer}
+@media (max-width:860px){.sticky-cta:not([hidden]){display:block}body{padding-bottom:72px}}

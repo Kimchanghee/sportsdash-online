@@ -29,3 +29,13 @@ Build order: sportsdash first, then reuse pipeline for whereonott, mangadrop.
 - Ads default false; only PUBLIC_ADS_ENABLED=true enables script. Verification meta and ads.txt preserved. Privacy no longer claims a functioning CMP; current analytics activation and local storage behavior described.
 - Existing provider type error fixed by indexing typed provider keys. Final direct-node Astro check passed: 39 files, 0 errors, 0 warnings, 2 hints.
 - Positive isolated fixture dry-run remains BLOCKED: source gate passed but runtime restart interrupted build before receipt. Stage cleaned; no fixture entered production source/dist. No deploy, ping or account actions.
+
+## 2026-12-13 affiliate conversion plan (sportsdash, no new posts)
+Applied the approved plan (budget-first structure, no new publishing until February):
+- `src/data/budget-plan.json`: 30/50/100만원 three-tier budget rows for all four categories (planned totals, never product prices) plus consumable replacement cycles (mat, grips, shoes, socks, gas, battery, boot soles, pole caps) with the signal that says "replace now".
+- `BudgetTable.astro` + `ConsumablesTable.astro`: rendered on `/picks/` (all categories) and on every pick page (that post's category).
+- `StickyCta.astro`: one dismissible mobile sticky bar per pick page; three in-article CTAs with distinct wording (inline / mid "가격·재고 확인하기" / end), side card and sticky excluded from that count.
+- `/how-we-test/` page added to `infoPages`/sitemap and linked from the footer, sources block and `/picks/`.
+- Gate: every pick must render the budget table, consumables table, `/how-we-test/` link, exactly three body CTAs with distinct labels, and exactly one closeable sticky bar. `gate: 156/156 checks passed`, build 86 pages.
+- Tests: `tests/format.test.mjs` (3) covers the tier data, the no-price rule and the rendered pick structure. `node --test` 17/20 here: the three `dryrun-stage` isolation cases (and three publish cases) fail because `pwsh` is not installed in this environment — pre-existing, unrelated to this change.
+- New posts stay at 0 until February (stage 1 = refresh only); the refresh queue is the 64 existing picks, top 10 first.

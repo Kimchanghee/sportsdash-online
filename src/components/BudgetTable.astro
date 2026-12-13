@@ -1,0 +1,32 @@
+---
+// 2026-12-13 제휴 전환계획: 예산 3단 표(30/50/100만). 카테고리 글과 /picks/ 에 같은 표를 쓴다.
+// 금액은 조합 예산이고 개별 상품 가격이 아니다. 가격 숫자는 표에 쓰지 않는다.
+import plan from '../data/budget-plan.json';
+interface Props { category?: string; compact?: boolean }
+const { category, compact = false } = Astro.props;
+const cats = plan.categories as Record<string, any>;
+const keys = category && cats[category] ? [category] : Object.keys(cats);
+const tiers = plan.tiers as { key: string; label: string; summary: string }[];
+---
+<section class="budget" data-budget-table aria-labelledby="budget-h">
+  <h2 id="budget-h">예산 3단 표 — 30만 / 50만 / 100만</h2>
+  <p class="budget__note">{plan.note}</p>
+  <div class="budget__wrap">
+    <table class="budget__table">
+      <thead>
+        <tr><th scope="col">항목</th>{tiers.map((t) => <th scope="col">{t.label}<span>{t.summary}</span></th>)}</tr>
+      </thead>
+      <tbody>
+        {keys.map((k) => (
+          <tr class="budget__cat"><th scope="row" colspan="4">{cats[k].name}</th></tr>
+        ))}
+        {keys.map((k) => (
+          (cats[k].rows as any[]).map((r) => (
+            <tr><th scope="row">{r.item}</th><td>{r.t30}</td><td>{r.t50}</td><td>{r.t100}</td></tr>
+          ))
+        ))}
+      </tbody>
+    </table>
+  </div>
+  {compact && <p class="budget__more"><a href="/how-we-test/">검증 기준과 한계 보기</a> · <a href="/methodology/">상품 선정 방법</a></p>}
+</section>

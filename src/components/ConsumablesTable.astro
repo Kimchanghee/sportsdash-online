@@ -1,0 +1,27 @@
+---
+// 2026-12-13: 소모품 교체주기 표. 제조사·업계 통용 범위이며 사용량에 따라 달라진다.
+import plan from '../data/budget-plan.json';
+interface Props { category?: string }
+const { category } = Astro.props;
+const cats = plan.categories as Record<string, any>;
+const keys = category && cats[category] ? [category] : Object.keys(cats);
+---
+<section class="consumables" data-consumables aria-labelledby="cons-h">
+  <h2 id="cons-h">소모품 교체주기</h2>
+  <p class="budget__note">{plan.note2}</p>
+  <div class="budget__wrap">
+    <table class="budget__table">
+      <thead><tr><th scope="col">부품</th><th scope="col">교체 주기</th><th scope="col">교체 신호</th></tr></thead>
+      <tbody>
+        {keys.map((k) => (
+          <>
+            <tr class="budget__cat"><th scope="row" colspan="3">{cats[k].name}</th></tr>
+            {(cats[k].consumables as any[]).map((c) => (
+              <tr><th scope="row">{c.part}</th><td>{c.cycle}</td><td>{c.sign}</td></tr>
+            ))}
+          </>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>

@@ -304,7 +304,7 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
       const disc = providers[p.provider]?.disclosure;
       const discText = stripTags((article.match(/data-gate="disclosure"[^>]*>([\s\S]*?)<\/p>/) ?? [])[1] ?? '');
       if (!entry.fm.disclosure && disc && !discText.includes(disc)) e('provider disclosure text missing/changed');
-      const prodLinks = [...main.matchAll(/<a\s[^>]*data-product-link="([^"]*)"[^>]*>/g)].map((m) => ({ slot: m[1], tag: m[0] }));
+      const prodLinks = [...main.matchAll(/<a\s[^>]*data-product-link="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => ({ slot: m[1], tag: m[0].split('>')[0] + '>', inner: m[2] }));
       const slots = prodLinks.map((l) => l.slot);
       for (const need of ['side', 'inline', 'end']) if (!slots.includes(need)) e(`product link slot "${need}" missing`);
       if (slots.filter((s) => s === 'intext').length > 1) e('more than one in-text product link');
@@ -320,6 +320,23 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
       }
       const coverImg = (entry.fm.images ?? []).find((i) => i.role === 'cover');
       if (coverImg && !main.includes(`src="${coverImg.src}"`)) e('cover image not rendered');
+      // 2026-12-13 제휴 전환계획: 예산 3단 표·소모품 주기·서로 다른 3 CTA·sticky 1개·/how-we-test
+      if (!/data-budget-table/.test(main)) e('budget 3-tier table missing');
+      if (!/data-consumables/.test(main)) e('consumables table missing');
+      if (!/href="\/how-we-test\/"/.test(main)) e('/how-we-test link missing');
+      const ctaSlots = ['inline', 'mid', 'end'];
+      const ctaLinks = prodLinks.filter((l) => ctaSlots.includes(l.slot));
+      if (ctaLinks.length !== 3) e(`expected 3 body CTA links, found ${ctaLinks.length}`);
+      else {
+        const labels = ctaLinks.map((l) => stripTags(l.inner ?? '').trim());
+        if (new Set(labels).size !== 3) e(`CTA labels not distinct: ${labels.join(' | ')}`);
+      }
+      const sticky = [...main.matchAll(/data-sticky-cta/g)].length;
+      if (sticky !== 1) e(`expected one sticky CTA bar, found ${sticky}`);
+      else {
+        const bar = (main.match(/<(\w+)[^>]*data-sticky-cta[^>]*>[\s\S]*?<\/\1>/) ?? [])[0] ?? '';
+        if (!/data-close/.test(bar)) e('sticky CTA bar has no close control');
+      }
     }
   }
   return { page: pathName, errors, warnings };

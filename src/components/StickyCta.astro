@@ -1,0 +1,24 @@
+---
+// 2026-12-13: 모바일 sticky 하단 CTA 1개(닫기 가능). 한 페이지에 하나만.
+import { providerInfo } from '../site.config';
+interface Props { product: { name: string; provider: string; url: string } }
+const { product } = Astro.props;
+const p = providerInfo(product.provider as any);
+---
+<div class="sticky-cta" data-sticky-cta id="sticky-cta" hidden>
+  <div class="sticky-cta__in">
+    <p class="sticky-cta__name">{product.name}</p>
+    <a class="sticky-cta__btn" href={product.url} rel="sponsored nofollow noopener" target="_blank" data-product-link="sticky">{p.name}에서 가격 확인</a>
+    <button type="button" class="sticky-cta__close" data-close aria-label="닫기">×</button>
+  </div>
+</div>
+<script>
+  const bar = document.getElementById('sticky-cta');
+  if (bar) {
+    try { bar.hidden = sessionStorage.getItem('sdSticky') === '0'; } catch { bar.hidden = false; }
+    bar.querySelector('[data-close]')?.addEventListener('click', () => {
+      bar.hidden = true;
+      try { sessionStorage.setItem('sdSticky', '0'); } catch {}
+    });
+  }
+</script>
