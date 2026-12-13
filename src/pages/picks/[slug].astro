@@ -3,7 +3,7 @@ import { heroSrcset, HERO_SIZES } from '../../../scripts/lib/thumbs.mjs';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, faqLd, ymd, koDate, isPhoto, disclosureFor, type Post } from '../../lib/content';
+import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, productLd, faqLd, ymd, koDate, isPhoto, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
 import { sourceLinkAttrs, isDirectProviderUrl, sourceProductId } from '../../lib/source-link';
 
@@ -23,7 +23,7 @@ const thumb = coverIsPhoto ? cover.src : d.images.find((i) => isPhoto(i.src))?.s
 const og = `/og/picks/${d.slug}.png`;
 const guides = (await allGuides()).filter((g) => g.data.category === d.category).slice(0, 3);
 const prov = providerInfo(d.product.provider);
-const ld = [articleLd('post', post, path, og), faqLd(d.faq)].filter(Boolean) as Record<string, unknown>[];
+const ld = [articleLd('post', post, path, og), productLd(post, path, og), faqLd(d.faq)].filter(Boolean) as Record<string, unknown>[];
 const crumbs = [ { name: '홈', href: '/' }, { name: cat.name, href: `/category/${cat.slug}/` }, { name: d.title, href: path, short: d.primaryKeyword } ];
 const edited = ymd(d.updated) !== ymd(d.published);
 const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg>';
