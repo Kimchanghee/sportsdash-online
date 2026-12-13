@@ -277,8 +277,9 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   const internal = [...main.matchAll(/<a\s[^>]*href="(\/[^"]*)"/g)].length;
   if (internal < RULES.minInternalLinksPage) e(`internal links in <main> ${internal} < ${RULES.minInternalLinksPage}`);
   if (!sitemapLocs.has(expected)) e('not in sitemap');
-  if (/class="ad-slot"/.test(html)) e('ad slot rendered');
-  if (/adsbygoogle\.js/.test(html)) e('AdSense loader present');
+  // 광고단위·로더는 adsenseClient 가 설정된 경우에만 허용한다(위 토글 규칙이 짝을 검사).
+  if (!ADSENSE && /class="ad-slot"/.test(html)) e('ad slot rendered');
+  if (!ADSENSE && /adsbygoogle\.js/.test(html)) e('AdSense loader present');
   if (/monospace|ui-monospace|Consolas/i.test(html)) e('monospace font referenced in page');
   for (const re of PLACEHOLDER) if (re.test(visible)) e(`placeholder text ${re}`);
 
