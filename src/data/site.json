@@ -48,5 +48,13 @@
   "ga4Id": "",
   "gscVerification": "",
   "naverVerification": "",
-  "adsenseClient": ""
+  "adsenseClient": "",
+  "coupang": {
+    "widgetId": 989351,
+    "template": "carousel",
+    "trackingCode": "AF6328806",
+    "width": 680,
+    "height": 140,
+    "subid": "sportsdash"
+  }
 }

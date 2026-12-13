@@ -275,3 +275,10 @@ h1, h2, h3 { font-weight: 700; }
 @media (min-width: 1024px) { .prose figure figcaption { padding: 8px 0 0; } }
 .prose figure.diagram figcaption { padding: 8px 4px 0; }
 
+
+/* 쿠팡 파트너스 배너(2026-12-13) */
+.coupang-banner{margin:40px 0 8px;padding:18px;border:1px solid rgba(31,58,45,.16);border-radius:14px;background:#fff}
+.coupang-banner h2{margin:0 0 6px;font-size:1.05rem}
+.coupang-note{margin:0 0 14px;font-size:.82rem;line-height:1.55;color:#5b6357}
+.coupang-widget{min-height:140px;display:flex;align-items:center;justify-content:center}
+.coupang-widget:empty::after{content:"";display:block;width:100%;height:140px;border-radius:10px;background:linear-gradient(90deg,rgba(0,0,0,.04),rgba(0,0,0,.07),rgba(0,0,0,.04))}

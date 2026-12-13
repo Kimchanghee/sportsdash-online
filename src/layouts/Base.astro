@@ -1,5 +1,6 @@
 ---
 import { site, abs } from '../site.config';
+import CoupangBanner from '../components/CoupangBanner.astro';
 import '../styles/global.css';
 
 interface Crumb { name: string; href: string; short?: string }
@@ -112,6 +113,7 @@ const consentRegions = JSON.stringify(site.consentDeniedRegions);
     </nav>
   )}
   <main id="main"><slot /></main>
+  <div class="wrap"><CoupangBanner /></div>
   <footer class="trail-foot">
     <div class="trail-foot__inner">
       <div>
