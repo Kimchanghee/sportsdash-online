@@ -243,7 +243,8 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   if (!ogImg) e('og:image missing');
   else if (ogImg.startsWith(site.url) && !existsSync(join(dist, ogImg.slice(site.url.length)))) e(`og:image file missing ${ogImg}`);
   if (!/<meta name="twitter:card"/.test(html)) e('twitter card missing');
-  if (!html.includes('name="google-adsense-account" content="ca-pub-4490818204529253"')) e('adsense account meta missing');
+  // 2026-12-13: AdSense was removed from the site; no page may carry the account meta, loader or an ad unit.
+  if (/google-adsense-account|pagead2\.googlesyndication\.com|class="adsbygoogle"/.test(html)) e('AdSense meta, loader or ad unit present');
   // JSON-LD
   const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
   const visible = stripTags(main);
@@ -266,10 +267,8 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
   const internal = [...main.matchAll(/<a\s[^>]*href="(\/[^"]*)"/g)].length;
   if (internal < RULES.minInternalLinksPage) e(`internal links in <main> ${internal} < ${RULES.minInternalLinksPage}`);
   if (!sitemapLocs.has(expected)) e('not in sitemap');
-  if (process.env.PUBLIC_ADS_ENABLED !== 'true') {
-    if (/class="ad-slot"/.test(html)) e('ad slot rendered while ads are disabled');
-    if (/adsbygoogle\.js/.test(html)) e('AdSense loader present while ads are disabled');
-  }
+  if (/class="ad-slot"/.test(html)) e('ad slot rendered');
+  if (/adsbygoogle\.js/.test(html)) e('AdSense loader present');
   if (/monospace|ui-monospace|Consolas/i.test(html)) e('monospace font referenced in page');
   for (const re of PLACEHOLDER) if (re.test(visible)) e(`placeholder text ${re}`);
 

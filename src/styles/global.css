@@ -222,10 +222,6 @@ h1, h2, h3 { font-weight: 700; }
 .text-page p, .text-page li { font-size: 18px; }
 .notfound { padding: 24px 20px 56px; }
 
-/* ads (only rendered when PUBLIC_ADS_ENABLED=true) */
-.ad-slot { min-height: 280px; margin: 28px 0; background: var(--stone); position: relative; }
-.ad-slot__label { position: absolute; top: 6px; left: 8px; font-size: 13px; color: var(--ink-2); }
-
 /* ---------- footer ---------- */
 .trail-foot { background: var(--forest-deep); color: #cfd6cf; font-size: 15px; line-height: 1.65; margin-top: 48px; }
 .trail-foot__inner { max-width: var(--wrap); margin: 0 auto; padding: 28px 20px 36px; display: grid; gap: 18px; }

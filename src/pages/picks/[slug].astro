@@ -3,7 +3,6 @@ import { heroSrcset, HERO_SIZES } from '../../../scripts/lib/thumbs.mjs';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import { metaDescription, allPosts, allGuides, postPath, guidePath, articleLd, faqLd, ymd, koDate, isPhoto, disclosureFor, type Post } from '../../lib/content';
 import { categoryBySlug, providerInfo, site } from '../../site.config';
 import { sourceLinkAttrs, isDirectProviderUrl, sourceProductId } from '../../lib/source-link';
@@ -63,7 +62,6 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
           <p class="s">옵션: {d.product.optionDetail} · 가격·재고·배송 조건은 판매 페이지에서 마지막으로 확인하세요. ({prov.name} 제휴 링크)</p>
           <a class="btn" href={d.product.url} rel="sponsored nofollow noopener" target="_blank" data-product-link="end">판매 페이지 열기<Fragment set:html={arrow} /></a>
         </section>
-        <AdSlot id="pick-end" />
         <section class="sources" data-gate="sources">
           <h2>출처</h2>
           <ul>{d.sources.map((s) => <li>{isDirectProviderUrl(s.url) ? <>{s.title} (상품번호 {sourceProductId(s.url)})</> : <a href={s.url} {...sourceLinkAttrs(s.url)}>{s.title}</a>}</li>)}</ul>
