@@ -1,0 +1,36 @@
+{
+  "slug": "stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check",
+  "manuscript": "ops/queue/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check.md",
+  "jobs": [
+    {
+      "name": "01-stanley-iceflow-20oz-frost-white.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/ref.jpg",
+      "width": 1280
+    },
+    {
+      "name": "02-stanley-iceflow-gym-bench.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/k2.png",
+      "width": 1280
+    },
+    {
+      "name": "03-stanley-iceflow-car-cupholder.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/k3.png",
+      "width": 1280
+    },
+    {
+      "name": "04-stanley-iceflow-dishwasher.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/k4.png",
+      "width": 1280
+    },
+    {
+      "name": "05-stanley-iceflow-office-desk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/k5.png",
+      "width": 1280
+    },
+    {
+      "name": "06-stanley-iceflow-handle-walk.webp",
+      "src": "/Users/kimchangheemac/Library/Aside/WindowsWorkspace/web-revenue/channel-ops/ops/content/shop-20261213-1920-spd/iceflow/k6.png",
+      "width": 1280
+    }
+  ]
+}

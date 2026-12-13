@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check",
+    "sourceURL": "https://www.coupang.com/vp/products/8640236446?itemId=24729107522",
+    "issuedURI": "https://link.coupang.com/a/jrMmziIoI8?subid=sportsdash",
+    "productName": "스탠리 아이스플로우 플립 스트로 2.0 텀블러 프로스트화이트 591ml",
+    "option": "프로스트화이트 × 591ml × 1개",
+    "productTier": "buy-now",
+    "coupangChannel": "sportsdash",
+    "verifyTokens": [
+      "아이스플로우",
+      "8640236446 - 24729107522"
+    ],
+    "file": "ops/queue/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check.md",
+    "manuscript": "ops/queue/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check.md",
+    "evidence": "ops/evidence/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check.md",
+    "images": [
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/01-stanley-iceflow-20oz-frost-white.webp",
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/02-stanley-iceflow-gym-bench.webp",
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/03-stanley-iceflow-car-cupholder.webp",
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/04-stanley-iceflow-dishwasher.webp",
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/05-stanley-iceflow-office-desk.webp",
+      "ops/queue/images/stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check/06-stanley-iceflow-handle-walk.webp"
+    ],
+    "preparedAt": "2026-12-13T10:31:57.368Z",
+    "verifiedAt": "2026-12-13T10:31:56Z",
+    "creatorSessionId": "claude-cli:20261213-1920",
+    "slot": "20261213-1920-shop"
+  }
+]
