@@ -89,6 +89,8 @@ const consentRegions = JSON.stringify(site.consentDeniedRegions);
       </script>
     </>
   )}
+  {/* Meta 픽셀(광고 측정): 페이지뷰 1회 + 제휴 링크 클릭. public/meta-pixel.js — 픽셀 ID가 비면 스스로 아무것도 하지 않는다. */}
+  <script is:inline src="/meta-pixel.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 건너뛰기</a>
