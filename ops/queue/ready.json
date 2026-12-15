@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "slug": "kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check",
+    "sourceURL": "https://www.coupang.com/vp/products/7835561107?itemId=21318053103",
+    "issuedURI": "https://link.coupang.com/a/ju51Nu5UK4?subid=sportsdash",
+    "productName": "김수열줄넘기 그랑프리L 스피드 줄넘기 J 505, 그레이, 17 cm x 4 mm, 1개",
+    "option": "그레이 / 17 cm x 4 mm / 1개",
+    "verifyTokens": [
+      "김수열줄넘기 그랑프리L 스피드 줄넘기 J 505",
+      "7835561107 - 21318053103",
+      "그레이"
+    ],
+    "file": "ops/queue/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check.md",
+    "manuscript": "ops/queue/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check.md",
+    "evidence": "ops/evidence/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check.md",
+    "images": [
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/01-j505-grey-coil-mat.webp",
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/02-j505-handle-closeup.webp",
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/03-j505-home-floor.webp",
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/04-j505-hands-grip.webp",
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/05-j505-gym-bag.webp",
+      "ops/queue/images/kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check/06-j505-wall-hook.webp"
+    ],
+    "preparedAt": "2026-12-15T10:30:12.890Z",
+    "verifiedAt": "2026-12-15T10:30:07Z",
+    "creatorSessionId": "claude-cli:20261215-1920-sportsdash",
+    "slot": "20261215-1920-shop"
+  }
+]

@@ -137,3 +137,5 @@
 | stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check | pick | queued | 스탠리 아이스플로우 591ml, 컵홀더에 들어가나요? | SHOP 2026-12-13 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
 
 | wilson-championship-extra-duty-tennis-ball-can-hard-court-check | pick | queued | 윌슨 챔피언십 테니스공, 하드코트용 맞나요? | SHOP 2026-12-15 13:00 (owner claude); six photos; considered tier; coupangChannel sportsdash; publication pending |
+
+| kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check | pick | queued | 김수열 J-505 줄넘기, 실내용으로 맞나요? | SHOP 2026-12-15 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
