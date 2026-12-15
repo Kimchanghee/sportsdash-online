@@ -135,3 +135,5 @@
 | stanley-classic-legendary-camp-mug-354ml-black-lid-check | pick | queued | 스탠리 캠프 머그 354ml, 뚜껑은 새지 않나요? | SHOP 2026-12-12 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
 
 | stanley-iceflow-flip-straw-20oz-frost-white-cupholder-lid-check | pick | queued | 스탠리 아이스플로우 591ml, 컵홀더에 들어가나요? | SHOP 2026-12-13 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+
+| wilson-championship-extra-duty-tennis-ball-can-hard-court-check | pick | queued | 윌슨 챔피언십 테니스공, 하드코트용 맞나요? | SHOP 2026-12-15 13:00 (owner claude); six photos; considered tier; coupangChannel sportsdash; publication pending |
