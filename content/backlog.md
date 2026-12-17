@@ -139,3 +139,4 @@
 | wilson-championship-extra-duty-tennis-ball-can-hard-court-check | pick | queued | 윌슨 챔피언십 테니스공, 하드코트용 맞나요? | SHOP 2026-12-15 13:00 (owner claude); six photos; considered tier; coupangChannel sportsdash; publication pending |
 
 | kimsooyeol-grandprix-l-j505-grey-17cm-4mm-speed-jump-rope-check | pick | queued | 김수열 J-505 줄넘기, 실내용으로 맞나요? | SHOP 2026-12-15 19:20 (owner claude); six photos; buy-now tier; coupangChannel sportsdash; publication pending |
+| zamst-ek3-knee-brace-size-above-knee-check | pick | queued | 잠스트 EK-3 무릎보호대, 사이즈는 어디를 재야 할까? | SHOP 2026-12-17 13:00 (owner claude); seven photos (cover = 쿠팡 상품 이미지); buy-now tier; coupangChannel sportsdash; publication pending |

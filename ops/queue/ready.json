@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "zamst-ek3-knee-brace-size-above-knee-check",
+    "sourceURL": "https://www.coupang.com/vp/products/94168449",
+    "issuedURI": "https://link.coupang.com/a/jxYPHi28rc?subid=sportsdash",
+    "productName": "잠스트 무릎보호대 EK-3, 1개, 블랙",
+    "option": "블랙 / S·M·L·LL·3L 중 선택 / 1개",
+    "verifyTokens": [
+      "잠스트 무릎보호대 EK-3",
+      "94168449",
+      "블랙"
+    ],
+    "file": "ops/queue/zamst-ek3-knee-brace-size-above-knee-check.md",
+    "manuscript": "ops/queue/zamst-ek3-knee-brace-size-above-knee-check.md",
+    "evidence": "ops/evidence/zamst-ek3-knee-brace-size-above-knee-check.md",
+    "images": [
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/01-ek3-product.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/02-ek3-hike-stairs.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/03-ek3-gym-squat.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/04-ek3-measure-above-knee.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/05-ek3-tennis-court.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/06-ek3-gym-bag.webp",
+      "ops/queue/images/zamst-ek3-knee-brace-size-above-knee-check/07-ek3-park-walk.webp"
+    ],
+    "preparedAt": "2026-12-17T04:35:00.000Z",
+    "verifiedAt": "2026-12-17T04:06:00Z",
+    "creatorSessionId": "claude-cli:20261217-1300-sportsdash",
+    "slot": "20261217-1300-shop"
+  }
+]
