@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "slug": "kovea-xon-kgr2007bk-black-portable-butane-stove-check",
+    "sourceURL": "https://www.coupang.com/vp/products/6541576459",
+    "issuedURI": "https://link.coupang.com/a/jCXrc7G7hY?subid=sportsdash",
+    "productName": "코베아 엑스온 휴대용 가스 버너, 블랙, 1개",
+    "option": "292 x 130 x 256 mm / 블랙 / 1개",
+    "verifyTokens": [
+      "코베아 엑스온",
+      "6541576459",
+      "블랙"
+    ],
+    "file": "ops/queue/kovea-xon-kgr2007bk-black-portable-butane-stove-check.md",
+    "manuscript": "ops/queue/kovea-xon-kgr2007bk-black-portable-butane-stove-check.md",
+    "evidence": "ops/evidence/kovea-xon-kgr2007bk-black-portable-butane-stove-check.md",
+    "images": [
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/01-xon-product.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/02-xon-hotpot-table.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/03-xon-case-picnic.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/04-xon-ignition-knob.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/05-xon-campsite-ramen.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/06-xon-pantry-storage.webp",
+      "ops/queue/images/kovea-xon-kgr2007bk-black-portable-butane-stove-check/07-xon-pot-size.webp"
+    ],
+    "preparedAt": "2026-12-20T04:25:00.000Z",
+    "verifiedAt": "2026-12-20T04:05:00Z",
+    "creatorSessionId": "claude-cli:20261220-1300-sportsdash",
+    "slot": "20261220-1300-shop"
+  }
+]
