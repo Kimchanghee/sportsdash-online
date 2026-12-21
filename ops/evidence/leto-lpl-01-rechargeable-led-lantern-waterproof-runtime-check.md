@@ -7,7 +7,7 @@
 - 대표 이미지 파일 358700814752348-2261c752-....jpg 가 파트너스 검색 결과 이미지와 같음
 
 ## 제휴 링크
-- 파트너스 상품 링크에서 채널 sportsdash 선택 후 발급: https://link.coupang.com/a/jE2Fijlvps (열어 보지 않음)
+- 파트너스 상품 링크에서 채널 sportsdash 선택 후 발급: https://link.coupang.com/a/jE2Fijlvps?subid=sportsdash (열어 보지 않음)
 
 ## 제조사 근거
 - https://leto.co.kr/product/%EC%BA%A0%ED%95%91%EB%9E%9C%ED%84%B4-lpl-01/227/ 상세 이미지(gi.esmplus.com/leto03/LETO/SPEC/LPL-01_F/)
