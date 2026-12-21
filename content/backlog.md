@@ -142,3 +142,4 @@
 | zamst-ek3-knee-brace-size-above-knee-check | pick | queued | 잠스트 EK-3 무릎보호대, 사이즈는 어디를 재야 할까? | SHOP 2026-12-17 13:00 (owner claude); seven photos (cover = 쿠팡 상품 이미지); buy-now tier; coupangChannel sportsdash; publication pending |
 | kovea-xon-kgr2007bk-black-portable-butane-stove-check | pick | queued | 코베아 엑스온 가스 버너, 집에서 써도 될까? | SHOP 2026-12-20 13:00 (owner claude); seven photos (cover = 쿠팡 상품 이미지); buy-now tier; coupangChannel sportsdash; publication pending |
 | leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check | pick | queued | 레토 LPL-01 캠핑랜턴, 비 맞아도 될까? | SHOP 2026-12-21 13:00 makeup (owner claude); seven photos (cover = 쿠팡 상품 이미지); buy-now tier; coupangChannel sportsdash; publication pending |
+| kovea-kgt2211-master-gas-torch-butane-check | pick | queued | 코베아 마스터 토치 KGT-2211, 숯 점화용일까? | SHOP 2026-12-21 19:20 (owner claude); six photos (cover = 쿠팡 상품 이미지); core tier; coupangChannel sportsdash; publication pending |
