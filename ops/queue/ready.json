@@ -1,32 +1,5 @@
 [
   {
-    "slug": "kovea-kgt2211-master-gas-torch-butane-check",
-    "sourceURL": "https://www.coupang.com/vp/products/9731722117",
-    "issuedURI": "https://link.coupang.com/a/jE3pQfD9BA?subid=sportsdash",
-    "productName": "코베아 마스터 가스 토치 KGT-2211, 혼합색상, 1개",
-    "option": "KGT-2211 / 혼합색상 / 1개",
-    "verifyTokens": [
-      "KGT-2211",
-      "9731722117",
-      "1개"
-    ],
-    "file": "ops/queue/kovea-kgt2211-master-gas-torch-butane-check.md",
-    "manuscript": "ops/queue/kovea-kgt2211-master-gas-torch-butane-check.md",
-    "evidence": "ops/evidence/kovea-kgt2211-master-gas-torch-butane-check.md",
-    "images": [
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/01-product.webp",
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/02-charcoal.webp",
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/03-table.webp",
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/04-attach.webp",
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/05-knob.webp",
-      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/07-firewood.webp"
-    ],
-    "preparedAt": "2026-12-21T10:30:30Z",
-    "verifiedAt": "2026-12-21T10:30:30Z",
-    "creatorSessionId": "claude-cli:20261221-1920",
-    "slot": "20261221-1920-shop"
-  },
-  {
     "slug": "leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check",
     "sourceURL": "https://www.coupang.com/vp/products/7605776779",
     "issuedURI": "https://link.coupang.com/a/jE2Fijlvps?subid=sportsdash",
@@ -53,5 +26,32 @@
     "verifiedAt": "2026-12-21T10:16:00Z",
     "creatorSessionId": "claude-cli:20261221-1300-sportsdash",
     "slot": "20261221-1300-shop-makeup"
+  },
+  {
+    "slug": "kovea-kgt2211-master-gas-torch-butane-check",
+    "sourceURL": "https://www.coupang.com/vp/products/9731722117",
+    "issuedURI": "https://link.coupang.com/a/jE3pQfD9BA?subid=sportsdash",
+    "productName": "코베아 마스터 가스 토치 KGT-2211, 혼합색상, 1개",
+    "option": "KGT-2211 / 혼합색상 / 1개",
+    "verifyTokens": [
+      "KGT-2211",
+      "9731722117",
+      "1개"
+    ],
+    "file": "ops/queue/kovea-kgt2211-master-gas-torch-butane-check.md",
+    "manuscript": "ops/queue/kovea-kgt2211-master-gas-torch-butane-check.md",
+    "evidence": "ops/evidence/kovea-kgt2211-master-gas-torch-butane-check.md",
+    "images": [
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/01-product.webp",
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/02-charcoal.webp",
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/03-table.webp",
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/04-attach.webp",
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/05-knob.webp",
+      "ops/queue/images/kovea-kgt2211-master-gas-torch-butane-check/07-firewood.webp"
+    ],
+    "preparedAt": "2026-12-21T10:30:30Z",
+    "verifiedAt": "2026-12-21T10:30:30Z",
+    "creatorSessionId": "claude-cli:20261221-1920",
+    "slot": "20261221-1920-shop"
   }
 ]
