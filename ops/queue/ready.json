@@ -1,33 +1,5 @@
 [
   {
-    "slug": "leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check",
-    "sourceURL": "https://www.coupang.com/vp/products/7605776779",
-    "issuedURI": "https://link.coupang.com/a/jE2Fijlvps?subid=sportsdash",
-    "productName": "레토 충전식 다용도 LED 랜턴 LPL-01, 티타늄, 1개",
-    "option": "LPL-01 / 티타늄 / 1개",
-    "verifyTokens": [
-      "LPL-01",
-      "7605776779",
-      "티타늄"
-    ],
-    "file": "ops/queue/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check.md",
-    "manuscript": "ops/queue/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check.md",
-    "evidence": "ops/evidence/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check.md",
-    "images": [
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/01-product.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/02-tent-hang.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/03-car-trunk.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/04-table-warm-cool.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/05-charging.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/06-hand-hold.webp",
-      "ops/queue/images/leto-lpl-01-rechargeable-led-lantern-waterproof-runtime-check/07-packing.webp"
-    ],
-    "preparedAt": "2026-12-21T10:16:00Z",
-    "verifiedAt": "2026-12-21T10:16:00Z",
-    "creatorSessionId": "claude-cli:20261221-1300-sportsdash",
-    "slot": "20261221-1300-shop-makeup"
-  },
-  {
     "slug": "kovea-kgt2211-master-gas-torch-butane-check",
     "sourceURL": "https://www.coupang.com/vp/products/9731722117",
     "issuedURI": "https://link.coupang.com/a/jE3pQfD9BA?subid=sportsdash",
