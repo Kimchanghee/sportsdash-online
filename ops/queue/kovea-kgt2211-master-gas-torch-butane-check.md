@@ -16,7 +16,7 @@ product:
   provider: "coupang"
   url: "https://link.coupang.com/a/jE3pQfD9BA?subid=sportsdash"
   landingHost: "www.coupang.com"
-  verifiedAt: "2026-12-21T10:30:00Z"
+  verifiedAt: "2026-12-22T04:01:12Z"
   evidence: "ops/evidence/kovea-kgt2211-master-gas-torch-butane-check.md"
 images:
   - src: "/images/posts/kovea-kgt2211-master-gas-torch-butane-check/01-product.webp"

@@ -22,3 +22,7 @@
 - https://m.blog.naver.com/ileportsinfo/222090739641 (캔을 뒤집으면 액체 가스가 나오는 이유)
 - https://www.gasnews.com/news/articleView.html?idxno=71978 (액화방지 장치 없는 토치의 붉은 화염)
 - 빠진 점: 포장 규격과 본체 크기 구분, 가스 별매, 캔 방향
+
+## 재확인 (2026-12-22T04:01:12Z, SHOP 20261222-1300)
+- https://www.coupang.com/vp/products/9731722117 를 Aside 브라우저로 다시 열람(제휴 링크는 열지 않음)
+- 제목 "코베아 마스터 가스 토치 KGT-2211, 혼합색상, 1개", Manufacturer Part Number KGT-2211, 상품평 1,292개, 품절 표시 없음, 내일 도착·무료배송
