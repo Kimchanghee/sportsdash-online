@@ -29,7 +29,11 @@ const cfg = show
       (function () {
         var config = cfg;
         function render() {
-          if (window.PartnersCoupang && window.PartnersCoupang.G) {
+          var el = document.getElementById('coupang-widget');
+          if (el && window.PartnersCoupang && window.PartnersCoupang.G) {
+            // container 를 주지 않으면 g.js 가 위젯을 마지막 script 앞(칸 밖)에 넣고, 폭도 680px 고정이라 모바일이 옆으로 밀린다.
+            config.container = el;
+            config.width = String(Math.min(Number(config.width) || 680, el.clientWidth || document.documentElement.clientWidth));
             try { new window.PartnersCoupang.G(config); } catch (e) {}
           }
         }
