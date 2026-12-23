@@ -89,6 +89,7 @@ h1, h2, h3 { font-weight: 700; }
 .answer-box__label { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: #ffd9c2; margin: 0 0 6px; }
 .answer-box__label::before { content: ''; width: 10px; height: 18px; background: var(--blaze); border-radius: 2px; }
 .answer-box .answer { margin: 0; font-size: 19px; line-height: 1.7; }
+.answer-box__meta { margin: 8px 0 0; font-size: 13px; line-height: 1.5; color: #d9d6c8; }
 
 /* buttons */
 .btn { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 50px; margin-top: 12px; padding: 8px 16px; border-radius: 4px; background: var(--blaze-ink); color: #fff; font-size: 17px; font-weight: 700; text-decoration: none; text-align: center; line-height: 1.4; }

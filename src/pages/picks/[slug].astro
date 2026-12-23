@@ -47,9 +47,10 @@ const arrow = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke
       <figure class={coverIsPhoto ? 'hero' : 'hero hero--diagram'}>
         <img src={cover.src} srcset={heroSrcset(cover.src)} sizes={HERO_SIZES} alt={cover.alt} width={coverIsPhoto ? 1280 : 1080} height={coverIsPhoto ? 853 : 1350} loading="eager" fetchpriority="high" decoding="async" />
       </figure>
-      <div class="answer-box">
+      <div class="answer-box" data-ai-answer>
         <p class="answer-box__label">먼저 답부터</p>
         <p class="answer" data-gate="answer">{d.answer}</p>
+        <p class="answer-box__meta">링크 확인 {koDate(d.product.verifiedAt)} · 출처 {d.sources.length}건</p>
       </div>
       <ProductCard product={d.product} variant="inline" thumb={thumb} />
       <BudgetTable category={d.category} compact />
