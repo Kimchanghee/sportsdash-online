@@ -1,19 +1,22 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
 
 // 2026-12-13: AdSense was removed (old account) and rebuilt as a config-gated toggle so the
 // account (withchcompany, ca-pub-4490818204529253) only needs ca-pub-… in site.json.
 // 2026-12-25: the owner filled adsenseClient to apply for AdSense — tests now follow the setting:
 //   adsenseClient empty => zero AdSense trace; set => account meta + pagead2 loader on every page.
+// ga4Id follows the setting too: builds without PUBLIC_GA4_ID silently dropped the GA4 tag on 2026-12-25.
 const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
 const ADS = String(site.adsenseClient || '');
+const GA4 = String(site.ga4Id || '');
 
-test('site.json analytics slots stay empty; adsenseClient is empty or a ca-pub id', () => {
-  for (const key of ['ga4Id', 'gscVerification']) {
-    assert.equal(typeof site[key], 'string', `${key} must be a string in site.json`);
-    assert.equal(site[key], '', `${key} must stay empty until the owner fills it`);
-  }
+test('site.json: ga4Id is empty or a G- id; gscVerification stays empty; adsenseClient is empty or a ca-pub id', () => {
+  assert.equal(typeof site.ga4Id, 'string', 'ga4Id must be a string in site.json');
+  if (GA4) assert.match(GA4, /^G-[A-Z0-9]{6,}$/, 'ga4Id must be a valid GA4 measurement id');
+  assert.equal(typeof site.gscVerification, 'string', 'gscVerification must be a string in site.json');
+  assert.equal(site.gscVerification, '', 'gscVerification must stay empty until the owner fills it');
   assert.equal(typeof site.adsenseClient, 'string', 'adsenseClient must be a string in site.json');
   if (ADS) assert.match(ADS, /^(?:ca-)?pub-\d{10,20}$/, 'adsenseClient must be a valid publisher id');
 });
@@ -39,6 +42,28 @@ test('built pages follow the adsenseClient setting (no trace when off, meta+load
       assert.ok(html.includes(`name="google-adsense-account" content="${ADS}"`), page);
       assert.ok(html.includes(`pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}`), page);
     }
+  }
+});
+
+test('built pages follow the ga4Id setting (no trace when off, gtag loader+config when on)', () => {
+  for (const page of ['dist/index.html', 'dist/privacy/index.html']) {
+    if (!existsSync(page)) continue;
+    const html = readFileSync(page, 'utf8');
+    if (!GA4) {
+      assert.ok(!html.includes('googletagmanager.com/gtag/js'), page);
+      continue;
+    }
+    // Base.astro builds the loader URL at runtime ('…gtag/js?id=' + ga4Id), so run the built inline script with a stub DOM.
+    const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter((c) => c.includes('googletagmanager.com/gtag/js'));
+    assert.equal(inline.length, 1, `${page}: exactly one GA4 snippet`);
+    const loaded = [];
+    const window = {};
+    window.window = window;
+    window.document = { createElement: () => ({}), head: { appendChild: (el) => loaded.push(el.src) } };
+    runInNewContext(inline[0], window);
+    assert.deepEqual(loaded, [`https://www.googletagmanager.com/gtag/js?id=${GA4}`], page);
+    const configs = [...window.dataLayer].map((args) => [...args]).filter((args) => args[0] === 'config');
+    assert.deepEqual(configs, [['config', GA4]], page);
   }
 });
 
