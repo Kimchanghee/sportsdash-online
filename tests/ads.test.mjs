@@ -82,4 +82,9 @@ test('privacy page does not describe an ad script state that no longer exists', 
   const privacy = readFileSync('src/pages/privacy.astro', 'utf8');
   assert.ok(!privacy.includes('site.adsEnabled'));
   assert.ok(!/광고 스크립트 상태/.test(privacy));
+  // 2026-12-25: GA4 와 애드센스가 모든 페이지에 로드되므로 옛 '꺼짐' 문구가 돌아오면 안 된다.
+  assert.ok(!privacy.includes('광고를 게재하지 않습니다'));
+  assert.ok(!privacy.includes('기본적으로 꺼져 있으며'));
+  assert.ok(privacy.includes('Google 애널리틱스'));
+  assert.ok(privacy.includes('애드센스'));
 });
