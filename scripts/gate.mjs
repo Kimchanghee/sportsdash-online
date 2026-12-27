@@ -344,7 +344,7 @@ export function gatePage(file, dist, { sitemapLocs, entries }) {
 
 function siteFiles(dist) {
   const errors = [];
-  const need = ['robots.txt', 'sitemap-index.xml', 'sitemap-0.xml', 'llms.txt', 'ads.txt', 'rss.xml', '404.html', `${site.indexNowKey}.txt`];
+  const need = ['robots.txt', 'sitemap.xml', 'sitemap-index.xml', 'sitemap-0.xml', 'llms.txt', 'ads.txt', 'rss.xml', '404.html', `${site.indexNowKey}.txt`];
   for (const f of need) if (!existsSync(join(dist, f))) errors.push(`dist/${f} missing`);
   // ads.txt 는 설정(site.adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
   if (existsSync(join(dist, 'ads.txt'))) {
